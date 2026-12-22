@@ -1,0 +1,1477 @@
+{
+  "fuente": "Centro Anatomía/Anatomia.exe (Director 4.0 XFIR)",
+  "totalPeliculasDir": 17,
+  "peliculas": [
+    {
+      "pelicula": "CREDITO.DIR",
+      "tamanoBytes": 318166,
+      "pngExtraidos": 2,
+      "pantallasGrandes": 2,
+      "audiosExtraidos": 1
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "tamanoBytes": 861356,
+      "pngExtraidos": 32,
+      "pantallasGrandes": 1,
+      "audiosExtraidos": 11
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "tamanoBytes": 4011674,
+      "pngExtraidos": 38,
+      "pantallasGrandes": 16,
+      "audiosExtraidos": 8
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "tamanoBytes": 1100638,
+      "pngExtraidos": 56,
+      "pantallasGrandes": 29,
+      "audiosExtraidos": 1
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "tamanoBytes": 1827566,
+      "pngExtraidos": 137,
+      "pantallasGrandes": 5,
+      "audiosExtraidos": 8
+    },
+    {
+      "pelicula": "CONTENID.DIR",
+      "tamanoBytes": 2639740,
+      "pngExtraidos": 245,
+      "pantallasGrandes": 7,
+      "audiosExtraidos": 2
+    },
+    {
+      "pelicula": "DIBUJA.DIR",
+      "tamanoBytes": 573744,
+      "pngExtraidos": 187,
+      "pantallasGrandes": 4,
+      "audiosExtraidos": 1
+    },
+    {
+      "pelicula": "HDIBUJO.DIR",
+      "tamanoBytes": 455930,
+      "pngExtraidos": 143,
+      "pantallasGrandes": 9,
+      "audiosExtraidos": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "tamanoBytes": 3450342,
+      "pngExtraidos": 159,
+      "pantallasGrandes": 11,
+      "audiosExtraidos": 6
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "tamanoBytes": 1442984,
+      "pngExtraidos": 213,
+      "pantallasGrandes": 3,
+      "audiosExtraidos": 11
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "tamanoBytes": 1291218,
+      "pngExtraidos": 45,
+      "pantallasGrandes": 3,
+      "audiosExtraidos": 7
+    },
+    {
+      "pelicula": "V_ARCH.DIR",
+      "tamanoBytes": 92532,
+      "pngExtraidos": 1,
+      "pantallasGrandes": 0,
+      "audiosExtraidos": 4
+    },
+    {
+      "pelicula": "V_DIC.DIR",
+      "tamanoBytes": 33438,
+      "pngExtraidos": 1,
+      "pantallasGrandes": 0,
+      "audiosExtraidos": 1
+    },
+    {
+      "pelicula": "V_IMP.DIR",
+      "tamanoBytes": 92596,
+      "pngExtraidos": 1,
+      "pantallasGrandes": 0,
+      "audiosExtraidos": 4
+    },
+    {
+      "pelicula": "V_IMP2.DIR",
+      "tamanoBytes": 92526,
+      "pngExtraidos": 1,
+      "pantallasGrandes": 0,
+      "audiosExtraidos": 4
+    },
+    {
+      "pelicula": "V_IMP3.DIR",
+      "tamanoBytes": 92382,
+      "pngExtraidos": 1,
+      "pantallasGrandes": 0,
+      "audiosExtraidos": 4
+    },
+    {
+      "pelicula": "V_SALIR.DIR",
+      "tamanoBytes": 18940,
+      "pngExtraidos": 1,
+      "pantallasGrandes": 0,
+      "audiosExtraidos": 1
+    }
+  ],
+  "pantallasGrandes": [
+    {
+      "pelicula": "CREDITO.DIR",
+      "castId": 35,
+      "nombre": null,
+      "archivo": "pantallas/credito_c0035_460x382.png",
+      "ancho": 460,
+      "alto": 382,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "CREDITO.DIR",
+      "castId": 51,
+      "nombre": null,
+      "archivo": "pantallas/credito_c0051_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 179,
+      "nombre": null,
+      "archivo": "pantallas/portada_c0179_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 13,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0013_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 175,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0175_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 214,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0214_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 491,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0491_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 496,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0496_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 504,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0504_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 524,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0524_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 565,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0565_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 583,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0583_513x385.png",
+      "ancho": 513,
+      "alto": 385,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 590,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0590_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 592,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0592_512x385.png",
+      "ancho": 512,
+      "alto": 385,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 601,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0601_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 646,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0646_512x385.png",
+      "ancho": 512,
+      "alto": 385,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 649,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0649_512x385.png",
+      "ancho": 512,
+      "alto": 385,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 652,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0652_512x385.png",
+      "ancho": 512,
+      "alto": 385,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 847,
+      "nombre": null,
+      "archivo": "pantallas/ent_soft_c0847_512x385.png",
+      "ancho": 512,
+      "alto": 385,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 58,
+      "nombre": "Mat_Actividad_8.1",
+      "archivo": "pantallas/activ_c0058_Mat_Actividad_8_1_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 78,
+      "nombre": "Mat_Actividad_2",
+      "archivo": "pantallas/activ_c0078_Mat_Actividad_2_338x588.png",
+      "ancho": 338,
+      "alto": 588,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 223,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0223_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 249,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0249_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 255,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0255_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 269,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0269_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 275,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0275_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 286,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0286_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 297,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0297_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 307,
+      "nombre": "Mat_Actividad_8.4",
+      "archivo": "pantallas/activ_c0307_Mat_Actividad_8_4_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 312,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0312_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 324,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0324_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 335,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0335_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 343,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0343_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 355,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0355_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 361,
+      "nombre": "materiales31",
+      "archivo": "pantallas/activ_c0361_materiales31_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 385,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0385_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 388,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0388_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 389,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0389_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 392,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0392_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 429,
+      "nombre": "Mat_Actividad_8.3",
+      "archivo": "pantallas/activ_c0429_Mat_Actividad_8_3_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 489,
+      "nombre": "Mat_Actividad_71",
+      "archivo": "pantallas/activ_c0489_Mat_Actividad_71_480x235.png",
+      "ancho": 480,
+      "alto": 235,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 515,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0515_512x381.png",
+      "ancho": 512,
+      "alto": 381,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 567,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0567_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 720,
+      "nombre": "Mat_Actividad_6",
+      "archivo": "pantallas/activ_c0720_Mat_Actividad_6_450x608.png",
+      "ancho": 450,
+      "alto": 608,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 728,
+      "nombre": "materiales32",
+      "archivo": "pantallas/activ_c0728_materiales32_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 733,
+      "nombre": "Mat_Actividad_3",
+      "archivo": "pantallas/activ_c0733_Mat_Actividad_3_482x763.png",
+      "ancho": 482,
+      "alto": 763,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 766,
+      "nombre": "Mat_Actividad_8.2",
+      "archivo": "pantallas/activ_c0766_Mat_Actividad_8_2_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 769,
+      "nombre": null,
+      "archivo": "pantallas/activ_c0769_380x379.png",
+      "ancho": 380,
+      "alto": 379,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 149,
+      "nombre": null,
+      "archivo": "pantallas/colgado_c0149_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 200,
+      "nombre": null,
+      "archivo": "pantallas/colgado_c0200_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 248,
+      "nombre": null,
+      "archivo": "pantallas/colgado_c0248_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 886,
+      "nombre": null,
+      "archivo": "pantallas/colgado_c0886_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 1039,
+      "nombre": null,
+      "archivo": "pantallas/colgado_c1039_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "CONTENID.DIR",
+      "castId": 149,
+      "nombre": null,
+      "archivo": "pantallas/contenid_c0149_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "CONTENID.DIR",
+      "castId": 901,
+      "nombre": null,
+      "archivo": "pantallas/contenid_c0901_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "CONTENID.DIR",
+      "castId": 1034,
+      "nombre": null,
+      "archivo": "pantallas/contenid_c1034_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "CONTENID.DIR",
+      "castId": 1297,
+      "nombre": null,
+      "archivo": "pantallas/contenid_c1297_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "CONTENID.DIR",
+      "castId": 1700,
+      "nombre": null,
+      "archivo": "pantallas/contenid_c1700_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "CONTENID.DIR",
+      "castId": 1705,
+      "nombre": null,
+      "archivo": "pantallas/contenid_c1705_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "CONTENID.DIR",
+      "castId": 1959,
+      "nombre": null,
+      "archivo": "pantallas/contenid_c1959_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "DIBUJA.DIR",
+      "castId": 212,
+      "nombre": null,
+      "archivo": "pantallas/dibuja_c0212_388x269.png",
+      "ancho": 388,
+      "alto": 269,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "DIBUJA.DIR",
+      "castId": 1701,
+      "nombre": null,
+      "archivo": "pantallas/dibuja_c1701_417x250.png",
+      "ancho": 417,
+      "alto": 250,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "DIBUJA.DIR",
+      "castId": 1845,
+      "nombre": null,
+      "archivo": "pantallas/dibuja_c1845_418x277.png",
+      "ancho": 418,
+      "alto": 277,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "DIBUJA.DIR",
+      "castId": 2016,
+      "nombre": null,
+      "archivo": "pantallas/dibuja_c2016_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "HDIBUJO.DIR",
+      "castId": 212,
+      "nombre": null,
+      "archivo": "pantallas/hdibujo_c0212_388x269.png",
+      "ancho": 388,
+      "alto": 269,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "HDIBUJO.DIR",
+      "castId": 253,
+      "nombre": "Blanco",
+      "archivo": "pantallas/hdibujo_c0253_Blanco_373x354.png",
+      "ancho": 373,
+      "alto": 354,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "HDIBUJO.DIR",
+      "castId": 622,
+      "nombre": null,
+      "archivo": "pantallas/hdibujo_c0622_416x276.png",
+      "ancho": 416,
+      "alto": 276,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "HDIBUJO.DIR",
+      "castId": 792,
+      "nombre": null,
+      "archivo": "pantallas/hdibujo_c0792_605x491.png",
+      "ancho": 605,
+      "alto": 491,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "HDIBUJO.DIR",
+      "castId": 1239,
+      "nombre": "AuxiliarLupa",
+      "archivo": "pantallas/hdibujo_c1239_AuxiliarLupa_411x350.png",
+      "ancho": 411,
+      "alto": 350,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "HDIBUJO.DIR",
+      "castId": 1915,
+      "nombre": "CastPict",
+      "archivo": "pantallas/hdibujo_c1915_CastPict_373x354.png",
+      "ancho": 373,
+      "alto": 354,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "HDIBUJO.DIR",
+      "castId": 1969,
+      "nombre": "AuxUndo2",
+      "archivo": "pantallas/hdibujo_c1969_AuxUndo2_416x250.png",
+      "ancho": 416,
+      "alto": 250,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "HDIBUJO.DIR",
+      "castId": 2109,
+      "nombre": "AuxUndo",
+      "archivo": "pantallas/hdibujo_c2109_AuxUndo_448x265.png",
+      "ancho": 448,
+      "alto": 265,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "HDIBUJO.DIR",
+      "castId": 2248,
+      "nombre": null,
+      "archivo": "pantallas/hdibujo_c2248_416x276.png",
+      "ancho": 416,
+      "alto": 276,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 9,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0009_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 16,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 81,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0081_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 123,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0123_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 135,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0135_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 152,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0152_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 236,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0236_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 243,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0243_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 273,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0273_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 279,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0279_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 303,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0303_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 408,
+      "nombre": null,
+      "archivo": "pantallas/memoria_c0408_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 20,
+      "nombre": null,
+      "archivo": "pantallas/puzzle_c0020_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 37,
+      "nombre": null,
+      "archivo": "pantallas/puzzle_c0037_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 1126,
+      "nombre": null,
+      "archivo": "pantallas/puzzle_c1126_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "castId": 17,
+      "nombre": null,
+      "archivo": "pantallas/rayosx_c0017_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "castId": 25,
+      "nombre": null,
+      "archivo": "pantallas/rayosx_c0025_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "castId": 232,
+      "nombre": null,
+      "archivo": "pantallas/rayosx_c0232_512x384.png",
+      "ancho": 512,
+      "alto": 384,
+      "bitDepth": 8,
+      "clutId": 0
+    }
+  ],
+  "audios": [
+    {
+      "pelicula": "CREDITO.DIR",
+      "castId": 54,
+      "nombre": "musica1",
+      "archivo": "audio/credito_c0054_musica1.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 82,
+      "nombre": "click",
+      "archivo": "audio/portada_c0082_click.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 103,
+      "nombre": "viento",
+      "archivo": "audio/portada_c0103_viento.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 123,
+      "nombre": "pajaros",
+      "archivo": "audio/portada_c0123_pajaros.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 183,
+      "nombre": "sirena",
+      "archivo": "audio/portada_c0183_sirena.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 185,
+      "nombre": "cerrar",
+      "archivo": "audio/portada_c0185_cerrar.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 200,
+      "nombre": "ida",
+      "archivo": "audio/portada_c0200_ida.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 203,
+      "nombre": "motor",
+      "archivo": "audio/portada_c0203_motor.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 204,
+      "nombre": "musica1",
+      "archivo": "audio/portada_c0204_musica1.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 216,
+      "nombre": "abrir",
+      "archivo": "audio/portada_c0216_abrir.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 230,
+      "nombre": "bocina",
+      "archivo": "audio/portada_c0230_bocina.mp3"
+    },
+    {
+      "pelicula": "PORTADA.DIR",
+      "castId": 272,
+      "nombre": "patina",
+      "archivo": "audio/portada_c0272_patina.mp3"
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 159,
+      "nombre": "powerbook",
+      "archivo": "audio/ent_soft_c0159_powerbook.mp3"
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 169,
+      "nombre": "click",
+      "archivo": "audio/ent_soft_c0169_click.mp3"
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 183,
+      "nombre": "personas",
+      "archivo": "audio/ent_soft_c0183_personas.mp3"
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 225,
+      "nombre": "luz",
+      "archivo": "audio/ent_soft_c0225_luz.mp3"
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 262,
+      "nombre": "grillos",
+      "archivo": "audio/ent_soft_c0262_grillos.mp3"
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 344,
+      "nombre": "ascensor",
+      "archivo": "audio/ent_soft_c0344_ascensor.mp3"
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 434,
+      "nombre": "puerta",
+      "archivo": "audio/ent_soft_c0434_puerta.mp3"
+    },
+    {
+      "pelicula": "ENT_SOFT.DIR",
+      "castId": 580,
+      "nombre": "aire",
+      "archivo": "audio/ent_soft_c0580_aire.mp3"
+    },
+    {
+      "pelicula": "ACTIV.DIR",
+      "castId": 181,
+      "nombre": "click",
+      "archivo": "audio/activ_c0181_click.mp3"
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 26,
+      "nombre": "click",
+      "archivo": "audio/colgado_c0026_click.mp3"
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 157,
+      "nombre": "luz",
+      "archivo": "audio/colgado_c0157_luz.mp3"
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 263,
+      "nombre": "grillos",
+      "archivo": "audio/colgado_c0263_grillos.mp3"
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 747,
+      "nombre": "Carta",
+      "archivo": "audio/colgado_c0747_Carta.mp3"
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 764,
+      "nombre": "felicita",
+      "archivo": "audio/colgado_c0764_felicita.mp3"
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 832,
+      "nombre": "Partir",
+      "archivo": "audio/colgado_c0832_Partir.mp3"
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 871,
+      "nombre": "tecla",
+      "archivo": "audio/colgado_c0871_tecla.mp3"
+    },
+    {
+      "pelicula": "COLGADO.DIR",
+      "castId": 971,
+      "nombre": "error",
+      "archivo": "audio/colgado_c0971_error.mp3"
+    },
+    {
+      "pelicula": "CONTENID.DIR",
+      "castId": 177,
+      "nombre": "click",
+      "archivo": "audio/contenid_c0177_click.mp3"
+    },
+    {
+      "pelicula": "CONTENID.DIR",
+      "castId": 1542,
+      "nombre": "camara",
+      "archivo": "audio/contenid_c1542_camara.mp3"
+    },
+    {
+      "pelicula": "DIBUJA.DIR",
+      "castId": 2207,
+      "nombre": "click",
+      "archivo": "audio/dibuja_c2207_click.mp3"
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 358,
+      "nombre": "luz",
+      "archivo": "audio/memoria_c0358_luz.mp3"
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 671,
+      "nombre": "Carta",
+      "archivo": "audio/memoria_c0671_Carta.mp3"
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 792,
+      "nombre": "carta2",
+      "archivo": "audio/memoria_c0792_carta2.mp3"
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 839,
+      "nombre": "felicita",
+      "archivo": "audio/memoria_c0839_felicita.mp3"
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 845,
+      "nombre": "click",
+      "archivo": "audio/memoria_c0845_click.mp3"
+    },
+    {
+      "pelicula": "MEMORIA.DIR",
+      "castId": 1339,
+      "nombre": "grillos",
+      "archivo": "audio/memoria_c1339_grillos.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 18,
+      "nombre": "musica",
+      "archivo": "audio/puzzle_c0018_musica.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 110,
+      "nombre": "bien",
+      "archivo": "audio/puzzle_c0110_bien.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 112,
+      "nombre": "otravez",
+      "archivo": "audio/puzzle_c0112_otravez.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 172,
+      "nombre": "boing",
+      "archivo": "audio/puzzle_c0172_boing.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 191,
+      "nombre": "intentalo",
+      "archivo": "audio/puzzle_c0191_intentalo.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 193,
+      "nombre": "muybien",
+      "archivo": "audio/puzzle_c0193_muybien.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 261,
+      "nombre": "swich",
+      "archivo": "audio/puzzle_c0261_swich.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 824,
+      "nombre": "Doing",
+      "archivo": "audio/puzzle_c0824_Doing.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 973,
+      "nombre": "inicio2",
+      "archivo": "audio/puzzle_c0973_inicio2.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 980,
+      "nombre": "felicita",
+      "archivo": "audio/puzzle_c0980_felicita.mp3"
+    },
+    {
+      "pelicula": "PUZZLE.DIR",
+      "castId": 1047,
+      "nombre": "click",
+      "archivo": "audio/puzzle_c1047_click.mp3"
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "castId": 19,
+      "nombre": "grillos",
+      "archivo": "audio/rayosx_c0019_grillos.mp3"
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "castId": 28,
+      "nombre": "click",
+      "archivo": "audio/rayosx_c0028_click.mp3"
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "castId": 75,
+      "nombre": "Partir",
+      "archivo": "audio/rayosx_c0075_Partir.mp3"
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "castId": 98,
+      "nombre": "Carta",
+      "archivo": "audio/rayosx_c0098_Carta.mp3"
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "castId": 106,
+      "nombre": "error",
+      "archivo": "audio/rayosx_c0106_error.mp3"
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "castId": 125,
+      "nombre": "felicita",
+      "archivo": "audio/rayosx_c0125_felicita.mp3"
+    },
+    {
+      "pelicula": "RAYOSX.DIR",
+      "castId": 341,
+      "nombre": "luz",
+      "archivo": "audio/rayosx_c0341_luz.mp3"
+    },
+    {
+      "pelicula": "V_ARCH.DIR",
+      "castId": 17,
+      "nombre": "cancelar",
+      "archivo": "audio/v_arch_c0017_cancelar.mp3"
+    },
+    {
+      "pelicula": "V_ARCH.DIR",
+      "castId": 46,
+      "nombre": "imprimir",
+      "archivo": "audio/v_arch_c0046_imprimir.mp3"
+    },
+    {
+      "pelicula": "V_ARCH.DIR",
+      "castId": 55,
+      "nombre": "bien",
+      "archivo": "audio/v_arch_c0055_bien.mp3"
+    },
+    {
+      "pelicula": "V_ARCH.DIR",
+      "castId": 73,
+      "nombre": "click",
+      "archivo": "audio/v_arch_c0073_click.mp3"
+    },
+    {
+      "pelicula": "V_DIC.DIR",
+      "castId": 77,
+      "nombre": "click",
+      "archivo": "audio/v_dic_c0077_click.mp3"
+    },
+    {
+      "pelicula": "V_IMP.DIR",
+      "castId": 17,
+      "nombre": "cancelar",
+      "archivo": "audio/v_imp_c0017_cancelar.mp3"
+    },
+    {
+      "pelicula": "V_IMP.DIR",
+      "castId": 46,
+      "nombre": "imprimir",
+      "archivo": "audio/v_imp_c0046_imprimir.mp3"
+    },
+    {
+      "pelicula": "V_IMP.DIR",
+      "castId": 55,
+      "nombre": "bien",
+      "archivo": "audio/v_imp_c0055_bien.mp3"
+    },
+    {
+      "pelicula": "V_IMP.DIR",
+      "castId": 67,
+      "nombre": "click",
+      "archivo": "audio/v_imp_c0067_click.mp3"
+    },
+    {
+      "pelicula": "V_IMP2.DIR",
+      "castId": 6,
+      "nombre": "click",
+      "archivo": "audio/v_imp2_c0006_click.mp3"
+    },
+    {
+      "pelicula": "V_IMP2.DIR",
+      "castId": 17,
+      "nombre": "cancelar",
+      "archivo": "audio/v_imp2_c0017_cancelar.mp3"
+    },
+    {
+      "pelicula": "V_IMP2.DIR",
+      "castId": 46,
+      "nombre": "imprimir",
+      "archivo": "audio/v_imp2_c0046_imprimir.mp3"
+    },
+    {
+      "pelicula": "V_IMP2.DIR",
+      "castId": 55,
+      "nombre": "bien",
+      "archivo": "audio/v_imp2_c0055_bien.mp3"
+    },
+    {
+      "pelicula": "V_IMP3.DIR",
+      "castId": 17,
+      "nombre": "cancelar",
+      "archivo": "audio/v_imp3_c0017_cancelar.mp3"
+    },
+    {
+      "pelicula": "V_IMP3.DIR",
+      "castId": 46,
+      "nombre": "imprimir",
+      "archivo": "audio/v_imp3_c0046_imprimir.mp3"
+    },
+    {
+      "pelicula": "V_IMP3.DIR",
+      "castId": 55,
+      "nombre": "bien",
+      "archivo": "audio/v_imp3_c0055_bien.mp3"
+    },
+    {
+      "pelicula": "V_IMP3.DIR",
+      "castId": 64,
+      "nombre": "click",
+      "archivo": "audio/v_imp3_c0064_click.mp3"
+    },
+    {
+      "pelicula": "V_SALIR.DIR",
+      "castId": 64,
+      "nombre": "click",
+      "archivo": "audio/v_salir_c0064_click.mp3"
+    }
+  ],
+  "clutIdsVistos": [
+    "8bpp:clut0",
+    "16bpp:clut0"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "los_monos",
+  "carpeta": "Los monos",
+  "exe": "GORROS.EXE",
+  "titulo": "Los Monos",
+  "color": "Celeste",
+  "colorHex": "#48d9f0",
+  "peliculasDir": 1,
+  "totalSprites": 66,
+  "totalPantallas": 19,
+  "totalAudios": 1,
+  "totalTextos": 13,
+  "cluts": [
+    "8bpp:clut0",
+    "32bpp:clut0"
+  ],
+  "pantallas": [
+    {
+      "memberNum": 1,
+      "nombre": null,
+      "archivo": "pantallas/m001_484x360.png",
+      "ancho": 484,
+      "alto": 360
+    },
+    {
+      "memberNum": 2,
+      "nombre": null,
+      "archivo": "pantallas/m002_480x368.png",
+      "ancho": 480,
+      "alto": 368
+    },
+    {
+      "memberNum": 3,
+      "nombre": null,
+      "archivo": "pantallas/m003_479x364.png",
+      "ancho": 479,
+      "alto": 364
+    },
+    {
+      "memberNum": 4,
+      "nombre": null,
+      "archivo": "pantallas/m004_484x368.png",
+      "ancho": 484,
+      "alto": 368
+    },
+    {
+      "memberNum": 5,
+      "nombre": null,
+      "archivo": "pantallas/m005_511x358.png",
+      "ancho": 511,
+      "alto": 358
+    },
+    {
+      "memberNum": 6,
+      "nombre": null,
+      "archivo": "pantallas/m006_479x356.png",
+      "ancho": 479,
+      "alto": 356
+    },
+    {
+      "memberNum": 7,
+      "nombre": null,
+      "archivo": "pantallas/m007_488x362.png",
+      "ancho": 488,
+      "alto": 362
+    },
+    {
+      "memberNum": 8,
+      "nombre": null,
+      "archivo": "pantallas/m008_492x366.png",
+      "ancho": 492,
+      "alto": 366
+    },
+    {
+      "memberNum": 9,
+      "nombre": null,
+      "archivo": "pantallas/m009_485x336.png",
+      "ancho": 485,
+      "alto": 336
+    },
+    {
+      "memberNum": 10,
+      "nombre": null,
+      "archivo": "pantallas/m010_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 65,
+      "nombre": null,
+      "archivo": "pantallas/m065_472x318.png",
+      "ancho": 472,
+      "alto": 318
+    },
+    {
+      "memberNum": 67,
+      "nombre": null,
+      "archivo": "pantallas/m067_323x321.png",
+      "ancho": 323,
+      "alto": 321
+    },
+    {
+      "memberNum": 68,
+      "nombre": null,
+      "archivo": "pantallas/m068_335x329.png",
+      "ancho": 335,
+      "alto": 329
+    },
+    {
+      "memberNum": 69,
+      "nombre": null,
+      "archivo": "pantallas/m069_312x345.png",
+      "ancho": 312,
+      "alto": 345
+    },
+    {
+      "memberNum": 70,
+      "nombre": null,
+      "archivo": "pantallas/m070_341x274.png",
+      "ancho": 341,
+      "alto": 274
+    },
+    {
+      "memberNum": 72,
+      "nombre": null,
+      "archivo": "pantallas/m072_331x339.png",
+      "ancho": 331,
+      "alto": 339
+    },
+    {
+      "memberNum": 73,
+      "nombre": null,
+      "archivo": "pantallas/m073_358x312.png",
+      "ancho": 358,
+      "alto": 312
+    },
+    {
+      "memberNum": 74,
+      "nombre": null,
+      "archivo": "pantallas/m074_345x299.png",
+      "ancho": 345,
+      "alto": 299
+    },
+    {
+      "memberNum": 81,
+      "nombre": null,
+      "archivo": "pantallas/m081_523x406.png",
+      "ancho": 523,
+      "alto": 406
+    }
+  ],
+  "audios": [
+    {
+      "memberNum": 40,
+      "nombre": "click",
+      "archivo": "audio/m040_click.mp3"
+    }
+  ],
+  "textos": [
+    {
+      "memberNum": 18,
+      "nombre": null,
+      "texto": "Había una vez un comerciante que  vendía gorros. Encima de la cabeza se ponía un gorro café, que él usaba; encima del café se ponía los gorros amarillos, encima de éstos se ponía los azules, encima de los azules los verdes y sobre todos se ponía los rojos. Entonces se iba al pueblo y caminaba calle arriba, calle abajo, gritando: -Vendo gorros, a diez pesos los gorros."
+    },
+    {
+      "memberNum": 19,
+      "nombre": null,
+      "texto": "Un día nadie quería comprar gorros. Ni siquiera querían comprar un gorro rojo.  Bueno-pensó el comerciante-, estaría bueno que me tomara un descanso. Entonces se fue caminando hasta que salió del pueblo.\nAllí encontró un árbol; se acomodó allegado al tronco afirmando la cabeza con todos sus gorros y se quedó profundamente dormido."
+    },
+    {
+      "memberNum": 20,
+      "nombre": null,
+      "texto": "Durmió un largo rato, y cuando despertó lo primero que hizo fue tocar su cabeza a ver si estaban los gorros. Pero el único que pudo tocar fue el gorro café que él usaba. Entonces miró para el frente, miró a la derecha, pero tampoco vio nada."
+    },
+    {
+      "memberNum": 21,
+      "nombre": null,
+      "texto": "Entonces miró hacia arriba, a la copa del árbol.\n¿Y qué creen ustedes que vio?\nVio unos monos y cada uno tenía puesto un gorro. Unos se habían puesto los gorros amarillos, los otros los azules, otros los verdes y otros los rojos."
+    },
+    {
+      "memberNum": 22,
+      "nombre": null,
+      "texto": "-Oigan, monos -les dijo el comerciante, amenazándolos con el otro dedo-, devuélvanme mis gorros.  Pero lo único que hicieron los monos fue sacudir el dedo tal como lo hacía el comerciante y le contestaron:    -Tzs, tsz, tsz..."
+    },
+    {
+      "memberNum": 23,
+      "nombre": null,
+      "texto": "-Miren, monos- decía el comerciante, amenazándolos con el otro dedo-, devuélvanme mis gorros.\nPero los monos hicieron lo mismo con el otro dedo y le contestaron:\n-Tsz, tsz, tsz..."
+    },
+    {
+      "memberNum": 25,
+      "nombre": null,
+      "texto": "-Miren, monos -decía el comerciante, amenazándolos con la punta del pie-, devuélvanme mis gorros.\nPero los monos no hicieron otra cosa que amenazarlo con la punta del pie, diciendo:\nTsz, tsz, tsz...\n\n-Oigan, monos -le suplicó el comerciante, levantando el otro pie-, devuélvanme por favor mis gorros.\nPero los monos no hicieron otra cosa que levantar el otro pie y contestaron:\n-Tsz, tsz, tsz..."
+    },
+    {
+      "memberNum": 29,
+      "nombre": null,
+      "texto": "Entonces el comerciante se enojó tanto, que sacó su gorro café y ...\n\nlo tiró con rabia al suelo y...\n\ntodos los monos se sacaron los gorros y los tiraron al suelo..."
+    },
+    {
+      "memberNum": 34,
+      "nombre": null,
+      "texto": "Inmediatamente el comerciante recogió los gorros, encima de la cabeza se puso su gorro café, encima de éste los amarillos, después los azules, encima los verdes y sobre todos los rojos."
+    },
+    {
+      "memberNum": 35,
+      "nombre": null,
+      "texto": "Entonces se fue a la aldea, y anduvo calle arriba, calle abajo, gritando:\n- Vendo gorros, a diez pesos los gorros."
+    },
+    {
+      "memberNum": 75,
+      "nombre": null,
+      "texto": "No"
+    },
+    {
+      "memberNum": 76,
+      "nombre": null,
+      "texto": "Sí"
+    },
+    {
+      "memberNum": 77,
+      "nombre": null,
+      "texto": "¿Quieres imprimir este cuento?"
+    }
+  ]
+}

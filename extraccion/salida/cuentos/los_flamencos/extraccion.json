@@ -1,0 +1,247 @@
+{
+  "id": "los_flamencos",
+  "carpeta": "Los flamencos",
+  "exe": "FLAME.EXE",
+  "titulo": "Los Flamencos",
+  "color": "Rosado",
+  "colorHex": "#f07ad8",
+  "peliculasDir": 1,
+  "totalSprites": 38,
+  "totalPantallas": 7,
+  "totalAudios": 2,
+  "totalTextos": 33,
+  "cluts": [
+    "8bpp:clut0",
+    "32bpp:clut0"
+  ],
+  "pantallas": [
+    {
+      "memberNum": 30,
+      "nombre": null,
+      "archivo": "pantallas/m030_450x294.png",
+      "ancho": 450,
+      "alto": 294
+    },
+    {
+      "memberNum": 32,
+      "nombre": null,
+      "archivo": "pantallas/m032_406x271.png",
+      "ancho": 406,
+      "alto": 271
+    },
+    {
+      "memberNum": 34,
+      "nombre": null,
+      "archivo": "pantallas/m034_325x227.png",
+      "ancho": 325,
+      "alto": 227
+    },
+    {
+      "memberNum": 42,
+      "nombre": null,
+      "archivo": "pantallas/m042_311x260.png",
+      "ancho": 311,
+      "alto": 260
+    },
+    {
+      "memberNum": 43,
+      "nombre": null,
+      "archivo": "pantallas/m043_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 44,
+      "nombre": null,
+      "archivo": "pantallas/m044_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 47,
+      "nombre": null,
+      "archivo": "pantallas/m047_381x239.png",
+      "ancho": 381,
+      "alto": 239
+    }
+  ],
+  "audios": [
+    {
+      "memberNum": 2,
+      "nombre": "rana",
+      "archivo": "audio/m002_rana.mp3"
+    },
+    {
+      "memberNum": 51,
+      "nombre": "click",
+      "archivo": "audio/m051_click.mp3"
+    }
+  ],
+  "textos": [
+    {
+      "memberNum": 13,
+      "nombre": null,
+      "texto": "Cierta vez las víboras dieron un gran baile. Invitaron a las ranas y los sapos, a los flamencos y a los cocodrilos y los pescados.\nLos pescados, como no caminan, no pudieron \nbailar; pero siendo \nel baile a la orilla del río, \nlos pescados estaban asomados a la arena, \ny aplaudían con la cola..."
+    },
+    {
+      "memberNum": 14,
+      "nombre": null,
+      "texto": "Los sapos se habían \npegado escamas de \npescado en todo el cuerpo, \ny caminaban meneándose, \ncomo si nadaran.\n\nY cada vez que pasaban muy serios por la orilla del rio, los pescados les gritaban haciendoles burla. \n\nLos cocodrilos, para adornarse bien, se habían puesto en el pescuezo un collar de bananas, y fumaban cigarros paraguayos."
+    },
+    {
+      "memberNum": 15,
+      "nombre": null,
+      "texto": "Pero las que estaban hermosísimas eran la víboras. Todas, sin excepción, estaban vestidas con trajes de bailarina, del mismo color de cada víbora. Las víboras coloradas llevaban una pollerita de tul colorado; las verdes, una de tul verde; las amarillas, de tul amarillo y las yararaes, una pollerita de tul gris pintada con rayas de polvo de ladrillo y cenizas, porque así es el color de las yararaes."
+    },
+    {
+      "memberNum": 16,
+      "nombre": null,
+      "texto": "Y las más espléndidas de todas eran las víboras de coral, que estaban vestidas con larguísimas gasas rojas, blancas, y negras, y bailaban como serpentinas. Cuando las víboras danzaban y daban vueltas apoyadas en la punta de la cola, todos lo invitados aplaudían como locos.\nSólo los flamencos, que entonces tenían las patas blancas, y tienen ahora como antes la nariz muy gruesa y torcida, sólo los flamencos estaban tristes, porque como tienen muy poca inteligencia, no habían sabido como adornarse. \nEnvidiaban el traje de todos y sobre todo el de las víboras de coral."
+    },
+    {
+      "memberNum": 17,
+      "nombre": null,
+      "texto": "Cada vez que una víbora pasaba por delante de ellos, coqueteando y haciendo ondular las gasas de serpentina, los flamencos se morían de envidia.\nUn flamenco dijo entonces:\n-Yo sé lo que vamos a hacer, Vamos a ponernos medias coloradas, blancas y negras, y las víboras de coral se van a enamorar de nosotros.\nY levantando todos juntos el vuelo, cruzaron el río y fueron a golpear en un almacén del pueblo.\n-¡Tan tan!- pegaron con las patas.\n-¿Quién es?- respondió el almacenero.\n-Somos los flamencos. ¿Tiene medias coloradas, blancas y negras?.\n-No, no hay - contestó el almacenero-. ¿Están locos? En ninguna parte van a encontrar medias así."
+    },
+    {
+      "memberNum": 18,
+      "nombre": null,
+      "texto": "Los flamencos fueron entonces a otro almacén.\n-¡Tan tan! ¿Tiene medias coloradas, blancas y negras?\nEl almacenero contestó:\n-¿Cómo dicen? ¿Coloradas, blancas y negras? No hay medias así en ninguna parte. Ustedes están locos. ¿Quiénes son?\n-Somos los flamencos-\nrespondieron ellos.\nY el hombre dijo:\n- Entonces son con seguridad flamencos locos."
+    },
+    {
+      "memberNum": 19,
+      "nombre": null,
+      "texto": "Fueron entonces a otro almacén.\n-¡Tan-tan! ¿Tiene medias coloradas, blancas y negras?\nEl almacenero gritó:\n-¿De qué color? ¿Coloradas, blancas y negras? Solamente a pájaros narigudos como ustedes se les ocurre pedir medias así.\n¡Váyanse en seguida!\nY el hombre los echó con la escoba. Los flamencos recorrieron así todos los almacenes, y de todas partes los echaban como locos."
+    },
+    {
+      "memberNum": 20,
+      "nombre": null,
+      "texto": "Entonces un tatú, que había ido a tomar agua al río, se quiso burlar de los flamencos y les dijo, haciéndoles un gran saludo:\n-¡Buenas noches, señores flamencos! Yo sé lo que ustedes buscan. No van a encontrar medias así en ningún almacén. Tal vez haya en Buenos Aires, pero tendrán que pedirlas por encomienda postal. Mi cuñada, la lechuza, tiene medias así. Pídanselas, y ella les va a dar las medias colorada, blancas y negras.\nLos flamencos le dieron las gracias y se fueron volando a la cueva de la lechuza. Y le dijeron:\n-¡Buenas noches, lechuza! Venimos a pedirte las medias coloradas blancas y negras. Hoy es el gran baile de las víboras, y si nos ponemos esas medias, las víboras de coral se van a enamorar de nosotros."
+    },
+    {
+      "memberNum": 21,
+      "nombre": null,
+      "texto": "-¡Con mucho gusto!- respondió la lechuza- Esperen un segundo y vuelvo en seguida.\n\nY echando a volar, dejó solos a los flamencos; y al rato volvió con las medias. Pero no eran medias, sino cueros de víboras de coral, lindísimos cueros recién sacados a las víboras que la lechuza había cazado.\n\n-\"Aquí están las medias\"- les dijo la lechuza-. \"No se preocupen por nada, sino de una sola cosa: bailen toda la noche, bailen sin parar un momento, bailen de costado, de pico de cabeza, como ustedes quieran; pero no paren un momento, porque en vez de bailar, van entonces a llorar."
+    },
+    {
+      "memberNum": 22,
+      "nombre": null,
+      "texto": "Pero los flamencos, como son tan tontos, no comprendían bien qué peligro había para ellos en eso, y locos de alegría se pusieron los cueros de las víboras de coral como medias, metiendo las patas dentro de los cueros que eran como tubos. Y muy contentos se fueron volando al baile. \nCuando vieron a los \nflamencos con sus \nhermosísimas medias, \ntodos le tuvieron envidia.\nLas víboras querían bailar \ncon ellos únicamente, \ny como los flamencos \nno dejaban un momento \nde mover las patas, \nlas víboras no podían \nver bien de qué estaban \nhechas aquellas \npreciosas medias."
+    },
+    {
+      "memberNum": 23,
+      "nombre": null,
+      "texto": "Pero poco a poco, sin embargo, \nlas víboras comenzaron \na desconfiar. \ncuando los flamencos \npasaban bailando al lado de ellas, \nse agachaban hasta el suelo \npara ver bien.\nlas víboras de coral, sobre todo, \nestaban muy inquietas. \nNo apartaban la vista de las medias, \ny se agachaban también, tratando \nde tocar con la lengua las patas de los flamencos, porque la lengua de las víboras es como las manos de las personas. Pero los flamencos bailaban sin cesar, aunque estaban cansadísimos \ny ya no podían más."
+    },
+    {
+      "memberNum": 24,
+      "nombre": null,
+      "texto": "Las víboras de coral, que conocieron esto, pidieron en seguida a las ranas sus farolitos, que eran bichitos de luz, y esperaron todas juntas a que los flamencos se cayeran de cansados. Efectivamente, un minuto después, un flamenco, que ya no podía más, tropezó con el cigarro de un yacaré , se tambaleó y cayó de costado.\nEn seguida las víboras de coral corrieron con sus farolitos, y alumbraron bien las patas de los flamencos. Y vieron qué eran aquellas medias, y lanzaron un silbido que se oyó desde la otra orilla del Paraná."
+    },
+    {
+      "memberNum": 25,
+      "nombre": null,
+      "texto": "-¡No son medias!- gritaron las víboras- ¡Sabemos lo que es!\n¡Nos han engañado! Los flamencos han matado a nuestras hermanas y se han puesto sus cueros como medias! ¡Las medias que tienen son de víboras de coral!\nAl oír esto, los flamencos, llenos de miedo porque estaban descubiertos, quisieron volar; pero estaban tan cansados que no pudieron levantar una sola ala. Entonces las víboras de coral se lanzaron sobre ellos, y enroscándose en sus patas les deshicieron a mordiscos las medias."
+    },
+    {
+      "memberNum": 26,
+      "nombre": null,
+      "texto": "Les arrancaban las medias a pedazos, enfurecidas, y les mordían también las patas, para que murieran.\nLos flamencos, locos de dolor, saltaban de un lado para otro sin que las víboras de coral se desenroscaran de sus patas. Hasta que al fin, viendo que ya no quedaba un pedazo de media, las víboras las dejaron libres, cansadas y arreglándose las gasas de sus trajes de baile.\nAdemás, las víboras de coral estaban seguras de que los flamencos iban a morir, porque la mitad, por lo menos, de las víboras de coral que los habían mordido eran venenosas."
+    },
+    {
+      "memberNum": 27,
+      "nombre": null,
+      "texto": "Pero los flamencos no murieron. Corrieron a echarse al agua, sintiendo un grandísimo dolor. Gritaban de dolor, y sus patas, que eran blancas, estaban entonces coloradas por el veneno de las víboras. Pasaron días y días, y siempre sentían terrible ardor en las patas, y las tenían siempre de color de sangre, porque estaban envenenadas."
+    },
+    {
+      "memberNum": 28,
+      "nombre": null,
+      "texto": "Hace de eso muchísimo tiempo. Y ahora todavía están los flamencos casi todo el día con sus patas coloradas metidas en el agua, tratando de calmar el ardor que sienten en ellas.\nA veces se apartan de la orilla, y dan algunas pasos por tierra, para ver cómo se hallan. Pero los dolores del veneno vuelven en seguida, y corren a meterse en el agua. A veces el ardor que sienten es tan grande, que encogen una pata y quedan así horas enteras, porque no pueden estirarla."
+    },
+    {
+      "memberNum": 29,
+      "nombre": null,
+      "texto": "Esta es la historia de los flamencos, que antes tenían las patas blancas y ahora las tienen coloradas. Todos los pescados saben por qué es, y se burlan de ellos. Pero los flamencos, mientras se curan en el agua, no pierden ocasión de vengarse, comiéndose a cuanto pescadito se acerca demasiado a burlarse de ellos."
+    },
+    {
+      "memberNum": 45,
+      "nombre": null,
+      "texto": "Horacio Quiroga"
+    },
+    {
+      "memberNum": 52,
+      "nombre": null,
+      "texto": "FIN"
+    },
+    {
+      "memberNum": 53,
+      "nombre": null,
+      "texto": "FIN"
+    },
+    {
+      "memberNum": 54,
+      "nombre": null,
+      "texto": "LAS MEDIAS DE LOS FLAMENCOS\n\nHoracio Quiroga\n\nCierta vez las víboras dieron un gran baile. Invitaron a las ranas y los sapos, a los flamencos y a los cocodrilos y los pescados.\nLos pescados, como no caminan, no pudieron bailar; pero siendo el baile a la orilla del río, los pescados estaban asomados a la arena, y aplaudían con la cola...\nLos sapos se habían pegado escamas de pescado en todo el cuerpo, y caminaban meneándose, como si nadaran.\nY cada vez que pasaban muy serios por la orilla del rio, los pescados les gritaban haciendoles burla. \nLos cocodrilos, para adornarse bien, se habían puesto en el pescuezo un collar de bananas, y fumaban cigarros paraguayos.\nPero las que estaban hermosísimas eran la víboras. Todas, sin excepción, estaban vestidas con trajes de bailarina, del mismo color de cada víbora."
+    },
+    {
+      "memberNum": 55,
+      "nombre": null,
+      "texto": "Las víboras coloradas llevaban una pollerita de tul colorado; las verdes, una de tul verde; las amarillas, de tul amarillo y las yararaes, una pollerita de tul gris pintada con rayas de polvo de ladrillo y cenizas, porque así es el color de las yararaes.\nY las más espléndidas de todas eran las víboras de coral, que estaban vestidas con larguísimas gasas rojas, blancas, y negras, y bailaban como serpentinas. Cuando las víboras danzaban y daban vueltas apoyadas en la punta de la cola, todos los invitados aplaudían como locos.\nSólo los flamencos, que entonces tenían las patas blancas, y tienen ahora como antes la nariz muy gruesa y torcida, sólo los flamencos estaban tristes, porque como tienen muy poca inteligencia, no habían sabido como adornarse.  Envidiaban el traje de todos y sobre todo el de las víboras de coral. Cada vez que una víbora pasaba por delante de ellos, coqueteando y haciendo ondular las gasas de serpentina, los flamencos se morían de envidia."
+    },
+    {
+      "memberNum": 56,
+      "nombre": null,
+      "texto": "Un flamenco dijo entonces:\n-\"Yo sé lo que vamos a hacer. Vamos a ponernos medias coloradas, blancas y negras, y las víboras de coral se van a enamorar de nosotros\"-.\nY levantando todos juntos el vuelo, cruzaron el río y fueron a golpear en un almacén del pueblo.\n\n-\"¡Tan tan!\"- pegaron con las patas.\n\n-\"¿Quién es?\"- respondió el almacenero.\n\n-\"Somos los flamencos. ¿Tiene medias coloradas, blancas y negras?\".\n\n-\"No, no hay\" - contestó el almacenero-. \"¿Están locos? En ninguna parte van a encontrar medias así\".\n\nLos flamencos fueron entonces a otro almacén. -\"¡Tan tan! ¿Tiene medias coloradas, blancas y negras?\""
+    },
+    {
+      "memberNum": 57,
+      "nombre": null,
+      "texto": "El almacenero contestó:\"¿Cómo dicen? ¿Coloradas, blancas y negras? No hay medias así en ninguna parte. Ustedes están locos. ¿Quiénes son?\".-\n\n-\"Somos los flamencos\"-respondieron ellos.\n\nY el hombre dijo:\n-\"Entonces son con seguridad flamencos locos\".\n\nFueron entonces a otro almacén.\n-\"¡Tan-tan! ¿Tiene medias coloradas, blancas y negras?\"\n\nEl almacenero gritó:\n-\"¿De qué color? ¿Coloradas, blancas y negras? Solamente a pájaros narigudos como ustedes se les ocurre pedir medias así.\n¡Váyanse en seguida!\"\n\nY el hombre los echó con la escoba. Los flamencos recorrieron así todos los almacenes, y de todas partes los echaban como locos."
+    },
+    {
+      "memberNum": 58,
+      "nombre": null,
+      "texto": "Entonces un tatú, que había ido a tomar agua al río, se quiso burlar de los flamencos y les dijo, haciéndoles un gran saludo:\n\n-\"¡Buenas noches, señores flamencos! Yo sé lo que ustedes buscan. No van a encontrar medias así en ningún almacén. Tal vez haya en Buenos Aires, pero tendrán que pedirlas por encomienda postal. Mi cuñada, la lechuza, tiene medias así. Pídanselas, y ella les va a dar las medias colorada, blancas y negras\".\n\nLos flamencos le dieron las gracias y se fueron volando a la cueva de la lechuza. Y le dijeron:\n-\"¡Buenas noches, lechuza! Venimos a pedirte las medias coloradas blancas y negras. Hoy es el gran baile de las víboras, y si nos ponemos esas medias, las víboras de coral se van a enamorar de nosotros\".\n\n-\"¡Con mucho gusto!\"- respondió la lechuza- \"Esperen un segundo y vuelvo en seguida\"."
+    },
+    {
+      "memberNum": 59,
+      "nombre": null,
+      "texto": "Y echando a volar, dejó solos a los flamencos; y al rato volvió con las medias. Pero no eran medias, sino cueros de víboras de coral, lindísimos cueros recién sacados a las víboras que la lechuza había cazado.\n\n-\"Aquí están las medias\"- les dijo la lechuza-. \"No se preocupen por nada, sino de una sola cosa: bailen toda la noche, bailen sin parar un momento, bailen de costado, de pico de cabeza, como ustedes quieran; pero no paren un momento, porque en vez de bailar, van entonces a llorar\".\n\nPero los flamencos, como son tan tontos, no comprendían bien qué peligro había para ellos en eso, y locos de alegría se pusieron los cueros de las víboras de coral como medias, metiendo las patas dentro de los cueros que eran como tubos. Y muy contentos se fueron volando al baile."
+    },
+    {
+      "memberNum": 60,
+      "nombre": null,
+      "texto": "Cuando vieron a los flamencos con sus hermosísimas medias, \ntodos le tuvieron envidia. Las víboras querían bailar con ellos únicamente, y como los flamencos no dejaban un momento de mover las patas, las víboras no podían ver bien de qué estaban hechas aquellas preciosas medias. Pero poco a poco, sin embargo, las víboras comenzaron a desconfiar. \nCuando los flamencos pasaban bailando al lado de ellas, se agachaban hasta el suelo para ver bien. Las víboras de coral, sobre todo, estaban muy inquietas. No apartaban la vista de las medias, y se agachaban también, tratando de tocar con la lengua las patas de los flamencos, porque la lengua de las víboras es como las manos de las personas. Pero los flamencos bailaban sin cesar, aunque estaban cansadísimos y ya no podían más.\nLas víboras de coral, que conocieron esto, pidieron en seguida a las ranas sus farolitos, que eran bichitos de luz, y esperaron todas juntas a que los flamencos se cayeran de cansados. Efectivamente, un minuto después, un flamenco, que ya no podía más, tropezó con el cigarro de un yacaré , se tambaleó y cayó de costado."
+    },
+    {
+      "memberNum": 61,
+      "nombre": null,
+      "texto": "En seguida las víboras de coral corrieron con sus farolitos, y alumbraron bien las patas de los flamencos. Y vieron qué eran aquellas medias, y lanzaron un silbido que se oyó desde la otra orilla del Paraná.\n\n-\"¡No son medias!\"- gritaron las víboras- \"¡Sabemos lo que es!¡Nos han engañado! ¡Los flamencos han matado a nuestras hermanas y se han puesto sus cueros como medias! ¡Las medias que tienen son de víboras de coral!\"\n\nAl oír esto, los flamencos, llenos de miedo porque estaban descubiertos, quisieron volar; pero estaban tan cansados que no pudieron levantar una sola ala. Entonces las víboras de coral se lanzaron sobre ellos, y enroscándose en sus patas les deshicieron a mordiscos las medias.\nLes arrancaban las medias a pedazos, enfurecidas, y les mordían también las patas, para que murieran."
+    },
+    {
+      "memberNum": 62,
+      "nombre": null,
+      "texto": "Los flamencos, locos de dolor, saltaban de un lado para otro sin que las víboras de coral se deseroscaran de sus patas. Hasta que al fin, viendo que ya no quedaba un pedazo de media, las víboras las dejaron libres, cansadas y arreglándose las gasas de sus trajes de baile.\nAdemás, las víboras de coral estaban seguras de que los flamencos iban a morir, porque la mitad, por lo menos, de las víboras de coral que los habían mordido eran venenosas.\nPero los flamencos no murieron. Corrieron a echarse al agua, sintiendo un grandísimo dolor. Gritaban de dolor, y sus patas, que eran balncas, estaban entonces coloradas por el veneno de las víboras. Pasaron días y días, y siempre sentían terrible ardor en las patas, y las tenían siempre de color de sangre, porque estaban envenenadas.\nHace de eso muchísimo tiempo. Y ahora todavía están los flamencos casi todo el día con sus patas coloradas metidas en el agua, tratando de calmar el ardor que sienten en ellas."
+    },
+    {
+      "memberNum": 63,
+      "nombre": null,
+      "texto": "A veces se apartan de la orilla, y dan algunas pasos por tierra, para ver cómo se hallan. Pero los dolores del veneno vuelven en seguida, y corren a meterse en el agua. A veces el ardor que sienten es tan grande, que encogen una pata y quedan así horas enteras, porque no pueden estirarla.\n\nEsta es la historia de los flamencos, que antes tenían las patas blancas y ahora las tienen coloradas. Todos los pescados saben por qué es, y se burlan de ellos. Pero los flamencos, mientras se curan en el agua, no pierden ocasión de vengarse, comiéndose a cuanto pescadito se acerca demasiado a burlarse de ellos."
+    },
+    {
+      "memberNum": 68,
+      "nombre": null,
+      "texto": "Sí"
+    },
+    {
+      "memberNum": 69,
+      "nombre": null,
+      "texto": "No"
+    },
+    {
+      "memberNum": 70,
+      "nombre": null,
+      "texto": "¿Quieres imprimir este cuento?"
+    }
+  ]
+}

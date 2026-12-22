@@ -1,0 +1,2186 @@
+[
+  {
+    "origen": "MANUAL/Contenido/IMG1/IMAGE1.GIF",
+    "archivo": "manual_grandes/Contenido_IMG1_IMAGE1_850x480.gif",
+    "ancho": 850,
+    "alto": 480,
+    "area": 408000,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r3_512x384.png",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r4_512x384.png",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r5_512x384.png",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r6_512x384.png",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r24_512x384.png",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r26_512x384.png",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r28_512x384.png",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r30_512x384.png",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r37_512x384.png",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE1.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE1_512x384.gif",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE2.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE2_512x384.gif",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE3.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE3_512x384.gif",
+    "ancho": 512,
+    "alto": 384,
+    "area": 196608,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r25_510x382.png",
+    "ancho": 510,
+    "alto": 382,
+    "area": 194820,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r27_508x382.png",
+    "ancho": 508,
+    "alto": 382,
+    "area": 194056,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r36_480x343.png",
+    "ancho": 480,
+    "alto": 343,
+    "area": 164640,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r44_416x346.png",
+    "ancho": 416,
+    "alto": 346,
+    "area": 143936,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r45_416x346.png",
+    "ancho": 416,
+    "alto": 346,
+    "area": 143936,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/4.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_4_371x320.gif",
+    "ancho": 371,
+    "alto": 320,
+    "area": 118720,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/57.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_57_320x369.gif",
+    "ancho": 320,
+    "alto": 369,
+    "area": 118080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE71.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE71_320x369.gif",
+    "ancho": 320,
+    "alto": 369,
+    "area": 118080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE129.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE129_320x367.gif",
+    "ancho": 320,
+    "alto": 367,
+    "area": 117440,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE62.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE62_320x367.gif",
+    "ancho": 320,
+    "alto": 367,
+    "area": 117440,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE80.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE80_320x367.gif",
+    "ancho": 320,
+    "alto": 367,
+    "area": 117440,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE81.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE81_320x367.gif",
+    "ancho": 320,
+    "alto": 367,
+    "area": 117440,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE84.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE84_320x365.gif",
+    "ancho": 320,
+    "alto": 365,
+    "area": 116800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE2.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE2_320x322.gif",
+    "ancho": 320,
+    "alto": 322,
+    "area": 103040,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE51.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE51_320x322.gif",
+    "ancho": 320,
+    "alto": 322,
+    "area": 103040,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/56.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_56_320x301.gif",
+    "ancho": 320,
+    "alto": 301,
+    "area": 96320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/58.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_58_320x301.gif",
+    "ancho": 320,
+    "alto": 301,
+    "area": 96320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE70.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE70_320x301.gif",
+    "ancho": 320,
+    "alto": 301,
+    "area": 96320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE31.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE31_320x295.gif",
+    "ancho": 320,
+    "alto": 295,
+    "area": 94400,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE110.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE110_320x292.gif",
+    "ancho": 320,
+    "alto": 292,
+    "area": 93440,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE126.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE126_320x292.gif",
+    "ancho": 320,
+    "alto": 292,
+    "area": 93440,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE30.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE30_320x292.gif",
+    "ancho": 320,
+    "alto": 292,
+    "area": 93440,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE47.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE47_320x292.gif",
+    "ancho": 320,
+    "alto": 292,
+    "area": 93440,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE8.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE8_372x243.gif",
+    "ancho": 372,
+    "alto": 243,
+    "area": 90396,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE85.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE85_286x314.gif",
+    "ancho": 286,
+    "alto": 314,
+    "area": 89804,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/20.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_20_320x276.gif",
+    "ancho": 320,
+    "alto": 276,
+    "area": 88320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG5/15.GIF",
+    "archivo": "manual_grandes/Contenido_IMG5_15_320x275.gif",
+    "ancho": 320,
+    "alto": 275,
+    "area": 88000,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/1.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_1_293x300.gif",
+    "ancho": 293,
+    "alto": 300,
+    "area": 87900,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/6.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_6_320x262.gif",
+    "ancho": 320,
+    "alto": 262,
+    "area": 83840,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE9.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE9_320x262.gif",
+    "ancho": 320,
+    "alto": 262,
+    "area": 83840,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE7.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE7_320x262.gif",
+    "ancho": 320,
+    "alto": 262,
+    "area": 83840,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE60.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE60_320x253.gif",
+    "ancho": 320,
+    "alto": 253,
+    "area": 80960,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/18.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_18_320x250.gif",
+    "ancho": 320,
+    "alto": 250,
+    "area": 80000,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE59.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE59_320x247.gif",
+    "ancho": 320,
+    "alto": 247,
+    "area": 79040,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE50.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE50_320x245.gif",
+    "ancho": 320,
+    "alto": 245,
+    "area": 78400,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE91.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE91_320x244.gif",
+    "ancho": 320,
+    "alto": 244,
+    "area": 78080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE106.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE106_320x242.gif",
+    "ancho": 320,
+    "alto": 242,
+    "area": 77440,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/42.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_42_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE104.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE104_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE105.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE105_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE107.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE107_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE108.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE108_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE109.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE109_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE25.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE25_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE43.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE43_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE44.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE44_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE45.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE45_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE46.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE46_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE48.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE48_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE49.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE49_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE98.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE98_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE52.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE52_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE53.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE53_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE54.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE54_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE55.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE55_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE87.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE87_320x241.gif",
+    "ancho": 320,
+    "alto": 241,
+    "area": 77120,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r2_217x354.png",
+    "ancho": 217,
+    "alto": 354,
+    "area": 76818,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/71.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_71_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/0_1.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_0_1_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/13.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_13_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/14.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_14_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/15.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_15_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/16.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_16_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/17.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_17_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/19.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_19_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/21.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_21_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/22.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_22_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/23.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_23_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/25.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_25_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/26.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_26_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/27.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_27_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/28.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_28_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/29.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_29_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/30.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_30_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/31.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_31_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/32.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_32_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/36.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_36_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/67.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_67_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/67_B.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_67_B_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/67_C.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_67_C_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/68_B.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_68_B_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/69.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_69_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE112.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE112_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE113.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE113_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE119.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE119_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE120.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE120_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE123.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE123_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE124.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE124_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE125.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE125_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE130.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE130_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE131.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE131_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE150.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE150_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE18.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE18_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE19.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE19_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE22.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE22_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE24.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE24_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE73.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE73_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE88.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE88_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE89.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE89_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE92.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE92_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE93.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE93_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE94.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE94_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE97.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE97_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG5/4B.GIF",
+    "archivo": "manual_grandes/Contenido_IMG5_4B_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE5.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE5_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE86.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE86_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE88.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE88_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE1.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE1_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE10.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE10_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE11.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE11_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE12.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE12_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE13.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE13_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE18.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE18_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE19.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE19_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE2.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE2_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE20.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE20_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE6.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE6_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE7.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE7_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE8.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE8_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/PAGEMILL/IMAGE9.GIF",
+    "archivo": "manual_grandes/Contenido_PAGEMILL_IMAGE9_320x240.gif",
+    "ancho": 320,
+    "alto": 240,
+    "area": 76800,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/16.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_16_320x239.gif",
+    "ancho": 320,
+    "alto": 239,
+    "area": 76480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/72.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_72_320x239.gif",
+    "ancho": 320,
+    "alto": 239,
+    "area": 76480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE114.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE114_320x239.gif",
+    "ancho": 320,
+    "alto": 239,
+    "area": 76480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE115.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE115_320x239.gif",
+    "ancho": 320,
+    "alto": 239,
+    "area": 76480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE117.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE117_320x239.gif",
+    "ancho": 320,
+    "alto": 239,
+    "area": 76480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE118.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE118_320x239.gif",
+    "ancho": 320,
+    "alto": 239,
+    "area": 76480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE66.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE66_320x239.gif",
+    "ancho": 320,
+    "alto": 239,
+    "area": 76480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE67.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE67_320x239.gif",
+    "ancho": 320,
+    "alto": 239,
+    "area": 76480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE87.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE87_320x239.gif",
+    "ancho": 320,
+    "alto": 239,
+    "area": 76480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE25.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE25_320x239.gif",
+    "ancho": 320,
+    "alto": 239,
+    "area": 76480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE116.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE116_320x238.gif",
+    "ancho": 320,
+    "alto": 238,
+    "area": 76160,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE12.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE12_320x237.gif",
+    "ancho": 320,
+    "alto": 237,
+    "area": 75840,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE127.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE127_320x237.gif",
+    "ancho": 320,
+    "alto": 237,
+    "area": 75840,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE90.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE90_320x237.gif",
+    "ancho": 320,
+    "alto": 237,
+    "area": 75840,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG5/4A.GIF",
+    "archivo": "manual_grandes/Contenido_IMG5_4A_320x236.gif",
+    "ancho": 320,
+    "alto": 236,
+    "area": 75520,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/20.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_20_307x243.gif",
+    "ancho": 307,
+    "alto": 243,
+    "area": 74601,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE30.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE30_307x243.gif",
+    "ancho": 307,
+    "alto": 243,
+    "area": 74601,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE38.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE38_306x242.gif",
+    "ancho": 306,
+    "alto": 242,
+    "area": 74052,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE55.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE55_320x231.gif",
+    "ancho": 320,
+    "alto": 231,
+    "area": 73920,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE79.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE79_318x231.gif",
+    "ancho": 318,
+    "alto": 231,
+    "area": 73458,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE100.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE100_283x259.gif",
+    "ancho": 283,
+    "alto": 259,
+    "area": 73297,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE101.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE101_283x259.gif",
+    "ancho": 283,
+    "alto": 259,
+    "area": 73297,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE11.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE11_320x229.gif",
+    "ancho": 320,
+    "alto": 229,
+    "area": 73280,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE96.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE96_320x229.gif",
+    "ancho": 320,
+    "alto": 229,
+    "area": 73280,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/59.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_59_320x228.gif",
+    "ancho": 320,
+    "alto": 228,
+    "area": 72960,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG3/66_B.GIF",
+    "archivo": "manual_grandes/Contenido_IMG3_66_B_320x228.gif",
+    "ancho": 320,
+    "alto": 228,
+    "area": 72960,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE82.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE82_320x226.gif",
+    "ancho": 320,
+    "alto": 226,
+    "area": 72320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE83.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE83_320x226.gif",
+    "ancho": 320,
+    "alto": 226,
+    "area": 72320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/21.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_21_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/24.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_24_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/25.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_25_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/26.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_26_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/28.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_28_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/34.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_34_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/8.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_8_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG5/14.GIF",
+    "archivo": "manual_grandes/Contenido_IMG5_14_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE15.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE15_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE31.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE31_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE34.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE34_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE37.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE37_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE38.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE38_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE39.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE39_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE46.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE46_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE9.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE9_320x216.gif",
+    "ancho": 320,
+    "alto": 216,
+    "area": 69120,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/7.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_7_320x214.gif",
+    "ancho": 320,
+    "alto": 214,
+    "area": 68480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE35.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE35_320x212.gif",
+    "ancho": 320,
+    "alto": 212,
+    "area": 67840,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE6.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE6_320x212.gif",
+    "ancho": 320,
+    "alto": 212,
+    "area": 67840,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/59.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_59_320x202.gif",
+    "ancho": 320,
+    "alto": 202,
+    "area": 64640,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE76.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE76_320x202.gif",
+    "ancho": 320,
+    "alto": 202,
+    "area": 64640,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/46.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_46_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/51.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_51_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/60.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_60_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/64.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_64_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/66.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_66_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/67.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_67_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE54.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE54_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE56.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE56_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE58.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE58_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE65.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE65_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE66.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE66_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE77.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE77_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE79.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE79_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE81.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE81_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE82.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE82_320x201.gif",
+    "ancho": 320,
+    "alto": 201,
+    "area": 64320,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE61.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE61_297x215.gif",
+    "ancho": 297,
+    "alto": 215,
+    "area": 63855,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/12.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_12_320x199.gif",
+    "ancho": 320,
+    "alto": 199,
+    "area": 63680,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/32.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_32_320x199.gif",
+    "ancho": 320,
+    "alto": 199,
+    "area": 63680,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/37.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_37_320x199.gif",
+    "ancho": 320,
+    "alto": 199,
+    "area": 63680,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE21.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE21_320x199.gif",
+    "ancho": 320,
+    "alto": 199,
+    "area": 63680,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE44.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE44_320x199.gif",
+    "ancho": 320,
+    "alto": 199,
+    "area": 63680,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE49.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE49_320x199.gif",
+    "ancho": 320,
+    "alto": 199,
+    "area": 63680,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE96.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE96_320x199.gif",
+    "ancho": 320,
+    "alto": 199,
+    "area": 63680,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/50.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_50_320x198.gif",
+    "ancho": 320,
+    "alto": 198,
+    "area": 63360,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE36.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE36_320x196.gif",
+    "ancho": 320,
+    "alto": 196,
+    "area": 62720,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/10.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_10_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/11A.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_11A_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/11B.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_11B_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/13.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_13_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/14.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_14_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/22.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_22_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/23.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_23_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/29.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_29_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/3.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_3_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/30.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_30_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/35.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_35_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE10.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE10_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE12.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE12_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE13.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE13_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE16.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE16_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE17.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE17_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE18.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE18_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE19.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE19_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE20.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE20_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE22.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE22_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE23.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE23_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE32.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE32_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE33.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE33_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE35.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE35_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE36.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE36_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE41.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE41_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE42.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE42_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE47.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE47_320x194.gif",
+    "ancho": 320,
+    "alto": 194,
+    "area": 62080,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE11.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE11_319x193.gif",
+    "ancho": 319,
+    "alto": 193,
+    "area": 61567,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE14.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE14_319x193.gif",
+    "ancho": 319,
+    "alto": 193,
+    "area": 61567,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/39A.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_39A_320x189.gif",
+    "ancho": 320,
+    "alto": 189,
+    "area": 60480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG2/39B.GIF",
+    "archivo": "manual_grandes/Contenido_IMG2_39B_320x189.gif",
+    "ancho": 320,
+    "alto": 189,
+    "area": 60480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMGN/IMAGE50.GIF",
+    "archivo": "manual_grandes/Contenido_IMGN_IMAGE50_320x189.gif",
+    "ancho": 320,
+    "alto": 189,
+    "area": 60480,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG4/IMAGE64.GIF",
+    "archivo": "manual_grandes/Contenido_IMG4_IMAGE64_320x188.gif",
+    "ancho": 320,
+    "alto": 188,
+    "area": 60160,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG5/11.GIF",
+    "archivo": "manual_grandes/Contenido_IMG5_11_308x194.gif",
+    "ancho": 308,
+    "alto": 194,
+    "area": 59752,
+    "bpp": 8
+  },
+  {
+    "origen": "MANUAL/Contenido/IMG5/12.GIF",
+    "archivo": "manual_grandes/Contenido_IMG5_12_320x185.gif",
+    "ancho": 320,
+    "alto": 185,
+    "area": 59200,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r1_57x43.png",
+    "ancho": 57,
+    "alto": 43,
+    "area": 2451,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r7_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r8_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r9_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r10_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r11_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r12_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r13_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r14_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r15_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r16_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r17_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r18_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r19_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r20_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r21_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r22_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r23_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r29_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r31_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r32_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r33_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r34_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r35_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r38_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r39_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r40_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_r41_36x36.png",
+    "ancho": 36,
+    "alto": 36,
+    "area": 1296,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_id201_33x34.png",
+    "ancho": 33,
+    "alto": 34,
+    "area": 1122,
+    "bpp": 8
+  },
+  {
+    "origen": "plaza_exe (NE RT_BITMAP)",
+    "archivo": "exe_recursos/plaza_exe_ne_id202_33x34.png",
+    "ancho": 33,
+    "alto": 34,
+    "area": 1122,
+    "bpp": 4
+  }
+]

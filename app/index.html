@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#141816">
+  <title>La Plaza 2.2</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="assets/plaza_ui/app_icon_512.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="viewport">
+    <!-- 1. PANTALLA DE BIENVENIDA (SPLASH ORIGINAL r36) -->
+    <section id="view-splash" class="screen is-active" aria-label="Bienvenida a La Plaza">
+      <div class="stage-wrap stage-wrap-splash">
+        <div class="stage stage-splash">
+          <img
+            class="scene-img"
+            src="assets/plaza_ui/exe_recursos/plaza_exe_ne_r36_480x343.png"
+            alt="La Plaza 2.2 — Proyecto Enlaces, Marzo 1997"
+            width="480"
+            height="343"
+          >
+          <div class="splash-actions">
+            <button type="button" class="retro-btn retro-btn-primary" data-route="plaza">
+              Entrar a La Plaza
+            </button>
+            <button type="button" class="retro-btn" id="btn-open-credits">
+              Créditos
+            </button>
+          </div>
+        </div>
+
+        <aside class="dev-notice-bar win95-footer" aria-label="Aviso de desarrollo">
+          <div class="dev-notice-head">
+            <strong>App en desarrollo — Un proyecto de <a href="https://chilein.cl" target="_blank" rel="noopener">chilein.cl</a></strong>
+          </div>
+          <p class="dev-notice-text">
+            Pronto se irán mejorando detalles y sumando más contenido. Este proyecto seguirá creciendo. Si tienes dudas, encontraste un error o quieres que arreglemos algo, escríbenos a <a href="mailto:app@chilein.cl">app@chilein.cl</a>.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. ESCENA PRINCIPAL: LA PLAZA (r4 512x384) -->
+    <section id="view-plaza" class="screen" aria-label="Mapa principal de La Plaza" hidden>
+      <div class="stage-wrap">
+        <div class="stage stage-4x3">
+          <img
+            class="scene-img"
+            src="assets/plaza_ui/exe_recursos/plaza_exe_ne_r4_512x384.png"
+            alt="Mapa de La Plaza: Centro Cultural, Correo, Museo y Kiosco"
+            width="512"
+            height="384"
+          >
+
+          <!-- Zonas activas sobre los 4 edificios originales de La Plaza -->
+          <button
+            type="button"
+            class="hotspot hotspot-active"
+            style="left: 0%; top: 2%; width: 27%; height: 45%;"
+            data-route="cultural"
+            aria-label="Entrar al Centro Cultural"
+          >
+            <span class="hotspot-tip">Centro Cultural</span>
+          </button>
+
+          <button
+            type="button"
+            class="hotspot hotspot-active"
+            style="left: 31%; top: 20%; width: 39%; height: 29%;"
+            data-route="correo"
+            aria-label="Entrar al Correo"
+          >
+            <span class="hotspot-tip">Correo</span>
+          </button>
+
+          <button
+            type="button"
+            class="hotspot hotspot-active"
+            style="left: 72%; top: 4%; width: 28%; height: 46%;"
+            data-route="museo"
+            aria-label="Entrar al Museo"
+          >
+            <span class="hotspot-tip">Museo</span>
+          </button>
+
+          <button
+            type="button"
+            class="hotspot hotspot-active"
+            style="left: 8%; top: 59%; width: 25%; height: 39%;"
+            data-route="kiosco"
+            aria-label="Entrar al Kiosco de Cuentos"
+          >
+            <span class="hotspot-tip">Kiosco</span>
+          </button>
+        </div>
+
+        <!-- Pie único compacto tipo Win95 -->
+        <div class="stage-footer-bar win95-footer">
+          <span class="win95-status-field" id="plaza-status">La Plaza 2.2 · App en desarrollo (chilein.cl)</span>
+          <div class="hud-actions">
+            <button type="button" class="win95-btn win95-btn-xs" data-route="splash">Portada</button>
+            <button type="button" class="win95-btn win95-btn-xs" id="btn-plaza-credits">Créditos</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERIOR DEL MUSEO (r37 512x384) -->
+    <section id="view-museo" class="screen" aria-label="Interior del Museo de La Plaza" hidden>
+      <div class="stage-wrap">
+        <div class="stage stage-4x3">
+          <img
+            class="scene-img"
+            src="assets/plaza_ui/exe_recursos/plaza_exe_ne_r37_512x384.png"
+            alt="Interior del Museo de La Plaza con pedestales"
+            width="512"
+            height="384"
+          >
+
+          <!-- Pedestal interactivo 1: Pueblo de la Prevención -->
+          <button
+            type="button"
+            class="museo-pedestal"
+            style="left: 0.4%; top: 8.5%; width: 13.8%; height: 22.5%;"
+            data-route="pueblo"
+            aria-label="Abrir Pueblo de la Prevención"
+          >
+            <span class="pedestal-frame">
+              <img id="pedestal-pueblo-thumb" src="" alt="" hidden>
+              <span class="pedestal-fallback">ACHS</span>
+            </span>
+            <span class="pedestal-plaque">Pueblo de la Prevención</span>
+          </button>
+
+          <!-- Pedestal interactivo 2: Centro de Anatomía -->
+          <button
+            type="button"
+            class="museo-pedestal"
+            style="left: 19.2%; top: 8.5%; width: 13.8%; height: 22.5%;"
+            data-route="anatomia"
+            aria-label="Abrir Centro de Anatomía"
+          >
+            <span class="pedestal-frame pedestal-frame-anat">
+              <img
+                src="assets/centro_anatomia/ui/pantallas/portada_c0179_512x384.png"
+                alt="Centro de Anatomía"
+              >
+            </span>
+            <span class="pedestal-plaque">Centro de Anatomía</span>
+          </button>
+
+          <!-- Pedestal interactivo 3: Dibujador / Crear Cara -->
+          <button
+            type="button"
+            class="museo-pedestal"
+            style="left: 38%; top: 8.5%; width: 13.8%; height: 22.5%;"
+            data-route="dibujo"
+            aria-label="Abrir Dibujador y Creador de Caras"
+          >
+            <span class="pedestal-frame">
+              <img
+                src="assets/centro_anatomia/ui/pantallas/dibuja_c2016_512x384.png"
+                alt="Dibujador y Crear Cara"
+              >
+            </span>
+            <span class="pedestal-plaque">Crear Cara / Dibujo</span>
+          </button>
+
+          <!-- Botón nativo 36x36 Volver a La Plaza -->
+          <button
+            type="button"
+            class="native-icon-btn"
+            style="right: 12px; bottom: 12px;"
+            data-route="plaza"
+            title="Volver a La Plaza"
+            aria-label="Volver a La Plaza"
+          >
+            <img
+              src="assets/plaza_ui/exe_recursos/plaza_exe_ne_r29_36x36.png"
+              alt="Volver a La Plaza"
+              width="36"
+              height="36"
+            >
+          </button>
+        </div>
+
+        <div class="stage-footer-bar win95-footer">
+          <span class="win95-status-field">Museo · Elige un programa</span>
+          <div class="hud-actions">
+            <button type="button" class="win95-btn win95-btn-xs" data-route="pueblo">Pueblo</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-route="anatomia">Anatomía</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-route="dibujo">Crear Cara</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERIOR DEL KIOSCO (r25 510x382) -->
+    <section id="view-kiosco" class="screen" aria-label="Interior del Kiosco de Cuentos" hidden>
+      <div class="stage stage-4x3">
+        <img
+          class="scene-img"
+          src="assets/plaza_ui/exe_recursos/plaza_exe_ne_r25_510x382.png"
+          alt="Interior del Kiosco con los 6 cuentos de colores"
+          width="510"
+          height="382"
+        >
+
+        <!-- 6 cuadros de colores originales mapeados a los 6 cuentos -->
+        <button
+          type="button"
+          class="kiosco-slot"
+          style="left: 9.2%; top: 61.5%; width: 14.2%; height: 17.2%;"
+          data-cuento-id="el_senor"
+          aria-label="El Señor de Señores (PALABRAS.EXE)"
+        >
+          <span class="kiosco-label">El Señor de Señores</span>
+        </button>
+
+        <button
+          type="button"
+          class="kiosco-slot"
+          style="left: 25.8%; top: 61.5%; width: 14.2%; height: 17.2%;"
+          data-cuento-id="el_viento_y_el_sol"
+          aria-label="El Viento y el Sol (VIENTO.EXE)"
+        >
+          <span class="kiosco-label">El Viento y el Sol</span>
+        </button>
+
+        <button
+          type="button"
+          class="kiosco-slot"
+          style="left: 42.5%; top: 61.5%; width: 14.2%; height: 17.2%;"
+          data-cuento-id="los_flamencos"
+          aria-label="Los Flamencos (FLAME.EXE)"
+        >
+          <span class="kiosco-label">Los Flamencos</span>
+        </button>
+
+        <button
+          type="button"
+          class="kiosco-slot"
+          style="left: 9.2%; top: 81.2%; width: 14.2%; height: 17.2%;"
+          data-cuento-id="los_monos"
+          aria-label="Los Monos (GORROS.EXE)"
+        >
+          <span class="kiosco-label">Los Monos</span>
+        </button>
+
+        <button
+          type="button"
+          class="kiosco-slot"
+          style="left: 25.8%; top: 81.2%; width: 14.2%; height: 17.2%;"
+          data-cuento-id="medio_kilo_de_azucar"
+          aria-label="Medio Kilo de Azúcar (GMONO.EXE)"
+        >
+          <span class="kiosco-label">Medio Kilo de Azúcar</span>
+        </button>
+
+        <button
+          type="button"
+          class="kiosco-slot"
+          style="left: 42.5%; top: 81.2%; width: 14.2%; height: 17.2%;"
+          data-cuento-id="una_trenza_tan_larga"
+          aria-label="Una Trenza Tan Larga (TRENZA.EXE)"
+        >
+          <span class="kiosco-label">Una Trenza Tan Larga</span>
+        </button>
+
+        <!-- Botón nativo 36x36 Volver a La Plaza -->
+        <button
+          type="button"
+          class="native-icon-btn"
+          style="right: 12px; bottom: 12px;"
+          data-route="plaza"
+          title="Volver a La Plaza"
+          aria-label="Volver a La Plaza"
+        >
+          <img
+            src="assets/plaza_ui/exe_recursos/plaza_exe_ne_r32_36x36.png"
+            alt="Volver a La Plaza"
+            width="36"
+            height="36"
+          >
+        </button>
+
+        <div class="scene-hud scene-hud-top">
+          <span class="hud-label">Kiosco · Elige uno de los 6 cuentos de colores</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EL PUEBLO DE LA PREVENCION — ENTORNO POINT-AND-CLICK ORIGINAL (4:3) -->
+    <section id="view-pueblo" class="screen" aria-label="El Pueblo de la Prevención interactivo" hidden>
+      <div class="stage-wrap">
+        <div class="stage stage-4x3" id="pueblo-stage">
+          <img
+            id="pueblo-scene-img"
+            class="scene-img"
+            src="assets/pueblo_prevencion/imagenes/pimc1.png"
+            alt="El Pueblo de la Prevención"
+            width="613"
+            height="412"
+          >
+          <!-- Capa dinámica de hotspots y controles sobre la escena actual del Pueblo -->
+          <div id="pueblo-overlay" class="anat-overlay"></div>
+        </div>
+
+        <!-- Barra inferior estilo Win95 (Ubicación, Riesgos, Glosario, Medios, Flechas, SALIDA) -->
+        <footer class="win95-bar pueblo-win95-compact" aria-label="Controles de El Pueblo de la Prevención">
+          <div class="win95-group">
+            <button type="button" class="win95-btn win95-btn-xs" data-pueblo-action="ubicacion">Ubicación</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-pueblo-action="riesgos" id="btn-pueblo-bn">Riesgos B&amp;N</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-pueblo-action="glosario">Glosario</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-pueblo-action="medios">Videos/Audios</button>
+          </div>
+          <div class="win95-group">
+            <span class="win95-status-field" id="pueblo-room-status">El Pueblo · Mapa</span>
+            <button type="button" class="win95-icon-btn" data-pueblo-action="prev" title="Escena anterior" aria-label="Escena anterior">
+              <img src="assets/plaza_ui/exe_recursos/plaza_exe_ne_r34_36x36.png" alt="Anterior" width="26" height="26">
+            </button>
+            <button type="button" class="win95-icon-btn" data-pueblo-action="next" title="Escena siguiente" aria-label="Escena siguiente">
+              <img src="assets/plaza_ui/exe_recursos/plaza_exe_ne_r35_36x36.png" alt="Siguiente" width="26" height="26">
+            </button>
+            <button type="button" class="win95-btn win95-btn-xs" data-pueblo-action="audio" id="btn-pueblo-audio">🔊 Audio</button>
+            <button type="button" class="win95-btn win95-btn-xs win95-btn-back" data-pueblo-action="salida">SALIDA</button>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+    <!-- 6. CENTRO DE ANATOMIA — ENTORNO POINT-AND-CLICK ORIGINAL (512x384) -->
+    <section id="view-anatomia" class="screen" aria-label="Centro de Anatomía interactivo" hidden>
+      <div class="stage-wrap">
+        <div class="stage stage-4x3" id="anat-stage">
+          <img
+            id="anat-scene-img"
+            class="scene-img"
+            src="assets/centro_anatomia/ui/pantallas/portada_c0179_512x384.png"
+            alt="Centro de Anatomía"
+            width="512"
+            height="384"
+          >
+          <!-- Capa dinámica de hotspots y pantallas embebidas (monitor, rayos X, maletín) -->
+          <div id="anat-overlay" class="anat-overlay"></div>
+        </div>
+
+        <div class="stage-footer-bar win95-footer">
+          <span class="win95-status-field" id="anat-room-status">Centro de Anatomía · Fachada</span>
+          <div class="hud-actions">
+            <button type="button" class="win95-btn win95-btn-xs" data-route="dibujo">🎨 Dibujar</button>
+            <button type="button" class="win95-btn win95-btn-xs" id="btn-anat-sfx" aria-pressed="true">🔊 SFX</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-route="museo">← Museo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CREADOR DE CARA / DIBUJADOR (DIBUJA.DIR 512x384) -->
+    <section id="view-dibujo" class="screen" aria-label="Creador de Caras y Dibujador" hidden>
+      <div class="stage-wrap">
+        <div class="stage stage-4x3" id="dibujo-stage">
+          <img
+            class="scene-img"
+            src="assets/centro_anatomia/ui/pantallas/dibuja_c2016_512x384.png"
+            alt="Taller de Dibujo y Creador de Caras"
+            width="512"
+            height="384"
+          >
+
+          <!-- Lienzo HTML5 exacto sobre el recuadro blanco original -->
+          <canvas id="dibujo-canvas" class="dibujo-canvas" width="416" height="276"></canvas>
+
+          <!-- Herramientas 2x4 originales (arriba izquierda) -->
+          <div class="dibujo-tools" aria-label="Herramientas de dibujo">
+            <button type="button" class="dibujo-tool-btn" data-dtool="face" title="Plantilla de Cara">😊</button>
+            <button type="button" class="dibujo-tool-btn" data-dtool="eraser" title="Goma de borrar"></button>
+            <button type="button" class="dibujo-tool-btn" data-dtool="rect" title="Rectángulo"></button>
+            <button type="button" class="dibujo-tool-btn" data-dtool="oval" title="Óvalo / Círculo"></button>
+            <button type="button" class="dibujo-tool-btn" data-dtool="brush" title="Brocha gruesa"></button>
+            <button type="button" class="dibujo-tool-btn" data-dtool="line" title="Línea recta"></button>
+            <button type="button" class="dibujo-tool-btn is-active" data-dtool="stamp" title="Sello (Cara y Órganos)"></button>
+            <button type="button" class="dibujo-tool-btn" data-dtool="pencil" title="Lápiz fino"></button>
+          </div>
+
+          <!-- 6 colores originales (centro izquierda) -->
+          <div class="dibujo-colors" aria-label="Colores">
+            <button type="button" class="dibujo-color-btn" data-dcolor="#6b3a00" aria-label="Café"></button>
+            <button type="button" class="dibujo-color-btn" data-dcolor="#e01010" aria-label="Rojo"></button>
+            <button type="button" class="dibujo-color-btn" data-dcolor="#0038e0" aria-label="Azul"></button>
+            <button type="button" class="dibujo-color-btn" data-dcolor="#f5c400" aria-label="Amarillo"></button>
+            <button type="button" class="dibujo-color-btn" data-dcolor="#009e2a" aria-label="Verde"></button>
+            <button type="button" class="dibujo-color-btn is-active" data-dcolor="#111111" aria-label="Negro"></button>
+          </div>
+
+          <!-- Indicador de herramienta activa en el rectángulo celeste -->
+          <div id="dibujo-tool-label" class="dibujo-tool-readout">Sello</div>
+
+          <!-- Botón Guardar PNG (impresora morada) y OFF (Salir) -->
+          <button type="button" class="hotspot hotspot-active" style="left:3.2%;top:80.2%;width:6.8%;height:7.5%;" id="btn-dibujo-save" title="Guardar dibujo PNG" aria-label="Guardar dibujo">
+            <span class="hotspot-tip">Guardar</span>
+          </button>
+          <button type="button" class="hotspot hotspot-active" style="left:3.2%;top:89.2%;width:6.8%;height:7.6%;" id="btn-dibujo-exit" title="Salir del Dibujador" aria-label="Salir">
+            <span class="hotspot-tip">SALIDA</span>
+          </button>
+
+          <!-- Vista previa / botón plantilla cara en cuadro blanco inferior izquierdo -->
+          <button type="button" class="dibujo-preview-btn" id="btn-dibujo-facebase" title="Poner silueta de cara en el lienzo">
+            <span id="dibujo-stamp-preview">😊</span>
+            <small>Cara</small>
+          </button>
+
+          <!-- Bandeja de 4 sellos (partes de cara + láminas originales DIBUJA.DIR) -->
+          <div class="dibujo-tray" id="dibujo-tray"></div>
+
+          <!-- Flechas arriba/abajo para cambiar set de sellos -->
+          <div class="dibujo-tray-nav">
+            <button type="button" class="dibujo-nav-btn" id="btn-dibujo-prevset" aria-label="Sellos anteriores">▲</button>
+            <button type="button" class="dibujo-nav-btn" id="btn-dibujo-nextset" aria-label="Siguientes sellos">▼</button>
+          </div>
+        </div>
+
+        <div class="stage-footer-bar win95-footer">
+          <span class="win95-status-field" id="dibujo-status">Taller de Caras y Dibujo · Toca un sello y el lienzo</span>
+          <div class="hud-actions">
+            <button type="button" class="win95-btn win95-btn-xs" id="btn-dibujo-gallery">★ Galería</button>
+            <button type="button" class="win95-btn win95-btn-xs" id="btn-dibujo-undo">Deshacer</button>
+            <button type="button" class="win95-btn win95-btn-xs" id="btn-dibujo-clear">Limpiar</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-route="museo">← Museo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. VISOR POINT-AND-CLICK DE LOS 6 CUENTOS (KIOSCO) -->
+    <section id="view-cuento" class="screen" aria-label="Lector interactivo de Cuentos" hidden>
+      <div class="stage-wrap">
+        <div class="stage stage-4x3" id="cuento-stage">
+          <img
+            id="cuento-page-img"
+            class="scene-img cuento-page-img"
+            src=""
+            alt="Página del cuento"
+            width="512"
+            height="384"
+          >
+          <!-- Zonas táctiles izquierda/derecha para pasar páginas -->
+          <button type="button" class="cuento-zone cuento-zone-prev" id="btn-cuento-zone-prev" aria-label="Página anterior"></button>
+          <button type="button" class="cuento-zone cuento-zone-next" id="btn-cuento-zone-next" aria-label="Página siguiente"></button>
+
+          <!-- Caja de texto original del cuento (STXT) -->
+          <div id="cuento-text-overlay" class="cuento-text-overlay" hidden></div>
+
+          <!-- Botón SALIDA al Kiosco en esquina superior derecha -->
+          <button type="button" class="win95-btn win95-btn-xs cuento-exit-btn" data-route="kiosco">
+            SALIDA
+          </button>
+        </div>
+
+        <div class="stage-footer-bar win95-footer">
+          <span class="win95-status-field" id="cuento-status">Cuento · Página 1/1</span>
+          <div class="hud-actions">
+            <button type="button" class="win95-btn win95-btn-xs" id="btn-cuento-prev">◀ Anterior</button>
+            <button type="button" class="win95-btn win95-btn-xs" id="btn-cuento-next">Siguiente ▶</button>
+            <button type="button" class="win95-btn win95-btn-xs" id="btn-cuento-audio">🔊 Audio</button>
+            <button type="button" class="win95-btn win95-btn-xs" id="btn-cuento-text">Texto</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-route="kiosco">Kiosco</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. EL CORREO — BUZON Y POSTALES DE LA PLAZA (r24 / r28 512x384) -->
+    <section id="view-correo" class="screen" aria-label="El Correo de La Plaza" hidden>
+      <div class="stage-wrap">
+        <div class="stage stage-4x3" id="correo-stage">
+          <img
+            id="correo-scene-img"
+            class="scene-img"
+            src="assets/plaza_ui/exe_recursos/plaza_exe_ne_r24_512x384.png"
+            alt="Interior del Correo de La Plaza"
+            width="512"
+            height="384"
+          >
+          <div id="correo-overlay" class="anat-overlay"></div>
+        </div>
+
+        <footer class="win95-bar pueblo-win95-compact" aria-label="Controles del Correo">
+          <div class="win95-group">
+            <button type="button" class="win95-btn win95-btn-xs" data-correo-view="hall">Casillas</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-correo-view="inbox" id="btn-correo-inbox">Entrada (4)</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-correo-view="sent" id="btn-correo-sent">Enviados (0)</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-correo-view="compose">✉ Redactar</button>
+          </div>
+          <div class="win95-group">
+            <span class="win95-status-field" id="correo-status">Correo · Casillas</span>
+            <button type="button" class="win95-btn win95-btn-xs win95-btn-back" data-route="plaza">SALIDA</button>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+    <!-- 10. EL CENTRO CULTURAL — EXPOSICIONES Y SALA DE CULTURA (r6 / r3 512x384) -->
+    <section id="view-cultural" class="screen" aria-label="Centro Cultural de La Plaza" hidden>
+      <div class="stage-wrap">
+        <div class="stage stage-4x3" id="cultural-stage">
+          <img
+            id="cultural-scene-img"
+            class="scene-img"
+            src="assets/plaza_ui/exe_recursos/plaza_exe_ne_r6_512x384.png"
+            alt="Patio del Centro Cultural de La Plaza"
+            width="512"
+            height="384"
+          >
+          <div id="cultural-overlay" class="anat-overlay"></div>
+        </div>
+
+        <footer class="win95-bar pueblo-win95-compact" aria-label="Controles del Centro Cultural">
+          <div class="win95-group">
+            <button type="button" class="win95-btn win95-btn-xs" data-cult-room="patio">Patio</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-cult-room="historia">Historia</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-cult-room="galeria">Galería</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-cult-room="saberes">Saberes</button>
+            <button type="button" class="win95-btn win95-btn-xs" data-cult-room="efemerides">Agenda</button>
+          </div>
+          <div class="win95-group">
+            <span class="win95-status-field" id="cultural-status">Centro Cultural · Patio</span>
+            <button type="button" class="win95-btn win95-btn-xs" id="btn-cultural-credits">Créditos</button>
+            <button type="button" class="win95-btn win95-btn-xs win95-btn-back" data-route="plaza">SALIDA</button>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- AVISO BREVE (TOAST) -->
+  <div id="retro-toast" class="retro-toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- MODAL NATIVO CON LIGHT-DISMISS (CREDITOS, CUENTOS, IMAGEN AMPLIADA) -->
+  <dialog id="previewDialog" class="preview-dialog" closedby="any" aria-labelledby="dialogTitle">
+    <div class="dialog-head">
+      <h2 id="dialogTitle">La Plaza</h2>
+      <form method="dialog">
+        <button type="submit" class="btn-close" aria-label="Cerrar">✕</button>
+      </form>
+    </div>
+    <div class="dialog-body" id="dialogBody"></div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

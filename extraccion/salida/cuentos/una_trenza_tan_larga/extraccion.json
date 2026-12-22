@@ -1,0 +1,207 @@
+{
+  "id": "una_trenza_tan_larga",
+  "carpeta": "Una trenza tan larga",
+  "exe": "TRENZA.EXE",
+  "titulo": "Una Trenza Tan Larga",
+  "color": "Naranjo",
+  "colorHex": "#f29a38",
+  "peliculasDir": 1,
+  "totalSprites": 20,
+  "totalPantallas": 12,
+  "totalAudios": 1,
+  "totalTextos": 19,
+  "cluts": [
+    "8bpp:clut0",
+    "32bpp:clut0"
+  ],
+  "pantallas": [
+    {
+      "memberNum": 1,
+      "nombre": null,
+      "archivo": "pantallas/m001_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 2,
+      "nombre": null,
+      "archivo": "pantallas/m002_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 4,
+      "nombre": null,
+      "archivo": "pantallas/m004_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 5,
+      "nombre": null,
+      "archivo": "pantallas/m005_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 6,
+      "nombre": null,
+      "archivo": "pantallas/m006_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 9,
+      "nombre": null,
+      "archivo": "pantallas/m009_553x388.png",
+      "ancho": 553,
+      "alto": 388
+    },
+    {
+      "memberNum": 14,
+      "nombre": null,
+      "archivo": "pantallas/m014_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 16,
+      "nombre": null,
+      "archivo": "pantallas/m016_348x383.png",
+      "ancho": 348,
+      "alto": 383
+    },
+    {
+      "memberNum": 17,
+      "nombre": null,
+      "archivo": "pantallas/m017_512x292.png",
+      "ancho": 512,
+      "alto": 292
+    },
+    {
+      "memberNum": 18,
+      "nombre": null,
+      "archivo": "pantallas/m018_512x292.png",
+      "ancho": 512,
+      "alto": 292
+    },
+    {
+      "memberNum": 19,
+      "nombre": null,
+      "archivo": "pantallas/m019_349x372.png",
+      "ancho": 349,
+      "alto": 372
+    },
+    {
+      "memberNum": 20,
+      "nombre": null,
+      "archivo": "pantallas/m020_310x384.png",
+      "ancho": 310,
+      "alto": 384
+    }
+  ],
+  "audios": [
+    {
+      "memberNum": 7,
+      "nombre": "click",
+      "archivo": "audio/m007_click.mp3"
+    }
+  ],
+  "textos": [
+    {
+      "memberNum": 24,
+      "nombre": null,
+      "texto": "Argentina"
+    },
+    {
+      "memberNum": 25,
+      "nombre": null,
+      "texto": "A Margarita nunca le habían \ncortado el pelo, ni siquiera se \nlo habían recortado, porque \nella no quería. Por eso lo tenía \nlargo, larguísimo. \nSu trenza negra, estirada \nalcanzaba a cubrir una cuadra.\nCuando Margarita dormía, \nsu trenza se estiraba por \nel dormitorio, doblaba por \nel living, seguía por el \nbalcón y, -desde el \ntercer piso de la casa- \ncaía hacia la calle, \nsaliendo por la ventana \nque dejaban abierta \na propósito."
+    },
+    {
+      "memberNum": 26,
+      "nombre": null,
+      "texto": "Para peinarse viajaba una vez por semana al campo, con su mamá, su papá, su abuela y sus dos hermanas mayores. Allá, sobre el ancho verde, la destrenzaban. Luego, se turnaban para cepillarla, así no se cansaban.\nUna vez, en plena labor de cepillado, los sorprendió un viento fuerte."
+    },
+    {
+      "memberNum": 27,
+      "nombre": null,
+      "texto": "El pelo de Margarita se levantó entonces, abriéndose como un abanico\n\n-\"¡Una nube negra!\"- gritaron los campesinos.- \"¡Tormenta!\"-mientras pájaros, matapiojos, mariposas y saltamontes se quedaban enredados.\n\n-\"¡Deberemos cortarle el pelo!\"- \nchillaban el papá, la mamá y la abuela.\n\n-\"¡Bien corto!\"- agregaban\nlas hermanas."
+    },
+    {
+      "memberNum": 28,
+      "nombre": null,
+      "texto": "El problema más grande se presentó la mañana que Margarita debía ir a la escuela, por primera vez. \nLa mamá trató de buscar una \nsolución que no fuera\n cortarle el pelo:\n\n-\"Te recogeré la trenza alrededor \nde la cabeza como si fuera \nun carrete de hilo, \nMargarita...\"-le dijo .\n\n-\"¡Manos a la obra!\"- se \nescuchó a la abuela. \n\nY tomando varios \nmetros de trenza cada una, \nempezaron a girar \nalrededor de la cabeza \nde Margarita hasta \nformar un enorme \ncarrete sobre su cabeza."
+    },
+    {
+      "memberNum": 29,
+      "nombre": null,
+      "texto": "¡Ay! Era tan pesado que Margarita \nno pudo moverse... \n¡Ay! Era tan alto que Margarita \nno podía salir de la casa...\n¡Llegaba hasta el techo!\nEntonces, Margarita tuvo \nuna buena idea: \nllamó a todos sus amigos \npor teléfono y esperó a que \nllegaran a buscarla.\nMientras tanto, su mamá, \nsu abuela y sus hermanas \ntrabajaban deshaciendo \nel carrete.\nEn media hora la \ntrenza negra ya \nestaba en libertad."
+    },
+    {
+      "memberNum": 30,
+      "nombre": null,
+      "texto": "Al rato, Margarita salió a la calle, bajando por la escalera los tres pisos de su casa, seguida por su trenza. Sus amigos ya la estaban esperando, todos con sus uniformes de colegio.\nMargarita se subió en su \nbicicleta rumbo a la escuela...\nY hacia allá fue, con \nsus amigos en hilera \ncargando la trenza \ntras ella:"
+    },
+    {
+      "memberNum": 31,
+      "nombre": null,
+      "texto": "Sebastián la seguía en triciclo. Carlitos en skate. Gustavo en bicicleta. Pilar en monopatín. Agustín en un autito. Matías corriendo. Sonia en carrito, empujada por Darío y \nHernán, y finalmente, \nCristina, en patines, sujetándose del \ngran moño floreado y dejándose arrastrar \npor los demás."
+    },
+    {
+      "memberNum": 32,
+      "nombre": null,
+      "texto": "¡Cómo se divirtieron en la escuela! Cada recreo, la trenza de Margarita servía para saltar la cuerda, para enrollarse en caracol, para hacer dibujos en el suelo...¡y hasta para colgar un ratito al sol la ropa recién lavada de la portera!\nAsí, sucedió por mucho tiempo...Ah...¿Ustedes creen que Margarita se cortó su pelo?"
+    },
+    {
+      "memberNum": 33,
+      "nombre": null,
+      "texto": "No, no y mil veces no. \nNi siquiera se lo ha recortado.\nSu trenza negra cubre ahora dos cuadras y sigue siendo, \na veces, una nube oscura, un pedazo de noche...\no simplemente una trenza, una trenza tan larga..."
+    },
+    {
+      "memberNum": 34,
+      "nombre": null,
+      "texto": "FIN"
+    },
+    {
+      "memberNum": 35,
+      "nombre": null,
+      "texto": "FIN"
+    },
+    {
+      "memberNum": 36,
+      "nombre": null,
+      "texto": "UNA TRENZA TAN LARGA\nCuento de Elsa Isabel Bornemann, Argentina\n\n\nA Margarita nunca le habían cortado el pelo, ni siquiera se lo habían recortado, porque ella no quería. Por eso lo tenía largo, larguísimo. \nSu trenza negra, estirada alcanzaba a cubrir una cuadra.\nCuando Margarita dormía, su trenza se estiraba por el dormitorio, doblaba por el living, seguía por el balcón y, -desde el tercer piso de la casa- caía hacia la calle, saliendo por la ventana que dejaban abierta a propósito.\nPara peinarse viajaba una vez por semana al campo, con su mamá, su papá, su abuela y sus dos hermanas mayores. Allá, sobre el ancho verde, la destrenzaban. Luego, se turnaban para cepillarla, así no se cansaban.\nUna vez, en plena labor de cepillado, los sorprendió un viento fuerte.\nEl pelo de Margarita se levantó entonces, abriéndose como un abanico.\n\n-\"¡Una nube negra!\"- gritaron los campesinos.\n- \"¡Tormenta!\"-mientras pájaros, matapiojos, mariposas y saltamontes se quedaban enredados."
+    },
+    {
+      "memberNum": 37,
+      "nombre": null,
+      "texto": "-\"¡Deberemos cortarle el pelo!\"- chillaban el papá, la mamá y la abuela.\n\n-\"¡Bien corto!\"- agregaban las hermanas.\n\nEl problema más grande se presentó la mañana que Margarita debía ir a la escuela, por primera vez. La mamá trató de buscar una solución que no fuera cortarle el pelo:\n\n-\"Te recogeré la trenza alrededor de la cabeza como si fuera un carrete de hilo, Margarita...\"-le dijo .\n\n-\"¡Manos a la obra!\"-se escuchó a la abuela. \n\nY tomando varios metros de trenza cada una, empezaron a girar alrededor de la cabeza de Margarita hasta formar un enorme \ncarrete sobre su cabeza.\n¡Ay! Era tan pesado que Margarita no pudo moverse... \n¡Ay! Era tan alto que Margarita no podía salir de la casa...\n¡Llegaba hasta el techo! \nEntonces, Margarita tuvo una buena idea: llamó a todos sus amigos por teléfono y esperó a que llegaran a buscarla."
+    },
+    {
+      "memberNum": 38,
+      "nombre": null,
+      "texto": "Mientras tanto, su mamá, su abuela y sus hermanas \ntrabajaban deshaciendo el carrete.\nEn media hora la trenza negra ya estaba en libertad.\nAl rato, Margarita salió a la calle, bajando por la escalera los tres pisos de su casa, seguida por su trenza. Sus amigos ya la estaban esperando, todos con sus uniformes de colegio.\nMargarita se subió en su bicicleta rumbo a la escuela...\nY hacia allá fue, con sus amigos en hilera cargando la trenza tras ella: Sebastián la seguía en triciclo. Carlitos en skate. Gustavo en bicicleta. Pilar en monopatín. Agustín en un autito. Matías corriendo. Sonia en carrito, empujada por Darío y Hernán, y finalmente, Cristina, en patines, sujetándose del gran moño floreado y dejándose arrastrar por los demás.\n¡Cómo se divirtieron en la escuela! Cada recreo, la trenza de Margarita servía para saltar la cuerda, para enrollarse en caracol, para hacer dibujos en el suelo...¡y hasta para colgar un ratito al sol la ropa recién lavada de la portera!"
+    },
+    {
+      "memberNum": 39,
+      "nombre": null,
+      "texto": "Así, sucedió por mucho tiempo...Ah...¿Ustedes creen que Margarita se cortó su pelo?\nNo, no y mil veces no. \nNi siquiera se lo ha recortado.\nSu trenza negra cubre ahora dos cuadras y sigue siendo, \na veces, una nube oscura, un pedazo de noche...\no simplemente una trenza, una trenza tan larga..."
+    },
+    {
+      "memberNum": 45,
+      "nombre": null,
+      "texto": "Sí"
+    },
+    {
+      "memberNum": 46,
+      "nombre": null,
+      "texto": "No"
+    },
+    {
+      "memberNum": 47,
+      "nombre": null,
+      "texto": "¿Quieres imprimir este cuento?"
+    }
+  ]
+}

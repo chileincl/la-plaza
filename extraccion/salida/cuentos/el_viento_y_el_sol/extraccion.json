@@ -1,0 +1,167 @@
+{
+  "id": "el_viento_y_el_sol",
+  "carpeta": "El viento y el sol",
+  "exe": "VIENTO.EXE",
+  "titulo": "El Viento y el Sol",
+  "color": "Verde",
+  "colorHex": "#4be08a",
+  "peliculasDir": 1,
+  "totalSprites": 54,
+  "totalPantallas": 12,
+  "totalAudios": 3,
+  "totalTextos": 9,
+  "cluts": [
+    "8bpp:clut0",
+    "32bpp:clut0"
+  ],
+  "pantallas": [
+    {
+      "memberNum": 1,
+      "nombre": null,
+      "archivo": "pantallas/m001_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 2,
+      "nombre": null,
+      "archivo": "pantallas/m002_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 3,
+      "nombre": null,
+      "archivo": "pantallas/m003_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 4,
+      "nombre": null,
+      "archivo": "pantallas/m004_513x384.png",
+      "ancho": 513,
+      "alto": 384
+    },
+    {
+      "memberNum": 42,
+      "nombre": null,
+      "archivo": "pantallas/m042_338x399.png",
+      "ancho": 338,
+      "alto": 399
+    },
+    {
+      "memberNum": 45,
+      "nombre": null,
+      "archivo": "pantallas/m045_320x313.png",
+      "ancho": 320,
+      "alto": 313
+    },
+    {
+      "memberNum": 54,
+      "nombre": "Dib.1B/N",
+      "archivo": "pantallas/m054_Dib_1B_N_472x376.png",
+      "ancho": 472,
+      "alto": 376
+    },
+    {
+      "memberNum": 55,
+      "nombre": "Dib.2B/N",
+      "archivo": "pantallas/m055_Dib_2B_N_512x361.png",
+      "ancho": 512,
+      "alto": 361
+    },
+    {
+      "memberNum": 56,
+      "nombre": "Dib.3B/N",
+      "archivo": "pantallas/m056_Dib_3B_N_511x343.png",
+      "ancho": 511,
+      "alto": 343
+    },
+    {
+      "memberNum": 57,
+      "nombre": "Dib.4B/N",
+      "archivo": "pantallas/m057_Dib_4B_N_512x384.png",
+      "ancho": 512,
+      "alto": 384
+    },
+    {
+      "memberNum": 58,
+      "nombre": "LetrasB/N",
+      "archivo": "pantallas/m058_LetrasB_N_493x298.png",
+      "ancho": 493,
+      "alto": 298
+    },
+    {
+      "memberNum": 90,
+      "nombre": null,
+      "archivo": "pantallas/m090_667x408.png",
+      "ancho": 667,
+      "alto": 408
+    }
+  ],
+  "audios": [
+    {
+      "memberNum": 6,
+      "nombre": "hoja",
+      "archivo": "audio/m006_hoja.mp3"
+    },
+    {
+      "memberNum": 16,
+      "nombre": "Soni 2",
+      "archivo": "audio/m016_Soni_2.mp3"
+    },
+    {
+      "memberNum": 40,
+      "nombre": "click",
+      "archivo": "audio/m040_click.mp3"
+    }
+  ],
+  "textos": [
+    {
+      "memberNum": 15,
+      "nombre": null,
+      "texto": "-Yo soy más fuerte que tú-\nle dijo una vez el viento al sol.\n-Estás equivocado, yo soy el más fuerte- \nrespondió el sol.\n  A partir de entonces, todos los \n  días discutían siempre lo mismo."
+    },
+    {
+      "memberNum": 39,
+      "nombre": null,
+      "texto": "El sol se escondió detrás de \nunas nubes y el viento empezó \n    a soplar con toda fuerza \n    sobre la capa del hombre.\n    Pero mientras más fuerte \n    soplaba y aullaba, más \n    sujetaba el hombre la capa \n              a su cuerpo.\n   Por fin, el viento muy agotado \n   de soplar, se dio por vencido."
+    },
+    {
+      "memberNum": 41,
+      "nombre": null,
+      "texto": "El sol se escondió detrás de unas nubes y el viento empezó a soplar con toda fuerza sobre la capa del hombre.\nPero mientras más fuerte soplaba y aullaba, más sujetaba el hombre la capa a su cuerpo.\nPor fin, el viento muy agotado de soplar, se dio por vencido."
+    },
+    {
+      "memberNum": 46,
+      "nombre": null,
+      "texto": "Entonces salió el sol de su             \n  escondite.\n  Primero deshizo las nubes         \n  traídas por el viento, y \n  luego lanzó sus rayos \n  sobre el caminante.\n  El hombre sintió tanto tanto     \n  calor, que se quitó la capa y se     \n  protegió rápidamente, bajo la     \n  sombra de un gran árbol.\n  Y así fue como el sol ganó la     \n  apuesta.\n\n    Á No siempre gana el \n  que mete más ruido !\n                 Fin"
+    },
+    {
+      "memberNum": 52,
+      "nombre": null,
+      "texto": "Cuento extraído de\"Caracol, caracol, \n    saca tus libritos al sol\" \nde C. Beuchat & M. Condemarín.\nEditorial Andrés Bello 1992"
+    },
+    {
+      "memberNum": 62,
+      "nombre": null,
+      "texto": "Sí"
+    },
+    {
+      "memberNum": 63,
+      "nombre": null,
+      "texto": "No"
+    },
+    {
+      "memberNum": 64,
+      "nombre": null,
+      "texto": "¿Quieres imprimir este cuento?"
+    },
+    {
+      "memberNum": 66,
+      "nombre": null,
+      "texto": "Una vez vieron a un hombre \n        caminando cubierto con una \n        gran capa.                                - Tengo una buena idea. \n                                                            Hagamos una prueba \n                                                         - dijo radiante el sol -, \n                                                            aquel que sea el más             \n                                                            fuerte será capaz de         \n                                                            sacarle la capa a ese     \n                                                            hombre.\n                                                            ¡ Comienza tú !"
+    }
+  ]
+}

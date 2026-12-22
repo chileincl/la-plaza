@@ -1,0 +1,12 @@
+{
+  "appId": "cl.enlaces.laplaza.offline",
+  "appName": "La Plaza",
+  "webDir": "app",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#141916"
+  }
+}

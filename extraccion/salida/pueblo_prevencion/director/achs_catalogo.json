@@ -1,0 +1,1570 @@
+{
+  "pantallas": [
+    {
+      "pelicula": "CREDIT.DIR",
+      "nombre": null,
+      "archivo": "pantallas/credit_c0018_334x374.png",
+      "ancho": 334,
+      "alto": 374
+    },
+    {
+      "pelicula": "CREDIT.DIR",
+      "nombre": null,
+      "archivo": "pantallas/credit_c0023_334x374.png",
+      "ancho": 334,
+      "alto": 374
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c0153_595x408.png",
+      "ancho": 595,
+      "alto": 408
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c0162_640x480.png",
+      "ancho": 640,
+      "alto": 480
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c0220_378x320.png",
+      "ancho": 378,
+      "alto": 320
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c0440_640x480.png",
+      "ancho": 640,
+      "alto": 480
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c0445_640x469.png",
+      "ancho": 640,
+      "alto": 469
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": "2",
+      "archivo": "pantallas/proto_c0484_2_381x320.png",
+      "ancho": 381,
+      "alto": 320
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c0582_640x235.png",
+      "ancho": 640,
+      "alto": 235
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c0754_640x480.png",
+      "ancho": 640,
+      "alto": 480
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c0802_613x412.png",
+      "ancho": 613,
+      "alto": 412
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c0812_613x412.png",
+      "ancho": 613,
+      "alto": 412
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c0962_578x371.png",
+      "ancho": 578,
+      "alto": 371
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c1024_640x245.png",
+      "ancho": 640,
+      "alto": 245
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": "Grandemono4.4",
+      "archivo": "pantallas/proto_c1146_Grandemono4_4_640x480.png",
+      "ancho": 640,
+      "alto": 480
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": "Grandemono4.5",
+      "archivo": "pantallas/proto_c1149_Grandemono4_5_640x480.png",
+      "ancho": 640,
+      "alto": 480
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": "Grandemono4.6",
+      "archivo": "pantallas/proto_c1160_Grandemono4_6_640x480.png",
+      "ancho": 640,
+      "alto": 480
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": null,
+      "archivo": "pantallas/proto_c1191_524x353.png",
+      "ancho": 524,
+      "alto": 353
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": "Grandemono2.0",
+      "archivo": "pantallas/proto_c1206_Grandemono2_0_640x480.png",
+      "ancho": 640,
+      "alto": 480
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": "Grandemono7.0",
+      "archivo": "pantallas/proto_c1385_Grandemono7_0_640x480.png",
+      "ancho": 640,
+      "alto": 480
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": "Grandemono7.1",
+      "archivo": "pantallas/proto_c1400_Grandemono7_1_640x480.png",
+      "ancho": 640,
+      "alto": 480
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "nombre": "Grandemono4.3",
+      "archivo": "pantallas/proto_c1408_Grandemono4_3_640x480.png",
+      "ancho": 640,
+      "alto": 480
+    }
+  ],
+  "textos": [
+    {
+      "pelicula": "CREDIT.DIR",
+      "castId": 13,
+      "nombre": null,
+      "texto": "Programaci—n\nLeonardo L—pez"
+    },
+    {
+      "pelicula": "CREDIT.DIR",
+      "castId": 40,
+      "nombre": null,
+      "texto": "Prevenci—n de Riesgos Escolares"
+    },
+    {
+      "pelicula": "CREDIT.DIR",
+      "castId": 41,
+      "nombre": "colorIndex",
+      "texto": "100"
+    },
+    {
+      "pelicula": "CREDIT.DIR",
+      "castId": 47,
+      "nombre": null,
+      "texto": "Contenidos\nEdgardo Parra"
+    },
+    {
+      "pelicula": "CREDIT.DIR",
+      "castId": 55,
+      "nombre": null,
+      "texto": "Dise–o Gr‡fico\nMarcela Cabal’n\nHugo Vargas"
+    },
+    {
+      "pelicula": "CREDIT.DIR",
+      "castId": 69,
+      "nombre": null,
+      "texto": "Montevideo 0830, Temuco\nInfo@lazos.cl"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 52,
+      "nombre": "Titulo3",
+      "texto": "Problemas elŽctricos"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 71,
+      "nombre": "Consecuencia2",
+      "texto": "LAS FRACTURAS:\n\n¿Qué es una fractura?\nUna fractura es la ruptura de un hueso, producida por un golpe fuerte o una caída. Estas pueden ser de dos tipos:\nCerradas: cuando hay sólo ruptura del hueso y no existe herida externa.\nAbiertas: cuando, además de la fractura del hueso, se produce una herida en la piel de la zona afectada.\n¿Cómo reconocer una fractura?\nAl haber una fractura se produce:\n- Dolor muy fuerte.\n- Hinchazón de la zona.\n- Deformidad.\n-Incapacidad de realizar cualquier movimiento. En cambio, en una torcedura sí  hay movilidad."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 74,
+      "nombre": "Auxilio1",
+      "texto": "PRIMEROS AUXILIOS:\n\n¿Qué hacer cuando se produce una quemadura?\n1) Retirar la ropa de la zona quemada.\n2) Enfriar la zona afectada, colocando la quemadura bajo el chorro de agua fría.\n3) Evitar la infección cubriendo la quemadura con un paño o sábana limpia, sin poner en la herida ningún tipo de aceite, crema o polvo.\n4) Trasladar al accidentado al hospital o posta más cercana.\n\n¡PERO, LO MAS IMPORTANTE ES EVITAR LAS QUEMADURAS, TENIENDO UNA ACTITUD INTELIGENTE FRENTE A ESTAS SITUACIONES!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 75,
+      "nombre": "Riesgo6",
+      "texto": "CONDICION DE RIESGO:\n\n¡Atención niños! Una intoxicación por gases es muy peligrosa. Un brasero mal encendido no sólo puede provocar quemaduras, sino que también es causa de intoxicaciones, debido a los gases que emite el carbón. El peligro es mayor, si éste se encuentra mal encendido, en lugares encerrados o con poca ventilación.\nPor eso, cuando veas en tu casa esta condición de riesgo, adviértele a tus mayores sobre los peligros de intoxicaciones y quemaduras producidas por un brasero."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 80,
+      "nombre": "Riesgo1",
+      "texto": "CONDICION DE RIESGO:\n\nAmiguito, una olla hirviendo en la cocina y con el mango hacia afuera, es una condición de mucho riesgo. Esta puede  contener líquidos calientes que, si se dan vuelta sobre tu cuerpo, te pueden producir graves quemaduras.\nCuando veas esta situación, llama a tu mamá y adviértele del peligro, para que así pueda prevenir este riesgo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 86,
+      "nombre": "Pildora1",
+      "texto": "PILDORA EDUCATIVA:\n\nLa piel es un elemento muy importante del cuerpo. Nos resguarda del calor o del frío excesivo. También nos protege de infecciones, impidiendo que los microbios penetren en el organismo.\nPor esto, es fundamental que te cuides, evitando las quemaduras, ya que producen daños irreparables en la piel e incluso pueden causar la muerte."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 103,
+      "nombre": "Consecuencia1",
+      "texto": "LAS QUEMADURAS:\n\n¿Qué es una quemadura?\nUna quemadura es el daño que sufre la piel al ponerse en contacto con ciertos elementos calientes, lo que produce mucho dolor. \n¿Cuáles son los elementos que provocan las quemaduras?\nLas quemaduras pueden ser producidas por elementos como: líquidos calientes (agua, aceite, sopa); fuego (braseros, fogones, estufas, fósforos, fuegos artificiales); corriente eléctrica (enchufes, cables).\n¿Cómo son las quemaduras?\nExisten tres tipos de quemaduras:\nPrimer grado: La piel se ve seca, enrojecida y produce picazón.\nSegundo grado: La piel se ve enrojecida, se forman ampollas y se produce un intenso dolor.\nTercer grado:  La piel se ve gruesa como cartón, de color café y seca. A pesar de ser indolora, esta quemadura es la más grave, porque destruye todos los elementos de la piel."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 115,
+      "nombre": "Riesgo3",
+      "texto": "CONDICION DE RIESGO:\n\nNo sólo los enchufes en mal estado pueden producir un golpe eléctrico o dar la corriente. También, es una condición de riesgo un cable sin protección, es decir que esté pelado o sin engüinchar. Es en esas condiciones cuando se producen los cortocircuitos y por ende un posible incendio.\nAmiguito, enfrenta estas situaciones con inteligencia, nunca trates tú de arreglar un problema eléctrico. A la electricidad hay que respetarla, es muy útil, pero muy peligrosa para las personas imprudentes o descuidadas."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 160,
+      "nombre": "Consecuencia1",
+      "texto": "LAS QUEMADURAS:\n\n¥ÀQuŽ es una quemadura?\nUna quemadura es el da–o que sufre la piel al ponerse en contacto con ciertos elementos calientes, lo que produce mucho dolor. \n¥ÀCu‡les son los elementos que provocan las quemaduras?\nLas quemaduras pueden ser producidas por elementos como: l’quidos calientes (agua, aceite, sopa); fuego (braseros, fogones, estufas, f—sforos, fuegos artificiales); corriente elŽctrica (enchufes, cables).\n¥ÀC—mo son las quemaduras?\nExisten tres tipos de quemaduras:\n1¼ Grado: La piel se ve seca, enrojecida y produce picaz—n.\n2¼ Grado: La piel se ve enrojecida, se forman ampollas y se produce un intenso dolor.\n3¼ Grado:  La piel se ve gruesa como cart—n, de color cafŽ y seca. A pesar de ser indolora, esta quemadura es la m‡s grave, porque destruye todos los elementos de la piel."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 177,
+      "nombre": "H5Verito1",
+      "texto": "Mam‡, p‡same la toalla."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 194,
+      "nombre": "Titulo2",
+      "texto": "Alcantarilla mal tapada"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 195,
+      "nombre": "Titulo1",
+      "texto": "Olla con l’quido hirviendo"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 223,
+      "nombre": "H5Mama1",
+      "texto": "ÀTe lavaste bien?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 239,
+      "nombre": "H5Verito2",
+      "texto": "S’ Mam‡, ahora me voy a secar..."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 247,
+      "nombre": "H5Mama2",
+      "texto": "ÁVeronica!, suelta ese secador."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 253,
+      "nombre": "H5Verito3",
+      "texto": "ÀQuŽ pasa Mam‡?, me asustaste."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 269,
+      "nombre": "H5Mama3",
+      "texto": "Prefiero asustarte, antes que te dŽ la corriente."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 296,
+      "nombre": "Riesgo4",
+      "texto": "CONDICION DE RIESGO:\n\nNiños, las escaleras sin antideslizantes o gomas en sus peldaños, pueden ser causa de peligrosos accidentes. Si resbalas y caes, te puedes golpear la cabeza y eventualmente producir un Traumatismo Encéfalo Craneano (T.E.C.).\nCuando te veas enfrentado a esta condición de riesgo, debes caminar con cuidado y recordar que siempre hay que subir o bajar tomado del pasamano."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 298,
+      "nombre": "Consecuencia4",
+      "texto": "LOS T.E.C.:\n\n¿Qué es un T.E.C.?\nEs una alteración de la salud causada por un golpe dado en la cabeza (Traumatismo).\nExisten dos tipos de T.E.C. los abiertos y los cerrados.\nT.E.C. Abierto: cuando se produce una ruptura o herida de las meninges, las que se encuentran bajo el cráneo.\nT.E.C. Cerrado: cuando el golpe, no produce ruptura o herida de las meninges, a pesar de que el cráneo esté fracturado.\n¿Cómo reconocer la gravedad de un golpe en la cabeza?\nUn golpe grave se reconoce cuando se pueden ver los huesos del cráneo y el cerebro. Además, se produce la secreción de sangre y de líquido transparente por la nariz u oídos.\n¿Cuáles son los signos y síntomas de un T.E.C.?\n1.-Dolor y vómitos.\n2.-Pérdida del conocimiento.\n3.-Hemorragia por la herida, oídos y/o nariz.\n4.-Salida de líquido claro por oídos y/o nariz.\n5.-Pérdida de la memoria.\n6.-Dificultad para mover las extremidades.\n7.-Vista nublada."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 310,
+      "nombre": "H5Verito4",
+      "texto": "Pero Àpor quŽ?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 345,
+      "nombre": "Tiempo",
+      "texto": "11:35"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 356,
+      "nombre": "Riesgo2",
+      "texto": "CONDICION DE RIESGO:\n\nNiños, una alcantarilla en mal estado o mal puesta, un hoyo o una excavación en la calle, pueden ser causa de un accidente y provocar serias lesiones en tu cuerpo, como torceduras de brazos y piernas, golpes en la cabeza o quebrar algún hueso de tu cuerpo.\nCuando te encuentres en la calle con estos riesgos, sortéalos con inteligencia, evitando los peligros innecesarios."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 361,
+      "nombre": "H5Mama4",
+      "texto": "Porque nunca hay que tomar un aparato elŽctrico con las manos mojadas."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 371,
+      "nombre": null,
+      "texto": "S’, la tengo all‡ abajo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 385,
+      "nombre": "H5Verito5",
+      "texto": "ÀEs peligroso?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 399,
+      "nombre": "H5Mama5",
+      "texto": "Claro que es peligroso. El agua es conductora de la electricidad, por lo tanto, te podr’a haber dado la corriente. Nunca hay que tomar, enchufar o desenchufar un artefacto elŽctrico, si tienes las manos mojadas."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 401,
+      "nombre": "H5Verito6",
+      "texto": "Gracias Mam‡, entonces no me seco en el ba–o, lo hago en la pieza."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 402,
+      "nombre": "Titulo8",
+      "texto": "Piso Mojado"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 405,
+      "nombre": "Titulo9",
+      "texto": "Veneno Peligroso"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 435,
+      "nombre": null,
+      "texto": "Te parece que hagamos un trato, tœ no te columpias m‡s en la silla y yo pongo el brasero en un lugar que no sea peligroso."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 438,
+      "nombre": null,
+      "texto": "ÁYa vamos!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 464,
+      "nombre": "Titulo4",
+      "texto": "Escaleras Peligrosas"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 487,
+      "nombre": null,
+      "texto": "ÁJavier!\nÀTrajiste la pelota?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 495,
+      "nombre": null,
+      "texto": "ÁAy, ay! Don Juan, me peguŽ en la espalda y me duele mucho."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 503,
+      "nombre": null,
+      "texto": "Pero por Dios ni–os, Àno pueden bajar caminando?\nÁMiren lo que han hecho!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 546,
+      "nombre": null,
+      "texto": "ÁEl œltimo en llegar al patio juega al arco!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 555,
+      "nombre": null,
+      "texto": "¡Daniel Ceballos!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 572,
+      "nombre": "Riesgo7",
+      "texto": "CONDICION DE RIESGO:\n\nLos vidrios que están quebrados o trizados, son una condición de riesgo. Esto, porque los bordes son filosos  y pueden producir cortes profundos en la piel.\nSi ves alguna  ventana con un vidrio quebrado, no trates de tomar los pedazos con las manos, pues te puedes causar cortaduras de diversos tipos.\nTampoco trates de utilizarlo como herramienta cortante, ya que el vidrio se puede volver a quebrar y saltarte pedazos a los ojos u otra parte sensible de tu cuerpo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 574,
+      "nombre": null,
+      "texto": "ÁPresente Se–orita!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 579,
+      "nombre": null,
+      "texto": "ÁAlejandra D’az!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 586,
+      "nombre": null,
+      "texto": "ÁPresente Profesora!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 595,
+      "nombre": null,
+      "texto": "Cuando se pare José, le sacamos la silla."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 598,
+      "nombre": null,
+      "texto": "ÀY para quŽ?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 600,
+      "nombre": null,
+      "texto": "Si s—lo quiero hacerle una broma."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 603,
+      "nombre": null,
+      "texto": "ÁJosŽ Garc’a!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 605,
+      "nombre": null,
+      "texto": "ÁAhora Ahora!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 608,
+      "nombre": null,
+      "texto": "ÁÁ Aaaaaay !!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 610,
+      "nombre": null,
+      "texto": "Ja,    ja, ja\n..."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 612,
+      "nombre": null,
+      "texto": "ÀEst‡s bien JosŽ?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 614,
+      "nombre": null,
+      "texto": "ÁNi–os!, no deber’an reirse as’. ÀNo saben lo peligroso que puede ser un golpe en la cabeza?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 616,
+      "nombre": null,
+      "texto": "Yo no quer’a que se pegara ah’, quer’a que cayera sentado."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 619,
+      "nombre": null,
+      "texto": "Las bromas de este tipo son muy peligrosas, JosŽ pudo haber quedado inconsciente con el golpe que se di— en la cabeza. As’ es que no lo olviden y ocupen su ingenio en otras ideas m‡s positivas."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 627,
+      "nombre": "Consecuencia7",
+      "texto": "LAS HERIDAS: \n\n¿Qué son las heridas?\nSon lesiones producidas generalmente, por elementos duros o filosos, que producen pérdida en la continuidad de la piel.\n¿Cuáles son los elementos que provocan heridas?\nElementos duros y filosos como piedras, palos, fierros, cuchillos, vidrios, pedazos de loza, hojas de afeitar, etc.\n¿Cuáles son los tipos de heridas?\nPueden ser de dos tipos: \n\nCerradas: aparentemente no hay lesión, sin embargo sí existen pequeñas heridas microscópicas de la piel, las que se ven como hematomas o moretones. Generalmente son producto de golpes.\n\nAbiertas, que se dividen  en:\n-Cortantes: producidas por objetos con bordes filosos, tales como cuchillos, vidrios, etc.\n-Contusas: producidas por elementos de bordes irregulares, por ejemplo palos con astillas.\n-Por Aplastamientos: son producidas por objetos como rodillos o prensas que dañan los tejidos superficiales y profundos.\n-Punzantes: son producidas  por clavos o punzones y se caracterizan por ser estrechas, profundas y con probabilidades de infección.\n-Rasmillones o Abrasiones: se producen por roce superficial, originando pérdida de piel. Parecen erosiones que luego forman costra producto de la sangre que se seca.\n-Por Mordedura: son producto de la mordedura de algún animal, frecuentemente un perro. Son peligrosas por el alto grado de posibilidad de infección."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 647,
+      "nombre": "H3Javier3",
+      "texto": "ÁChuta!, parece que la embarraste."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 677,
+      "nombre": "Pildora2",
+      "texto": "PILDORA EDUCATIVA:\n\nLos huesos, al igual que todas las partes del cuerpo, están formados por células, venas, arterias y nervios.\nCada persona tiene aproximadamente doscientos huesos, los cuales se unen unos a otros, a través de junturas llamadas articulaciones. Por ejemplo; las rodillas, los codos, las muñecas, las caderas, etc.\n\nLos huesos cumplen varias funciones:\n1.- Protección: forman paredes que cubren a los órganos vitales, tales como el corazón, pulmones, hígado, cerebro, etc.\n2.-  Soporte: los huesos sostienen el cuerpo.\n3.-  Movimiento: sirven para que los músculos se afirmen y podamos llevar a cabo movimientos como caminar, correr, saltar, etc.\n4.-  Producción de células de la sangre: en el interior de los huesos se encuentra una zona llamada Médula Osea. Es ahí donde se forman los glóbulos rojos, blancos y las plaquetas. Todos, elementos que conforman la sangre.\n5.-  Almacenamiento:  en los huesos se almacena el calcio y el fósforo que son necesarios para nuestro cuerpo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 680,
+      "nombre": "H6Papa2",
+      "texto": "Si pues ni–os, Carlos al parecer se torci— un tobillo y pudo haber sido peor. Pudo quebrarse una pierna o un brazo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 685,
+      "nombre": null,
+      "texto": "ÁApœrense!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 687,
+      "nombre": null,
+      "texto": "Ese es el problema, que hasta que pasa algo como esto no nos damos cuenta del peligro. Jorge pudo haberse fracturado gravemente la espalda en la ca’da. Por eso tengan cuidado, el patio es para correr,\nÁno las escaleras!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 692,
+      "nombre": null,
+      "texto": "Es que no pensamos que se caer’a."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 695,
+      "nombre": null,
+      "texto": "ÁNi–os! No deber’an reirse as’. ÀNo saben lo peligroso que puede ser un golpe en la cabeza?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 709,
+      "nombre": null,
+      "texto": "Á...Aaaaay...!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 720,
+      "nombre": "H6Luis2",
+      "texto": "No te creo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 730,
+      "nombre": "Auxilio2",
+      "texto": "PRIMEROS AUXILIOS:\n\n¿Qué hacer si hay fractura?\n1.- Inmovilizar inmediatamente la zona afectada. Esto se puede hacer con una tabla o cartón grueso, el cual se amarra con una venda.\n2.- Si es abierta, lavar la zona de la herida con abundante agua fría.\n3.- Trasladar al accidentado rápidamente al hospital o consultorio.\n\n¡PERO RECUERDA, LAS FRACTURAS SE PRODUCEN POR ACCIONES DE RIESGOS O JUEGOS BRUSCOS. NO ARRIESGUES TU CUERPO EN FORMA INNECESARIA!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 744,
+      "nombre": null,
+      "texto": "ÁAay! Parece que s—lo fue un chich—n."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 766,
+      "nombre": "Consecuencia3",
+      "texto": "LOS GOLPES DE CORRIENTE:\n\n¿Qué es un golpe de corriente?\nEs lo que se conoce comúnmente como \"dar la corriente\" y se produce cuando una persona entra en contacto directo con la corriente eléctrica. Ejemplo, introducir objetos metálicos por los orificios de los enchufes.\n¿Cómo da la corriente?\nDa la corriente cuando tocas directamente un cable sin aislar, un enchufe quebrado o bien algún aparato eléctrico en el que existe liberación de corriente. Otra causa es la manipulación de artefactos eléctricos cerca del agua, pues ésta es conductora de la electricidad, un ejemplo es el uso del secador de pelo en el baño.\n¿ Qué produce un golpe de corriente?\nUn golpe de corriente puede producir una sacudida del cuerpo, asfixia (falta de oxígeno), paro cardíaco e inclusive graves quemaduras.\nLa asfixia se produce porque  la corriente recorre el cuerpo de la persona, a través del sistema nervioso. Este contrae los músculos comprimiendo los pulmones y las vías respiratorias, impidiendo que llegue oxígeno a los pulmones.\nLas quemaduras son producto de la energía que libera la corriente al ponerse en contacto con el cuerpo, dañando los tejidos al igual que una quemadura con fuego."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 791,
+      "nombre": "Pildora3",
+      "texto": "PILDORA EDUCATIVA:\n\nLa corriente eléctrica circula a través de cables, al igual que la corriente de agua corre por un río. Es una energía que sirve para hacer funcionar los aparatos eléctricos, tales como lavadoras, radios, televisores, etc. Además, la usamos para iluminar con luz artificial las casas, las calles, etc. También genera calor, como en el caso de los secadores de pelo, las planchas y estufas eléctricas.\nLa electricidad circula a través de cables, al igual que la corriente de agua corre por un río."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 795,
+      "nombre": "Auxilio3",
+      "texto": "PRIMEROS AUXILIOS:\n\n¿ Qué hacer cuando a una persona le da la corriente?\n1.- Lo primero es cortar la corriente desde el interruptor automático o interruptor general, antes de tocar al accidentado. Si esto no es posible, utilizar un palo seco u otro elemento aislante, para separar al accidentado de la fuente de corriente.\n2.- Si la persona quedó inconsciente, taparlo con alguna chaqueta o frazada. La cabeza debe quedar levantada, para lo cual se puede utilizar  algún bolso, mochila o una chaqueta entre el cuello y la cabeza.\n3.- Luego asistir al accidentado con respiración artificial. Esto sólo lo debe hacer una persona adulta y capacitada.\n4.- Si se produce alguna quemadura es necesario cubrir la zona afectada con un trozo de género limpio, para así evitar la infección.\n5.- No colocar aceites, cremas ni otros productos sobre la herida, de lo contrario sólo lograrías infectarla más.\n6.- Trasladar al accidentado inmediatamente al hospital.\n\nLA CORRIENTE ELECTRICA ES MUY UTIL, PERO MUY PELIGROSA SI NO SE TIENE CUIDADO. ¡NO LE TEMAS, PERO RESPETALA!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 797,
+      "nombre": "H9Rodolfo1",
+      "texto": "ÁApœrate Anibal!, \nque se va la micro."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 827,
+      "nombre": null,
+      "texto": "ÁSale! No seas carreta."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 835,
+      "nombre": "H9Anibal1",
+      "texto": "Ya no la alcanzamos."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 836,
+      "nombre": "H8Alex1",
+      "texto": "S’, pero vamos atrasados."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 839,
+      "nombre": "H6Luis1",
+      "texto": "Te apuesto que no eres capaz de caminar por la pandereta."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 841,
+      "nombre": "H6Carlos1",
+      "texto": "ÁHa que no!, lo he hecho montones de veces."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 842,
+      "nombre": "H8Germ‡n2",
+      "texto": "Apœrate entonces, o no vamos a alcanzar a llegar a la hora."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 845,
+      "nombre": "H6Willy1",
+      "texto": "Yo tampoco."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 847,
+      "nombre": "H6Carlos2",
+      "texto": "Mira para que aprendas."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 849,
+      "nombre": "H6Joaquin1",
+      "texto": "ÁB‡jate Carlos!, te vas a caer, mejor juguemos a otra cosa."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 851,
+      "nombre": "H6Carlos3",
+      "texto": "No, si no me va a pasar nada, esto lo hago siempre."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 853,
+      "nombre": "H6Papa1",
+      "texto": "ÁQuŽ pas—!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 857,
+      "nombre": "H6Joaquin2",
+      "texto": "Se cay— de la pandereta."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 859,
+      "nombre": "H6Joaquin2",
+      "texto": "ÁViste no era cosa de atreverse no m‡s, lo que pasa es que es muy peligroso!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 863,
+      "nombre": "H8Alex2",
+      "texto": "No veo nada contigo sentado aqu’. Tœ av’same."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 868,
+      "nombre": "H8Germ‡n3",
+      "texto": "ÁCuidado! \nviene un auto."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 870,
+      "nombre": "H8Alex3",
+      "texto": "ÁParece que alcanzo a pasar!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 872,
+      "nombre": null,
+      "texto": "ÁGuaaaaa!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 873,
+      "nombre": "H8Germ‡n5",
+      "texto": "Te dije que tuvieras cuidado."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 875,
+      "nombre": "H8Alex5",
+      "texto": "S’, pero es que no lo vi."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 880,
+      "nombre": "H8Transeunte1",
+      "texto": "ÁC—mo lo iban a ver!, si esa bicicleta no es para andar de a dos y menos sentado en el manubrio. Los dos tienen la culpa y adem‡s tienen suerte de que el auto no los atropellara."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 884,
+      "nombre": "H7Miguel1",
+      "texto": "ÁHey Manuel, t’ramela!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 892,
+      "nombre": "H7Manuel1",
+      "texto": "ÁGoool!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 905,
+      "nombre": "H7Jaime1",
+      "texto": "ÁYo la voy a buscar!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 909,
+      "nombre": "H9Rodolfo2",
+      "texto": "Si la alcanzamos, no seas cobarde."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 915,
+      "nombre": "H9Anibal2",
+      "texto": "Rodolfo, no te \nvayas a caer."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 919,
+      "nombre": "Auxilio4",
+      "texto": "PRIMEROS AUXILIOS:\n\n¿Qué hacer en caso de un golpe en la cabeza?\n1.-Si el golpe es suave, sin pérdida del conocimiento, ni salida de sangre o líquido por oídos y/o nariz, hay que colocar al accidentado en posición semisentado, dejándolo en reposo absoluto.\n2.-Observar las pupilas, puesto que ambas deben ser del mismo tamaño y con reacción a la luz. En caso contrario, trasladar al accidentado al hospital o consultorio.\n3.-No proporcionar líquidos, pues pueden producir vómitos con facilidad.\n4.- Si es un golpe fuerte, con pérdida del conocimiento o con hemorragia, por ningún motivo se debe mover al accidentado. Hay que llamar enseguida a una unidad de asistencia médica, para que sean personas capacitadas las que atiendan al accidentado.\n\nEVITAR ESTOS ACCIDENTES ES MUY FACIL, PERO SE NECESITA TU COLABORACION. ¡NO CORRAS CUANDO BAJES LAS ESCALERAS Y UTILIZA LOS PASAMANOS!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 923,
+      "nombre": "H9Anibal3",
+      "texto": "ÁRodolfo Cuidado!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 933,
+      "nombre": "H4Papa1",
+      "texto": "ÁMatias!, ÀquŽ te pas—?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 934,
+      "nombre": "H8Germ‡n1",
+      "texto": "Gracias por pasar a buscarme."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 938,
+      "nombre": "H9Pasajero1",
+      "texto": "ÁComo se te ocurre hacer eso hijo!\nÀTe das cuenta las consecuencias de lo que acabas de hacer?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 941,
+      "nombre": "H9Rodolfo4",
+      "texto": "Es que yo cre’ que alcanzaba a subir."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 947,
+      "nombre": "Pildora4",
+      "texto": "PILDORA EDUCATIVA:\n\nLa cabeza es una de las partes más importantes y delicadas del cuerpo humano. En ella están los órganos que nos permiten estar en contacto con el mundo (ver, oír, hablar, percibir olores y pensar).\nLa cabeza está formada por: el cráneo, las meninges, el cerebro y la cara (ojos, boca, nariz, oídos).\nMeninges: son una especie de tela o membrana que envuelve al cerebro.\nCráneo: es la cubierta ósea que protege al cerebro y está constituido por varios huesos, los cuales están unidos entre sí por junturas llamadas \"suturas\".\nCerebro: es un órgano que pertenece al sistema nervioso y está constituido por células llamadas neuronas, vasos sanguíneos y grasas. Aquí es donde llegan todos los impulsos nerviosos para que el cerebro los procese y genere respuestas."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 948,
+      "nombre": "H9Pasajero2",
+      "texto": "Nunca te subas a un veh’culo en movimiento, porque te puedes caer y ser atropellado por Žl.\n\"MAS VALE LLEGAR TARDE A NO LLEGAR\""
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 983,
+      "nombre": "Riesgo8",
+      "texto": "CONDICION DE RIESGO:\n\nNiños, un baño se puede constituir en un lugar de riesgo cuando el piso está mojado. ¿Por qué? Porque te puedes resbalar y caer. ¡Imagínate si te llegas a golpear la cabeza! Las consecuencias podrían ir desde un simple chichón, hasta un T.E.C. (Traumatismo Encéfalo Craneano), lo cual sería muy grave.\nEn un lugar con estas condiciones de riesgo, actúa con inteligencia. ¿Cómo? Primero, caminando en forma cuidadosa por el piso con agua, y segundo, avisándole del riesgo a tus papás si estás en la casa o a tu profesor, si estás en la escuela."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1046,
+      "nombre": "H8Germ‡n4",
+      "texto": "ÁChuta! \nde la que nos salvamos."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1048,
+      "nombre": "H8Alex4",
+      "texto": "Justo a tiempo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1061,
+      "nombre": "H7Todos1",
+      "texto": "ÁCuidado con el auto!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1066,
+      "nombre": "H7Chofer1",
+      "texto": "ÀEst‡s bien?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1068,
+      "nombre": "H7Jaime3",
+      "texto": "S’, creo que s’."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1070,
+      "nombre": "H7Chofer2",
+      "texto": "ÁNo hagan nunca m‡s eso!, la calle se atraviesa caminando y mirando si viene algœn veh’culo. Si hubiese venido m‡s r‡pido te habr’a atropellado."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1081,
+      "nombre": null,
+      "texto": "Me duele mi codo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1082,
+      "nombre": "H3Paty1",
+      "texto": "ÁAaaay!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1091,
+      "nombre": "Titulo10",
+      "texto": "Latas Cortantes"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1119,
+      "nombre": "Titulo5",
+      "texto": "Enchufes Rotos"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1123,
+      "nombre": "Titulo6",
+      "texto": "Brasero Peligroso"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1125,
+      "nombre": "Titulo7",
+      "texto": "Vidrios Rotos"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1132,
+      "nombre": "Auxilio7",
+      "texto": "PRIMEROS AUXILIOS:\n\n¿Qué hacer cuando se produce una herida?\nLo más importante es evitar que se infecte, para lo cual es necesario hacer una buena limpieza y curación de la herida. Esto es:\n1.- Lavar cuidadosamente la herida con agua jabonosa.\n2.- Enjuagar la herida con agua tibia o fría.\n3.- Eliminar cuerpos extraños usando pinzas.\n4.- Aplicar desinfectante en la herida.\n5.- Cubrirla con un apósito, gasa o paño limpio.\n6.- Cuando son contusiones, aplicar inicialmente compresas frías o hielo. Después de 24 horas aplicar calor en la zona afectada.\n7.-Cuando la herida es punzante, lavar con agua oxigenada, aplicar desinfectante, cubrirla y trasladar de inmediato al herido a un hospital. \n\nEs muy importante llevar al herido a un centro asistencial cuando las heridas:\n-Son grandes.\n-Hechas por un objeto sucio.\n-Producidas por mordedura de un animal.\nNunca hay que dejar pasar más de seis horas desde que se produce la herida sin que un médico la revise.\n\n¡RECUERDA QUE LOS CUCHILLOS, VIDRIOS, ETC. NO CORTAN SOLOS, SINO POR UN MAL USO. NO ARRIESGUES TU CUERPO!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1166,
+      "nombre": "Pildora6",
+      "texto": "PILDORA EDUCATIVA:\n\nEl carbón que es utilizado en los braseros como calefacción, es del tipo vegetal. Proviene de la leña, la cual se somete a un proceso de quemado lento. Este consiste en poner trozos de madera en forma de pirámide. Luego se tapan con tierra húmeda, dejando algunos hoyos o respiraderos. A continuación se enciende la leña y se deja que se queme por una a dos semanas.\nExiste otro tipo de carbón que es un mineral, más conocido como carbón de piedra. Este se extrae de las entrañas de la tierra y es utilizado en las industrias para el funcionamiento de calderas, hornos, etc. Nuestro país posee muchas minas de carbón, como por ejemplo la mina de Lota, ubicada en la VIII Región."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1169,
+      "nombre": null,
+      "texto": "L‡mina N¼1"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1179,
+      "nombre": "Pildora7",
+      "texto": "PILDORA EDUCATIVA:\n \nEl Tétano es una enfermedad muy grave que se origina cuando las heridas son producidas por objetos con tierra.\nLa enfermedad se genera por una sustancia toxina del tipo bacteria (Clostridium Tetani). Es transmitida a través de la sangre y se caracteriza por provocar espasmos generalizados, pudiendo incluso, paralizar los músculos respiratorios. Si una persona con Tétano no es tratada oportuna y adecuadamente, se puede asfixiar producto de un paro respiratorio.\nEsta enfermedad debe ser tratada usando antibióticos y una Inmunoglobulina Antitetánica. Es muy importante llevar al herido a un consultorio, posta u hospital, para que sea el médico quien recomiende si es necesario tratar la herida poniendo una inyección contra el Tétano."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1181,
+      "nombre": null,
+      "texto": "L‡mina N¼2"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1182,
+      "nombre": "lista para imprimir",
+      "texto": "1,24,334,8,347,411,,\n2,29,335,5,355,412,,\n3,34,336,5,400,413,,\n4,39,337,6,389,414,,\n5,44,338,5,384,415,,\n6,49,339,7,360,416,,\n7,54,340,5,373,417,,\n8,59,341,6,367,418,,\n9,64,342,6,378,419,,\n10,69,343,5,395,420,,\n11,74,344,0,,,,"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1186,
+      "nombre": null,
+      "texto": "L‡mina N¼3"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1190,
+      "nombre": null,
+      "texto": "L‡mina N¼4"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1196,
+      "nombre": null,
+      "texto": "L‡mina N¼5"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1198,
+      "nombre": null,
+      "texto": "L‡mina N¼6"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1201,
+      "nombre": null,
+      "texto": "L‡mina N¼7"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1203,
+      "nombre": null,
+      "texto": "L‡mina N¼8"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1245,
+      "nombre": "Auxilio6",
+      "texto": "PRIMEROS AUXILIOS:\n\n¿Qué hacer cuando se produce una intoxicación?\n1.- Sacar a la persona del sitio contaminado y llevarlo al aire libre.\n2.- Si el accidentado está en estado de inconsciencia, con signos vitales débiles o sin ellos (pulso, respiración), es fundamental el proceso de respiración artificial. Esto sólo lo debe realizar una persona adulta y capacitada.\n3.- Trasladar al accidentado rápidamente al hospital."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1263,
+      "nombre": "Riesgo5",
+      "texto": "CONDICION DE RIESGO:\n\nEl tener enchufes en mal estado, quebrados, fuera de lugar o  muchos artefactos eléctricos conectados a un mismo enchufe, pueden constituir una condición de riesgo. En estos casos la consecuencia es un cortocircuito, el cual  puede llegar a provocar un incendio.\nSi en tu casa o escuela te percatas de estos problemas, ¡no trates de solucionarlos, ya que te puede dar la corriente! Avísale a alguna persona mayor y hazle ver el peligro de estas situaciones."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1268,
+      "nombre": "Consecuencia5",
+      "texto": "LOS GOLPES DE CORRIENTE:\n\n¿Qué es un golpe de corriente?\nEs lo que se conoce comúnmente como \"dar la corriente\" y se produce cuando una persona entra en contacto directo con la corriente eléctrica. Ejemplo, introducir objetos metálicos por los orificios de los enchufes.\n¿Cómo da la corriente?\nDa la corriente cuando tocas directamente un cable sin aislar, un enchufe quebrado o bien algún aparato eléctrico en el que existe liberación de corriente. Otra causa es la manipulación de artefactos eléctricos cerca del agua, pues ésta es conductora de la electricidad, un ejemplo es el uso del secador de pelo en el baño.\n¿Qué produce un golpe de corriente?\nUn golpe de corriente puede producir una sacudida del cuerpo, asfixia (falta de oxígeno), paro cardíaco e inclusive graves quemaduras.\nLa asfixia se produce porque  la corriente recorre el cuerpo de la persona, a través del sistema nervioso. Este contrae los músculos comprimiendo los pulmones y las vías respiratorias, impidiendo que llegue oxígeno a los pulmones.\nLas quemaduras son producto de la energía que libera la corriente al ponerse en contacto con el cuerpo, dañando los tejidos al igual que una quemadura con fuego."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1276,
+      "nombre": "Auxilio5",
+      "texto": "PRIMEROS AUXILIOS:\n\n¿ Qué hacer cuando a una persona le da la corriente?\n1.- Lo primero es cortar la corriente desde el interruptor automático o interruptor general, antes de tocar al accidentado. Si esto no es posible, utilizar un palo seco u otro elemento aislante, para separar al accidentado de la fuente de corriente.\n2.- Si la persona quedó inconsciente, taparlo con alguna chaqueta o frazada. La cabeza debe quedar levantada, para lo cual se puede utilizar  algún bolso, mochila o una chaqueta entre el cuello y la cabeza.\n3.- Luego asistir al accidentado con respiración artificial. Esto sólo lo debe hacer una persona adulta y capacitada.\n4.- Si se produce alguna quemadura es necesario cubrir la zona afectada con un trozo de género limpio, para así evitar la infección.\n5.- No colocar aceites, cremas ni otros productos sobre la herida, de lo contrario sólo lograrías infectarla más.\n6.- Trasladar al accidentado inmediatamente al hospital.\n\nLA CORRIENTE ELECTRICA ES MUY UTIL, PERO MUY PELIGROSA SI NO SE TIENE CUIDADO. ¡NO LE TEMAS, PERO RESPETALA!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1294,
+      "nombre": "H7Todos2",
+      "texto": "Mejor nos vamos a jugar a otro lado m‡s tranquilo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1327,
+      "nombre": "H7Jaime2",
+      "texto": "Á...Aaaaaaay...!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1348,
+      "nombre": "H9Rodolfo3",
+      "texto": "Á...Aaaaaaay...!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1393,
+      "nombre": "conce_impri",
+      "texto": "1,1,1,1,1,\n2,1,1,1,2,\n3,1,2,2,1,\n4,1,2,2,6,\n5,1,2,2,1,\n6,1,2,1,2,\n7,1,2,2,3,\n8,1,2,2,1,\n9,1,2,2,2,\n10,1,2,2,2,"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1406,
+      "nombre": "H7Micro1",
+      "texto": "Á...XXXXXXX...!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1409,
+      "nombre": "H8Chofer1",
+      "texto": "Á...@@##@@...!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1413,
+      "nombre": "Consecuencia10",
+      "texto": "LAS HERIDAS: \n\n¿Qué son las heridas?\nSon lesiones producidas generalmente, por elementos duros o filosos, que producen pérdida en la continuidad de la piel.\n¿Cuáles son los elementos que provocan heridas?\nElementos duros y filosos como piedras, palos, fierros, cuchillos, vidrios, pedazos de loza, hojas de afeitar, etc.\n¿Cuáles son los tipos de heridas?\nPueden ser de dos tipos: \n\nCerradas: aparentemente no hay lesión, sin embargo sí existen pequeñas heridas microscópicas de la piel, las que se ven como hematomas o moretones. Generalmente son producto de golpes.\n\nAbiertas, que se dividen  en:\n-Cortantes: producidas por objetos con bordes filosos, tales como cuchillos, vidrios, etc.\n-Contusas: producidas por elementos de bordes irregulares, por ejemplo palos con astillas.\n-Por Aplastamientos: son producidas por objetos como rodillos o prensas que dañan los tejidos superficiales y profundos.\n-Punzantes: son producidas  por clavos o punzones y se caracterizan por ser estrechas, profundas y con probabilidades de infección.\n-Rasmillones o Abrasiones: se producen por roce superficial, originando pérdida de piel. Parecen erosiones que luego forman costra producto de la sangre que se seca.\n-Por Mordedura: son producto de la mordedura de algún animal, frecuentemente un perro. Son peligrosas por el alto grado de posibilidad de infección."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1414,
+      "nombre": "Pildora5",
+      "texto": "PILDORA EDUCATIVA:\n\n¿Cómo se producen los cortocircuitos?\nGeneralmente el cortocircuito se produce cuando  se juntan los cables de un enchufe quebrado o suelto. Debido a ésto se generan chispazos que son causantes de incendios.\nOtra forma de producir cortocircuitos es cuando se conectan muchos artefactos al mismo dispositivo. Esto puede originar una sobrecarga y provocar un calentamiento de los plásticos con que están cubiertos los enchufes."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1471,
+      "nombre": "Riesgo9",
+      "texto": "CONDICION DE RIESGO:\n\nNiños, los medicamentos e insecticidas son elementos químicos muy especiales. Están hechos para ayudar al organismo a enfrentar las enfermedades y los pesticidas, para combatir insectos, parásitos, etc. Pero a la vez, por su composición química, son muy tóxicos. Los remedios ingeridos sin prescripción médica o en altas cantidades, pueden producir severos trastornos fisiológicos. En tanto, el contacto directo con los pesticidas puede causar envenenamiento.\nEntonces, la manipulación e ingesta de estos elementos se debe realizar sólo con prescripción médica y bajo la supervisión de un adulto. \n¡NUNCA INGIERAS POR TU CUENTA MEDICAMENTOS Y MENOS PONERTE EN CONTACTO DIRECTO CON PESTICIDAS!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1472,
+      "nombre": "Consecuencia8",
+      "texto": "LOS T.E.C.:\n\n¿Qué es un T.E.C.?\nEs una alteración de la salud causada por un golpe dado en la cabeza (Traumatismo).\nExisten dos tipos de T.E.C. los abiertos y los cerrados.\nT.E.C. Abierto: cuando se produce una ruptura o herida de las meninges, las que se encuentran bajo el cráneo.\nT.E.C. Cerrado: cuando el golpe, no produce ruptura o herida de las meninges, a pesar de que el cráneo esté fracturado.\n¿Cómo reconocer la gravedad de un golpe en la cabeza?\nUn golpe grave se reconoce cuando se pueden ver los huesos del cráneo y el cerebro. Además, se produce la secreción de sangre y de líquido transparente por la nariz u oídos.\n¿Cuáles son los signos y síntomas de un T.E.C.?\n1.-Dolor y vómitos.\n2.-Pérdida del conocimiento.\n3.-Hemorragia por la herida, oídos y/o nariz.\n4.-Salida de líquido claro por oídos y/o nariz.\n5.-Pérdida de la memoria.\n6.-Dificultad para mover las extremidades.\n7.-Vista nublada."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1475,
+      "nombre": "Consecuencia9",
+      "texto": "LOS ENVENENAMIENTOS:\n\n¿Cómo se produce un envenenamiento?\nSe produce cuando hay una sobredosis de medicamentos, cuando se ingieren pesticidas y elementos de alta toxicidad que generan situaciones de alto riesgo para el organismo humano.\n¿Qué produce un envenenamiento?\nEn el caso de los medicamentos, existen depresores que se usan como sedantes, relajantes musculares o anestésicos. Al ingerirlos en forma inadecuada pueden producir los siguiente síntomas: lenguaje poco claro, desorientación y conducta similar a la ebriedad. Una sobredosis puede desencadenar en respiración entrecortada, piel húmeda y fría, pulso rápido y pupilas dilatadas, lo que sin una adecuada y oportuna atención, deriva en la muerte.\nLa ingesta de pesticidas organofosforados causan síntomas como temblor, confusión mental, salivaciones, convulsiones, náuseas, vómitos, diarrea, cólicos intestinales, parálisis de músculos, paro respiratorio y finalmente la muerte."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1558,
+      "nombre": "H4Hermana2",
+      "texto": "ÁPorfiado!, te vas a caer."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1560,
+      "nombre": "H4Hermana4",
+      "texto": "ÁTe lo dije!, menos mal que no te pas— nada m‡s."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1579,
+      "nombre": "H4Hermana1",
+      "texto": "ÁMatias!, \nno te columpies en la silla."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1585,
+      "nombre": "Auxilio8",
+      "texto": "PRIMEROS AUXILIOS:\n\n¿Qué hacer en caso de un golpe en la cabeza?\n1.-Si el golpe es suave, sin pérdida del conocimiento, ni salida de sangre o líquido por oídos y/o nariz, hay que colocar al accidentado en posición semisentado, dejándolo en reposo absoluto.\n2.-Observar las pupilas, puesto que ambas deben ser del mismo tamaño y con reacción a la luz. En caso contrario, trasladar al accidentado al hospital o consultorio.\n3.-No proporcionar líquidos, pues pueden producir vómitos con facilidad.\n4.- Si es un golpe fuerte, con pérdida del conocimiento o con hemorragia, por ningún motivo se debe mover al accidentado. Hay que llamar enseguida a una unidad de asistencia médica, para que sean personas capacitadas las que atiendan al accidentado.\n\nEVITAR ESTOS ACCIDENTES ES MUY FACIL, PERO SE NECESITA TU COLABORACION."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1587,
+      "nombre": "H4Matias1",
+      "texto": "Ah, no me molestes."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1589,
+      "nombre": "H4Matias2",
+      "texto": "ÀYooo?, yo no me caigo, viste que soy capo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1593,
+      "nombre": "H4Hermana3",
+      "texto": "Bueno,  pero no te quejes despuŽs."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1596,
+      "nombre": "H4Matias3",
+      "texto": "ÁAaaay!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1600,
+      "nombre": "H4Hermana5",
+      "texto": "Estaba jugando en la silla y se cay— para atr‡s, pero parece que no le pas— nada."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1603,
+      "nombre": "H4Papa2",
+      "texto": "Menos mal, pues el columpiarse en una silla es muy peligroso,  imag’nate si te hubieras ca’do sobre el brasero, no quiero ni pensar en las consecuencias de tu juego."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1605,
+      "nombre": "H4Matias4",
+      "texto": "Creo que tienes raz—n, Átrato hecho!."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1660,
+      "nombre": "Auxilio9",
+      "texto": "PRIMEROS AUXILIOS:\n\n¿Qué hacer cuando una persona tiene síntomas de envenenamiento?\n1.- En estos casos, lo único que se puede hacer, es trasladar lo más rápido posible a la persona a un centro asistencial, donde será evaluado y conectado a un respirador mecánico. \n2.- Si el paro respiratorio se produce antes de trasladarlo al hospital, realizar la maniobra de respiración artificial. Esto sólo lo debe hacer una persona adulta y que esté capacitada.\n3.- Siempre es conveniente llevar, junto con el enfermo, el envase del medicamento o pesticida ingerido lo que facilitará al médico la confección del antídoto y el tratamiento posterior."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1673,
+      "nombre": "Auxilio10",
+      "texto": "PRIMEROS AUXILIOS:\n\n¿Qué hacer cuando se produce una herida?\nLo más importante es evitar que se infecte, para lo cual es necesario hacer una buena limpieza y curación de la herida. Esto es:\n1.- Lavar cuidadosamente la herida con agua jabonosa.\n2.- Enjuagar la herida con agua tibia o fría.\n3.- Eliminar cuerpos extraños usando pinzas.\n4.- Aplicar desinfectante en la herida.\n5.- Cubrirla con un apósito, gasa o paño limpio.\n6.- Cuando son contusiones, aplicar inicialmente compresas frías o hielo. Después de 24 horas aplicar calor en la zona afectada.\n7.-Cuando la herida es punzante, lavar con agua oxigenada, aplicar desinfectante, cubrirla y trasladar de inmediato al herido a un hospital. \n\nEs muy importante llevar al herido a un centro asistencial cuando las heridas:\n-Son grandes.\n-Hechas por un objeto sucio.\n-Producidas por mordedura de un animal.\nNunca hay que dejar pasar más de seis horas desde que se produce la herida sin que un médico la revise.\n\n¡RECUERDA QUE LOS CUCHILLOS, VIDRIOS, ETC. NO CORTAN SOLOS, SINO POR UN MAL USO. NO ARRIESGUES TU CUERPO!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1725,
+      "nombre": "H10Alonso1",
+      "texto": "ÁTonto!, se te qued— enredado el volant’n en los cables."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1727,
+      "nombre": "H10Tito1",
+      "texto": "Te apuesto que lo saco."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1730,
+      "nombre": "H10Alonso2",
+      "texto": "Se te va a cortar el hilo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1732,
+      "nombre": "H10Tito2",
+      "texto": "ÀY por quŽ no te subes a la reja y lo tiras de ah’?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1734,
+      "nombre": "H10Alonso3",
+      "texto": "ÁYa!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1737,
+      "nombre": "H10Alonso4",
+      "texto": "ÁP‡same el hilo!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1739,
+      "nombre": "H10Tito3",
+      "texto": "Ah’ est‡, pero tira fuerte."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1740,
+      "nombre": "H10Bombero1",
+      "texto": "ÁHeeey!, c—mo se les ocurre hacer eso, Àse imaginan se corta el cable y les cae encima?."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1742,
+      "nombre": "H10Ni–os1",
+      "texto": "Parece que si."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1761,
+      "nombre": "H3To–o1",
+      "texto": "ÁT’rala m‡s derecha!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1764,
+      "nombre": "H3Javier1",
+      "texto": "ÁAh s’!, te apuesto que ahora te pego."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1767,
+      "nombre": "H3To–o2",
+      "texto": "Eso nunca, eres m‡s chueco para tirar."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1769,
+      "nombre": "H3Javier2",
+      "texto": "Bueno, despuŽs no te quejes."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1770,
+      "nombre": "H3To–o3",
+      "texto": "Ponte m‡s para atr‡s."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1772,
+      "nombre": "H3Javier3",
+      "texto": "ÀPor aqu’ est‡ bien?"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1774,
+      "nombre": "H3To–o4",
+      "texto": "ÁAh’ va!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1776,
+      "nombre": "H3Inspector1",
+      "texto": "ÁNo!, ambos la embarraron, se imaginan si la lata hubiese golpeado en la cara de Paty."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1778,
+      "nombre": "H3Inspector2",
+      "texto": "Ni–os, no basta con lamentarse cuando ocurre algœn accidente, lo importante es tomar conciencia de lo sucedido para no arriesgarse en otra oportunidad."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1781,
+      "nombre": "H3Javier4",
+      "texto": "Disculpa Paty, el inspector tiene raz—n, mejor jugamos a la pelota."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1796,
+      "nombre": "H10cables1",
+      "texto": "Bzzzzzzzzzz"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1835,
+      "nombre": "Pildora8",
+      "texto": "PILDORA EDUCATIVA:\n\nEs bien sabido por todos que el agua que bebemos proviene de los ríos, embalses, lagos, lagunas o aguas subterráneas. Antes de llegar a nuestras casas, el líquido elemento ha sufrido un largo proceso en el que se han ido eliminando todo tipo de sustancias que puedan perjudicar la salud de los habitantes. \nA este proceso se le llama \"depuración\" y consiste en modificar las características químicas, físicas o bacteriológicas. Este es realizado en plantas de tratamiento de aguas, con el fin de cumplir con las normas o requisitos establecidos para el agua potable.\nEn términos de higiene, el tratamiento consiste en eliminar o reducir las bacterias, protozoos, quistes, huevos de parásitos y en especial, aquellos organismos capaces de producir enfermedades. También se reducen los niveles de mineralización o de materias orgánicas, que pueden originar trastornos fisiológicos en las personas."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1842,
+      "nombre": "Pildora9",
+      "texto": "PILDORA EDUCATIVA:\n\nLos pesticidas son elaborados a base de elementos químicos, tales como aletrina, butóxido, solventes, perfumes, prepolentes, etc. Esto hace a los pesticidas, productos de alta toxicidad.\nSus componentes son muy venenosos, porque están fabricados para combatir los insectos, parásitos y microorganismos que perjudican la vida de las plantas y las semillas. El problema es que los pesticidas, por un lado benefician la calidad de vida del hombre, pero por otro, deterioran el medio ambiente, ya que muchos de estos productos, sobre todo los aerosoles, son dañinos para la atmósfera, en particular para la ya dañada capa de ozono."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1843,
+      "nombre": "Consecuencia6",
+      "texto": "LAS INTOXICACIONES: \n\n¿Cómo se produce una intoxicación por monóxido de carbono (CO)?\nEl CO es un gas incoloro, inodoro e insípido, por lo que la persona, no se da cuenta que lo está respirando. Se produce por la combustión incompleta de carbón o leña, así como también en incendios, fugas en cañerías de gas, calefont o estufas en mal estado.\n¿Cuáles son sus efectos en el organismo?\nEl CO al llegar a los pulmones, forma un compuesto llamado Carboxihemoglobina, el cual impide que la sangre transporte el oxígeno hacia los tejidos. Además, el CO tiene una acción tóxica directa sobre el hígado, cerebro y corazón.\n¿Cuáles son los tipos de intoxicaciones?\nIntoxicación Aguda: produce cefalea, mareos, náuseas y zumbido de oídos. Luego comienza a dar sueño, las piernas se ponen pesadas y la piel de color rosado cereza. Finalmente, se cae en un estado de inconsciencia, pudiendo llegar a la muerte por paro respiratorio.\nIntoxicación Crónica: produce cefalea, mareo, insomnio, alteraciones de la conducta, bajo rendimiento escolar y disminución del apetito."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 1844,
+      "nombre": "Pildora10",
+      "texto": "PILDORA EDUCATIVA:\n\nLa sangre está compuesta por: Plasma, Glóbulos Rojos, Glóbulos Blancos y Plaquetas.\nEl Plasma es donde se generan las proteínas y las sustancias nutritivas. \nLos Glóbulos  Rojos o Eritrocitos se encargan del transporte de oxígeno, desde los pulmones a todas las células del cuerpo. \nLos Glóbulos Blancos o Leucocitos ayudan a combatir las bacterias, virus y cuerpos extraños que entran al organismo. \nFinalmente, las Plaquetas o Trombocitos, cuya tarea es participar en el proceso de coagulación sanguínea.\nLa sangre es un líquido que cumple funciones vitales, tales como transportar el oxígeno, sustancias nutritivas, sales minerales y proteínas a todo el organismo. Además, lleva sustancias tóxicas (en forma de gases) a los pulmones y (como desechos o moléculas no utilizables) a los riñones, para que sean eliminadas. También protege al organismo de infecciones por medio de los  Glóbulos  Blancos y evita hemorragias, gracias al proceso de coagulación. Otra función es la de regular la temperatura, ya que distribuye el calor a todas las regiones del  cuerpo.\nLa cantidad normal de sangre que circula por nuestro organismo, es igual al siete porciento del peso total del cuerpo. Es así, como una persona de setenta kilos tendrá un volumen de  sangre aproximado a cinco litros, el cual es el promedio de un adulto."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2103,
+      "nombre": "Riesgo10",
+      "texto": "CONDICION DE RIESGO:\n\nAmiguitos ¿Sabían ustedes que cortarse con una lata es muy peligroso? Esto se debe al alto porcentaje de probabilidades de infección de la herida, aunque la lata con la que se produce el corte, a simple vista no se vea sucia.\nEntonces, es más peligroso aún cuando se trata de un recipiente para la basura, ya que las posibilidades de infección aumentan, pues lo más seguro es que la lata sí este sucia. Si en tu colegio ves algún tarro para la basura con sus bordes filosos o irregulares, avísale a tus profesores para que lo cambien o arreglen, porque esa es una condición de riesgo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2218,
+      "nombre": "Riesgo1",
+      "texto": "CONDICION DE RIESGO:\n\nAmiguito, una olla hirviendo en la cocina y con el mango hacia afuera, es una condici—n de mucho riesgo. Esta puede  contener l’quidos calientes que, si se dan vuelta sobre tu cuerpo, te pueden producir graves quemaduras.\nCuando veas esta situaci—n, llama a tu mam‡ y adviŽrtele del peligro, para que as’ pueda prevenir este riesgo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2230,
+      "nombre": "Pildora1",
+      "texto": "PILDORA EDUCATIVA:\n\nLa piel es un elemento muy importante del cuerpo. Nos protege del calor o del fr’o excesivo. TambiŽn nos protege de infecciones, impidiendo que los microbios penetren en el organismo.\nPor esto, es fundamental que te cuides, evitando las quemaduras, ya que producen da–os irreparables en la piel e incluso pueden causar la muerte."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2233,
+      "nombre": "Riesgo2",
+      "texto": "CONDICION DE RIESGO:\n\nNi–os, una alcantarilla en mal estado o mal puesta, un hoyo o una excavaci—n en la calle, pueden ser causa de un accidente y provocar serias lesiones en tu cuerpo, como torceduras de brazos y piernas, golpes en la cabeza o quebrar algœn hueso de tu cuerpo.\nCuando te encuentres en la calle con estos riesgos, sortŽalos con inteligencia, evitando lo peligros innecesarios."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2235,
+      "nombre": "Consecuencia2",
+      "texto": "LAS FRACTURAS:\n\n¥ÀQuŽ es una fractura?\nUna fractura es la ruptura de un hueso, producida por un golpe fuerte o una ca’da. Las fracturas pueden ser de dos tipos:\nCerradas: cuando hay s—lo ruptura del hueso y no existe herida externa.\nAbiertas: cuando, adem‡s de la fractura del hueso, se produce una herida en la piel de la zona afectada.\n¥ÀC—mo reconocer una fractura?\nAl haber una fractura se produce:\n- Dolor muy fuerte\n- Hinchaz—n de la zona\n- Deformidad\n-Incapacidad de realizar cualquier movimiento. En cambio en una torcedura s’  hay movilidad."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2237,
+      "nombre": "Auxilio2",
+      "texto": "PRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer si hay fractura?\n1.- Inmovilizar inmediatamente la zona afectada. Esto se puede hacer con una tabla o cart—n grueso, el cual se amarra con una venda.\n2.- Si es abierta, lavar con abundante agua fr’a la zona de la herida.\n3.- Trasladar al accidentado r‡pidamente al hospital o consultorio.\nÁPERO RECUERDA, LAS FRACTURAS SE PRODUCEN POR ACCIONES DE RIESGOS O JUEGOS BRUSCOS. NO ARRIESGUES TU CUERPO EN FORMA INNECESARIA!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2239,
+      "nombre": "Pildora2",
+      "texto": "PILDORA EDUCATIVA:\n\nLos huesos, al igual que todas las partes del cuerpo, est‡n formados por cŽlulas, venas, arterias y nervios.\nCada persona tiene aproximadamente doscientos huesos, los cuales se unen unos a otros, a travŽs de junturas llamadas articulaciones. Por ejemplo; las rodillas, los codos, las mu–ecas, las caderas, etc.\n\nLos huesos cumplen varias funciones:\n1.- Protecci—n: forman paredes que cubren a los —rganos vitales, tales como el coraz—n, pulmones, h’gado, cerebro, etc.\n2.-  Soporte: los huesos sostienen el cuerpo.\n3.-  Movimiento: sirven para que los mœsculos se afirmen y podamos llevar a cabo movimientos como caminar, correr, saltar, etc.\n4.-  Producci—n de cŽlulas de la sangre: en el interior de los huesos se encuentra una zona llamada MŽdula Osea. Es ah’ donde se forman los gl—bulos rojos, blancos y las plaquetas. Todos, elementos que conforman la sangre.\n5.-  Almacenamiento:  en los huesos se almacena el calcio y el f—sforo que son necesarios para nuestro cuerpo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2241,
+      "nombre": "Riesgo3",
+      "texto": "CONDICION DE RIESGO:\n\nNo s—lo los enchufes en mal estado pueden producir un golpe elŽctrico o dar la corriente. TambiŽn, es una condici—n de riesgo un cable sin protecci—n, es decir que estŽ pelado o sin engŸinchar. Es de esta manera como ocurren los cortocircuitos.\nAmiguito, enfrenta estas situaciones con inteligencia, nunca trates tœ de arreglar un problema elŽctrico. A la electricidad hay que respetarla, es muy œtil, pero muy peligrosa para las personas imprudentes o descuidadas."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2243,
+      "nombre": "Consecuencia3",
+      "texto": "LOS GOLPES DE CORRIENTE:\n\n¥ ÀQuŽ es un golpe de corriente?\nEs lo que se conoce comœnmente como \"dar la corriente\" y se produce cuando una persona entra en contacto directo con la corriente elŽctrica. Ejemplo, introducir objetos met‡licos por los orificios de los enchufes.\n¥ ÀC—mo da la corriente?\nDa la corriente cuando tocas directamente un cable sin aislar, un enchufe quebrado o bien algœn aparato elŽctrico en el que existe liberaci—n de corriente. Otra causa es la manipulaci—n de artefactos elŽctricos cerca del agua, pues Žsta es conductora de la electricidad, un ejemplo es el uso del secador de pelo en el ba–o.\n¥ À QuŽ produce un golpe de corriente?\nUn golpe de corriente puede producir una sacudida del cuerpo, asfixia (falta de ox’geno), paro card’aco e inclusive graves quemaduras.\nLa asfixia se produce porque  la corriente recorre el cuerpo de la persona, a travŽs del sistema nervioso, este contrae los mœsculos comprimiendo los pulmones y las v’as respiratorias, impidiendo que llegue ox’geno a los pulmones.\nLas quemaduras son producto de la energ’a que libera la corriente al ponerse en contacto con el cuerpo, da–ando los tejidos al igual que una quemadura con fuego."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2246,
+      "nombre": "Auxilio3",
+      "texto": "PRIMEROS AUXILIOS:\n\n¥ À QuŽ hacer cuando a una persona le da la corriente?\n1.- Lo primero es cortar la corriente desde el interruptor autom‡tico o interruptor general, antes de tocar al accidentado. Si esto no es posible, utilizar un palo seco u otro elemento aislante, para separar al accidentado de la fuente de corriente.\n2.- Si la persona qued— inconsciente, taparlo con alguna chaqueta o frazada. La cabeza debe quedar levantada, para lo cual se puede utilizar  algœn bolso, mochila o una chaqueta entre el cuello y la cabeza.\n3.- Luego asistir al accidentado con respiraci—n artificial. Esto s—lo lo debe hacer una persona adulta y capacitada.\n4.- Si se produce alguna quemadura es necesario cubrir la zona afectada con un trozo de gŽnero limpio, para as’ evitar la infecci—n.\n5.- No colocar aceites, cremas ni otros productos sobre la herida, de lo contrario s—lo lograr’as infectarla m‡s.\n6.- Trasladar al accidentado inmediatamente al hospital.\n\nLA CORRIENTE ELECTRICA ES MUY UTIL, PERO MUY PELIGROSA SI NO SE TIENE CUIDADO. ÁNO LE TEMAS, PERO RESPETALA!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2248,
+      "nombre": "Pildora3",
+      "texto": "PILDORA EDUCATIVA:\n\nLa corriente elŽctrica es una energ’a que sirve para hacer funcionar los aparatos elŽctricos, tales como lavadoras, radios, televisores, etc. Adem‡s, la usamos para iluminar con luz artificial las casas, las calles, etc. TambiŽn genera calor, como en el caso de los secadores de pelo, las planchas y estufas elŽctricas.\nLa electricidad circula a travŽs de cables, al igual que la corriente de agua corre por un r’o."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2251,
+      "nombre": "Riesgo4",
+      "texto": "CONDICION DE RIESGO:\n\nNi–os, las escaleras sin antideslizantes o gomas en sus pelda–os, pueden ser causa de peligrosos accidentes. Si resbalas y caes, te puedes golpear la cabeza y eventualmente producir un Traumatismo EncŽfalo Craneano (T.E.C.).\nCuando te veas enfrentado a esta condici—n de riesgo, debes caminar con cuidado y recuerdar que siempre hay que subir o bajar tomado del pasamano."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2253,
+      "nombre": "Consecuencia4",
+      "texto": "LOS T.E.C.:\n\n¥ÀQuŽ es un T.E.C.?\nEs una alteraci—n de la salud causada por un golpe dado en la cabeza (Traumatismo).\nExisten dos tipos de T.E.C. los abiertos y los cerrados.\nT.E.C. abierto: cuando se produce una ruptura o herida de las meninges, las que se encuentran bajo el craneo.\nT.E.C. cerrado: cuando el golpe, no produce ruptura o herida de las meninges, a pesar de que el cr‡neo estŽ fracturado.\n¥ÀC—mo reconocer la gravedad de un golpe en la cabeza?\nUn golpe grave se reconoce cuando se pueden ver los huesos del cr‡neo y el cerebro. Adem‡s, se produce la secreci—n de sangre y de l’quido transparente por la nariz u o’dos.\n¥ÀCu‡les son los signos y s’ntomas de un T.E.C.?\n1.-Dolor y v—mitos.\n2.-PŽrdida del conocimiento.\n3.-Hemorragia por la herida, o’dos y/o nariz.\n4.-Salida de l’quido claro por o’dos y/o nariz.\n5.-PŽrdida de la memoria.\n6.-Dificultad para mover las extremidades.\n7.-Se puede nublar la vista."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2255,
+      "nombre": "Auxilio4",
+      "texto": "PRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer en caso de un golpe en la cabeza?\n1.-Si el golpe es suave, sin pŽrdida del conocimiento, ni salida de sangre o l’quido, hay que colocar al accidentado en posici—n semisentado, dej‡ndolo en reposo absoluto.\n2.-Observar las pupilas, ambas deben ser del mismo tama–o y con reacci—n a la luz. En caso contrario, trasladar al accidentado al hospital o consultorio.\n3.-No proporcionar l’quidos, pues pueden producir v—mitos con facilidad.\n4.- Si es un golpe fuerte, con pŽrdida del conocimiento o con hemorragia, por ningœn motivo se debe mover al accidentado. Hay que llamar enseguida a una unidad de asistencia mŽdica, para que sean personas capacitadas las que atiendan al accidentado.\n\nEVITAR ESTOS ACCIDENTES ES MUY FACIL, PERO SE NECESITA TU COLABORACION. ÁNO CORRAS CUANDO BAJES LAS ESCALERAS Y UTILIZA LOS PASAMANOS!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2258,
+      "nombre": "Pildora4",
+      "texto": "PILDORA EDUCATIVA:\n\nLa cabeza es una de las partes m‡s importantes y delicadas del cuerpo humano. En ella est‡n los —rganos que nos permiten estar en contacto con el mundo (ver, oir, hablar, percibir olores y pensar).\nLa cabeza est‡ formada por: el cr‡neo, las meninges, el cerebro y la cara (ojos, boca, nariz, oidos).\nMeninges: son una especie de tela o membrana que envuelve al cerebro.\nCr‡neo: es la cubierta —sea que proteje al cerebro y est‡ constituido por varios huesos, los cuales est‡n unidos entre s’ por junturas llamadas \"suturas\".\nCerebro: es un —rgano que pertenece al sistema nervioso y que est‡ constituido por cŽlulas llamadas neuronas, vasos sangu’neos y grasas. Aqu’ es donde llegan todos los impulsos nerviosos para que el cerebro los procese y genere respuestas."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2260,
+      "nombre": "Riesgo5",
+      "texto": "CONDICION DE RIESGO:\n\nEl tener enchufes en mal estado, quebrados, fuera de lugar o  muchos artefactos elŽctricos conectados a un mismo enchufe, pueden constituir una condici—n de riesgo. En estos casos la consecuencia es un cortocircuito, el cual  puede llegar a provocar un incendio.\nSi en tu casa o escuela te percatas de estos problemas, Áno trates de solucionarlos, ya que te puede dar la corriente! Av’sale a alguna persona mayor y hazle ver el peligro de estas situaciones."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2262,
+      "nombre": "Consecuencia5",
+      "texto": "LOS GOLPES DE CORRIENTE:\n\n¥ ÀQuŽ es un golpe de corriente?\nEs lo que se conoce comœnmente como \"dar la corriente\" y se produce cuando una persona entra en contacto directo con la corriente elŽctrica. Ejemplo, introducir objetos met‡licos por los orificios de los enchufes.\n¥ ÀC—mo da la corriente?\nDa la corriente cuando tocas directamente un cable sin aislar, un enchufe quebrado o bien algœn aparato elŽctrico en el que existe liberaci—n de corriente. Otra causa es la manipulaci—n de artefactos elŽctricos cerca del agua, pues Žsta es conductora de la electricidad, un ejemplo es el uso del secador de pelo en el ba–o.\n¥ À QuŽ produce un golpe de corriente?\nUn golpe de corriente puede producir una sacudida del cuerpo, asfixia (falta de ox’geno), paro card’aco e inclusive graves quemaduras.\nLa asfixia se produce porque  la corriente recorre el cuerpo de la persona, a travŽs del sistema nervioso, este contrae los mœsculos comprimiendo los pulmones y las v’as respiratorias, impidiendo que llegue ox’geno a los pulmones.\nLas quemaduras son producto de la energ’a que libera la corriente al ponerse en contacto con el cuerpo, da–ando los tejidos al igual que una quemadura con fuego."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2265,
+      "nombre": "Auxilio5",
+      "texto": "PRIMEROS AUXILIOS:\n\n¥ À QuŽ hacer cuando a una persona le da la corriente?\n1.- Lo primero es cortar la corriente desde el interruptor autom‡tico o interruptor general, antes de tocar al accidentado. Si esto no es posible, utilizar un palo seco u otro elemento aislante, para separar al accidentado de la fuente de corriente.\n2.- Si la persona qued— inconsciente, taparlo con alguna chaqueta o frazada. La cabeza debe quedar levantada, para lo cual se puede utilizar  algœn bolso, mochila o una chaqueta entre el cuello y la cabeza.\n3.- Luego asistir al accidentado con respiraci—n artificial. Esto s—lo lo debe hacer una persona adulta y capacitada.\n4.- Si se produce alguna quemadura es necesario cubrir la zona afectada con un trozo de gŽnero limpio, para as’ evitar la infecci—n.\n5.- No colocar aceites, cremas ni otros productos sobre la herida, de lo contrario s—lo lograr’as infectarla m‡s.\n6.- Trasladar al accidentado inmediatamente al hospital.\n\nLA CORRIENTE ELECTRICA ES MUY UTIL, PERO MUY PELIGROSA SI NO SE TIENE CUIDADO. ÁNO LE TEMAS, PERO RESPETALA!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2267,
+      "nombre": "Pildora5",
+      "texto": "PILDORA EDUCATIVA:\n\n¥À C—mo se producen los cortocircuitos?\nGeneralmente el cortocircuito se produce cuando  se juntan los cables de un enchufe quebrado o suelto. Debido a Žsto se generan chispazos que son causantes de incendios.\nOtra forma de producir cortocircuitos es cuando se conectan muchos artefactos al mismo dispositivo. Esto puede originar una sobrecarga y provocar un calentamiento de los pl‡sticos con que est‡n cubiertos los enchufes."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2269,
+      "nombre": "Riesgo6",
+      "texto": "CONDICION DE RIESGO:\n\nÁAtenci—n ni–os! Una intoxicaci—n por gases es muy peligrosa. Un brasero mal encendido no s—lo puede provocar quemaduras, sino que tambiŽn es causa de intoxicaciones, debido a los gases que emite el carb—n. El peligro es mayor, si Žste se encuentra mal encendido, en lugares encerrados o con poca ventilaci—n.\nPor eso, cuando veas en tu casa esta condici—n de riesgo, adviŽrtele a tus mayores sobre los peligros de intoxicaciones y quemaduras producidas por un brasero."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2271,
+      "nombre": "Consecuencia6",
+      "texto": "LAS INTOXICACIONES: \n\n¥ÀC—mo se produce una intoxicaci—n por mon—xido de carbono (CO)?\nEl CO es un gas incoloro, inodoro e ins’pido, por lo que la persona, no se da cuenta que lo esta respirando. Se produce por la combusti—n incompleta de carb—n o le–a, as’ como tambiŽn en incendios, fugas en ca–er’as de gas y calefont o estufas en mal estado.\n¥ÀCu‡les son sus efectos en el organismo?\nEl CO al llegar a los pulmones, forma un compuesto llamado Carboxihemoglobina, el cual impide que la sangre transporte el ox’geno hacia los tejidos. Adem‡s, el CO tiene una acci—n t—xica directa sobre el h’gado, cerebro y coraz—n.\n¥ÀCu‡les son los tipos de intoxicaciones?\nIntoxicaci—n Aguda: produce cefalea, mareos, n‡useas y zumbido de o’dos. Luego comienza a dar sue–o, las piernas se ponen pesadas y la piel de color rosado cereza. Finalmente, se cae en un estado de inconciencia, pudiendo llegar a la muerte por paro respiratorio.\nIntoxicaci—n Cr—nica: produce cefalea, mareo, insomnio, alteraciones de la conducta, bajo rendimiento escolar y disminuci—n del apetito."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2273,
+      "nombre": "Auxilio6",
+      "texto": "PRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer cuando se produce una intoxicaci—n?\n1.- Sacar a la persona del sitio contaminado y llevarlo al aire libre.\n2.- Si el accidentado est‡ en estado de inconsciencia, con signos vitales dŽbiles o sin ellos (pulso, respiraci—n), es fundamental el proceso de respiraci—n artificial. Esto s—lo lo debe realizar una persona adulta y capacitada.\n3.- Trasladar al accidentado r‡pidamente al hospital."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2275,
+      "nombre": "Pildora6",
+      "texto": "PILDORA EDUCATIVA:\n\nEl carb—n que es utilizado en los braseros como calefacci—n, es del tipo vegetal. Proviene de la le–a, la cual se somete a un proceso de quemado lento. Este consiste en poner trozos de madera en forma de pir‡mide. Luego se tapan con tierra humeda, dejando algunos hoyos o respiraderos. A continuaci—n se enciende la le–a y se deja que se queme por una a dos semanas.\nExiste otro tipo de carb—n que es un mineral, m‡s conocido como carb—n de piedra. Este se extrae de las entra–as de la tierra y es utilizado en las industrias para el funcionamiento de calderas, hornos, etc. Nuestro pa’s posee muchas minas de carb—n, como por ejemplo la mina de Lota, ubicada en la VIII Regi—n."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2277,
+      "nombre": "Riesgo7",
+      "texto": "CONDICION DE RIESGO:\n\nLos vidrios que est‡n quebrados o trizados, son una condici—n de riesgo. Esto, porque los bordes son filosos  y pueden producir cortes profundos en la piel.\nSi ves alguna  ventana con un vidrio quebrado, no trates de tomar los pedazos con las manos, pues te puedes causar cortaduras de diversos tipos.\nTampoco trates de utilizarlo como herramienta cortante, ya que el vidrio se puede volver a quebrar y saltarte pedazos a los ojos u otra parte sensible de tu cuerpo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2279,
+      "nombre": "Consecuencia7",
+      "texto": "LAS HERIDAS: \n\n¥ÀQuŽ son las heridas?\nSon lesiones producidas generalmente, por elementos duros o filosos, que producen pŽrdida en la continuidad de la piel.\n¥ÀCu‡les son los elementos que provocan heridas?\nElementos duros y filosos como piedras, palos, fierros, cuchillos, vidrios, pedazos de loza, hojas de afeitar, etc.\n¥ÀCu‡les son los tipos de heridas?\nPueden ser de dos tipos: \nCerradas: aparentemente no hay lesi—n, sin embargo s’ existen peque–as heridas microsc—picas de la piel, las que se ven como hematomas o moretones. Generalmente son producto de golpes.\nAbiertas, que se dividen  en:\n-Cortantes: producidas por objetos con bordes filosos, tales como cuchillos, vidrios, etc.\n-Contusas: producidas por elementos de bordes irregulares, por ejemplo palos con astillas.\n-Por Aplastamientos: son producidas por objetos como rodillos o prensas que da–an los tejidos superficiales y profundos.\n-Punzantes: son producidas  por clavos o punzones y se caracterizan por ser estrechas, profundas y con probabilidades de infecci—n.\n-Rasmillones o Abrasiones: se producen por roce superficial, originando pŽrdida de piel. Parecen erosiones que luego forman costra producto de la sangre que se seca.\n-Por Mordedura: son producto de la mordedura de algœn animal, frecuentemente un perro. Son peligrosas por el alto grado de posibilidad de infecci—n."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2282,
+      "nombre": "Auxilio7",
+      "texto": "PRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer cuando se produce una herida?\nLo m‡s importante es evitar que se infecte, para lo cual es necesario hacer una buena limpieza y curaci—n de la herida. Esto es:\n1.- Lavar cuidadosamente la herida con agua jabonosa.\n2.- Enjuagar la herida con agua tibia o fr’a.\n3.- Eliminar cuerpos extra–os usando pinzas.\n4.- Aplicar desinfectante en la herida.\n5.- Cubrirla con un ap—sito, gasa o pa–o limpio.\n6.- Cuando son contusiones, aplicar inicialmente compresas fr’as o hielo. DespuŽs de 24 horas aplicar calor en la zona afectada.\n7.-Cuando la herida es punzante, lavar con agua oxigenada, aplicar desinfectante, cubrirla y trasladar de inmediato al herido a un hospital. \n\nEs muy importante llevar al herido a un centro asistencial cuando las heridas:\n-Son grandes.\n-Hechas por un objeto sucio.\n-Producidas por mordedura de un animal.\nNunca hay que dejar pasar m‡s de seis horas desde que se produjo la herida sin que un mŽdico la revice.\n\nÁRECUERDA QUE LOS CUCHILLOS, VIDRIOS, ETC. NO CORTAN SOLOS, SINO POR UN MAL USO. NO ARRIEGUES TU CUERPO!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2284,
+      "nombre": "Pildora7",
+      "texto": "PILDORA EDUCATIVA:\n \nEl Tetan— es una enfermedad muy grave que se origina cuando las heridas son producidas por objetos con tierra.\nLa enfermedad se genera por una sustancia toxina del tipo bacteria (Clostridium Tetani) Es trasmitida, a travŽs de la sangre y se caracteriza por provocar espasmos generalizados, pudiendo incluso, paralizar los mœsculos respiratorios. Si una persona con TŽtano no es tratada oportuna y adecuadamente, se puede asfixiar producto de un paro respiratorio.\nEsta enfermedad debe ser tratada usando antibi—ticos y una inmunoglobulina antitet‡nica. Es muy importante llevar al herido a un consultorio, posta u hospital, para que sea el mŽdico quien recomiende si es necesario tratar la herida poniendo una inyecci—n contra el TŽtano."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2286,
+      "nombre": "Riesgo8",
+      "texto": "CONDICION DE RIESGO:\n\nNi–os, un ba–o se puede constituir en un lugar de riesgo cuando el piso est‡ mojado. ÀPor quŽ? Porque te puedes resbalar y caer. ÁImag’nate si te llegas a golpear la cabeza! Las consecuencias podr’an ir desde un simple chich—n, hasta un T.E.C. (Traumatismo EncŽfalo Craneano), lo cual ser’a muy grave.\nEn un lugar con estas condiciones de riesgo, actœa con inteligencia. ÀC—mo? Primero, caminando en forma cuidadosa por el piso con agua, y segundo, avis‡ndole del riesgo a tus pap‡s si est‡s en la casa o a tu profesor si est‡s en la escuela."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2288,
+      "nombre": "Consecuencia8",
+      "texto": "LOS T.E.C.:\n\n¥ÀQuŽ es un T.E.C.?\nEs una alteraci—n de la salud causada por un golpe dado en la cabeza (Traumatismo).\nExisten dos tipos de T.E.C. los abiertos y los cerrados.\nT.E.C. abierto: cuando se produce una ruptura o herida de las meninges, las que se encuentran bajo el craneo.\nT.E.C. cerrado: cuando el golpe, no produce ruptura o herida de las meninges, a pesar de que el cr‡neo estŽ fracturado.\n¥ÀC—mo reconocer la gravedad de un golpe en la cabeza?\nUn golpe grave se reconoce cuando se pueden ver los huesos del cr‡neo y el cerebro. Adem‡s, se produce la secreci—n de sangre y de l’quido transparente por la nariz u o’dos.\n¥ÀCu‡les son los signos y s’ntomas de un T.E.C.?\n1.-Dolor y v—mitos.\n2.-PŽrdida del conocimiento.\n3.-Hemorragia por la herida, o’dos y/o nariz.\n4.-Salida de l’quido claro por o’dos y/o nariz.\n5.-PŽrdida de la memoria.\n6.-Dificultad para mover las extremidades.\n7.-Se puede nublar la vista."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2290,
+      "nombre": "Auxilio8",
+      "texto": "PRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer en caso de un golpe en la cabeza?\n1.-Si el golpe es suave, sin pŽrdida del conocimiento, ni salida de sangre o l’quido, hay que colocar al accidentado en posici—n semisentado, dej‡ndolo en reposo absoluto.\n2.-Observar las pupilas, ambas deben ser del mismo tama–o y con reacci—n a la luz. En caso contrario, trasladar al accidentado al hospital o consultorio.\n3.-No proporcionar l’quidos, pues pueden producir v—mitos con facilidad.\n4.- Si es un golpe fuerte, con pŽrdida del conocimiento o con hemorragia, por ningœn motivo se debe mover al accidentado. Hay que llamar enseguida a una unidad de asistencia mŽdica, para que sean personas capacitadas las que atiendan al accidentado.\n\nEVITAR ESTOS ACCIDENTES ES MUY FACIL, PERO SE NECESITA TU COLABORACION."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2293,
+      "nombre": "Pildora8",
+      "texto": "PILDORA EDUCATIVA:\n\nEs bien sabido por todos que el agua que bebemos proviene de los r’os, embalses, lagos, lagunas o aguas subterr‡neas. Antes de llegar a nuestras casas, el l’quido elemento ha sufrido un largo proceso en el que se han ido eliminando todo tipo de sustancias que puedan perjudicar la salud de los habitantes. \nA este proceso se le llama \"depuraci—n\" y consiste en modificar las caracter’sticas qu’micas, f’sicas o bacteriol—gicas. Este es realizado en plantas de tratamiento de aguas, con el fin de cumplir con las normas o requisitos establecidos para el agua potable.\nEn tŽrminos de higiene, el tratamiento consiste en eliminar o reducir las bacterias, protozoos, quistes, huevos de par‡sitos y en especial, aquellos organismos capaces de producir enfermedades. TambiŽn se reducen los niveles de mineralizaci—n o de materias org‡nicas, que pueden originar transtornos fisiol—gicos en las personas."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2295,
+      "nombre": "Riesgo9",
+      "texto": "CONDICION DE RIESGO:\n\nNi–os, los medicamentos e insecticidas son elementos qu’micos muy especiales. Los medicamentos, est‡n hechos para ayudar al organismo a enfrentar las enfermedades y los pesticidas, para combatir insectos, par‡sitos, etc. Pero a la vez, por su composici—n qu’mica, son muy t—xicos. Los remedios ingeridos sin prescripci—n mŽdica o en altas cantidades, pueden producir severos transtornos fisiol—gicos. En tanto, el contacto directo con los pesticidas puede causar envenenamiento.\nEntonces, la ingesta o manipulaci—n de estos elementos debe ser hecha por un adulto y s—lo con prescripci—n mŽdica. \nÁNUNCA INGIERAS POR TU CUENTA MEDICAMENTOS Y MENOS PONERTE EN CONTACTO DIRECTO CON PESTICIDAS!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2297,
+      "nombre": "Consecuencia9",
+      "texto": "LOS ENVENENAMIENTOS:\n\nÀC—mo se produce un envenenamiento?\nSe produce cuando hay una sobredosis de medicamentos, cuando se ingieren pesticidas y elementos de alta toxicidad que generan situaciones de alto riesgo para el organismo humano.\nÀQuŽ produce un envenenamiento?\nEn el caso de los medicamentos, existen depresores que se usan como sedantes, relajantes musculares o anestŽsicos. Al ingerirlos en forma inadecuada pueden producir los siguiente s’ntomas: lenguaje poco claro, desorientaci—n y conducta como la ebriedad. Una sobredosis puede desencadenar en respiraci—n entrecortada, piel hœmeda y fr’a, pulso r‡pido y pupilas dilatadas, lo que sin una adecuada y oportuna atenci—n, deriba en la muerte.\nLa ingesta de pesticidas organofosforados causan s’ntomas como temblor, cofusi—n mental, salivaciones, convulsiones, n‡useas, v—mitos, diarrea, c—licos instestinales, par‡lisis de mœsculos, paro respiratorio y finalmente la muerte."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2299,
+      "nombre": "Auxilio9",
+      "texto": "PRIMEROS AUXILIOS:\n\nÀQuŽ hacer cuando una persona tine s’ntomas de envenenamiento?\n1.- En estos casos, lo œnico que se puede hacer, es trasladar lo m‡s r‡pido posible a la persona a un centro asistencial, donde ser‡ evaluado y conectado a un respirador mec‡nico. \n2.- Si el paro respiratorio se produce antes de trasladarlo al hospital, realizar la maniobra de respiraci—n artificial. Esto s—lo lo debe hacer una persona adulta y que estŽ capacitada.\n3.- Siempre es conveniente llevar, junto con el enfermo, el envase del medicamento o pesticida ingerido lo que facilitar‡ al mŽdico la confecci—n del ant’doto y el tratamiento posterior."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2301,
+      "nombre": "Pildora9",
+      "texto": "PILDORA EDUCATIVA:\n\nLos pesticidas son elaborados a base de elementos qu’micos, tales como aletrina, but—xido, solventes, perfumes, prepolentes, etc. Esto hace a los pesticidas, productos de alta toxicidad.\nSus componentes son muy venenosos, porque est‡n fabricados para combatir los insectos, par‡sitos y microrganismos que perjudican la vida de las plantas y las semillas. El problema es que, por un lado, benefician la calidad de vida del hombre, pero por otro, deterioran el medio ambiente, ya que muchos de estos productos, sobre todo los aerosoles, son da–inos para la atm—sfera, en particular para la ya da–ada capa de ozono."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2303,
+      "nombre": "Riesgo10",
+      "texto": "CONDICION DE RIESGO:\n\nAmiguitos ÀSab’an ustedes que cortarse con una lata es muy peligroso? Esto se debe al alto porcentaje de probabilidades de infecci—n de la herida, aunque la lata con la que se produce el corte, a simple vista no se vea sucia.\nEntonces, es m‡s peligroso aœn cuando se trata de un recipiente para la basura, ya que las posibilidades de infecci—n aumentan, pues lo m‡s seguro es que la lata s’ este sucia. Si en tu colegio ves algœn tarro para la basura con sus bordes filosos o irregulares, av’sale a tus profesores para que lo cambien, porque esa es una condici—n de riesgo."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2305,
+      "nombre": "Consecuencia10",
+      "texto": "LAS HERIDAS: \n\n¥ÀQuŽ son las heridas?\nSon lesiones producidas generalmente, por elementos duros o filosos, que producen pŽrdida en la continuidad de la piel.\n¥ÀCu‡les son los elementos que provocan heridas?\nElementos duros y filosos como piedras, palos, fierros, cuchillos, vidrios, pedazos de loza, hojas de afeitar, etc.\n¥ÀCu‡les son los tipos de heridas?\nPueden ser de dos tipos: \n\nCerradas: aparentemente no hay lesi—n, sin embargo s’ existen peque–as heridas microsc—picas de la piel, las que se ven como hematomas o moretones. Generalmente son producto de golpes.\n\nAbiertas, que se dividen  en:\n-Cortantes: producidas por objetos con bordes filosos, tales como cuchillos, vidrios, etc.\n-Contusas: producidas por elementos de bordes irregulares, por ejemplo palos con astillas.\n-Por Aplastamientos: son producidas por objetos como rodillos o prensas que da–an los tejidos superficiales y profundos.\n-Punzantes: son producidas  por clavos o punzones y se caracterizan por ser estrechas, profundas y con probabilidades de infecci—n.\n-Rasmillones o Abrasiones: se producen por roce superficial, originando pŽrdida de piel. Parecen erosiones que luego forman costra producto de la sangre que se seca.\n-Por Mordedura: son producto de la mordedura de algœn animal, frecuentemente un perro. Son peligrosas por el alto grado de posibilidad de infecci—n."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2308,
+      "nombre": "Auxilio10",
+      "texto": "PRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer cuando se produce una herida?\nLo m‡s importante es evitar que se infecte, para lo cual es necesario hacer una buena limpieza y curaci—n de la herida. Esto es:\n1.- Lavar cuidadosamente la herida con agua jabonosa.\n2.- Enjuagar la herida con agua tibia o fr’a.\n3.- Eliminar cuerpos extra–os usando pinzas.\n4.- Aplicar desinfectante en la herida.\n5.- Cubrirla con un ap—sito, gasa o pa–o limpio.\n6.- Cuando son contusiones, aplicar inicialmente compresas fr’as o hielo. DespuŽs de 24 horas aplicar calor en la zona afectada.\n7.-Cuando la herida es punzante, lavar con agua oxigenada, aplicar desinfectante, cubrirla y trasladar de inmediato al herido a un hospital. \n\nEs muy importante llevar al herido a un centro asistencial cuando las heridas:\n-Son grandes.\n-Hechas por un objeto sucio.\n-Producidas por mordedura de un animal.\nNunca hay que dejar pasar m‡s de seis horas desde que se produjo la herida sin que un mŽdico la revice.\n\nÁRECUERDA QUE LOS CUCHILLOS, VIDRIOS, ETC. NO CORTAN SOLOS, SINO POR UN MAL USO. NO ARRIEGUES TU CUERPO!"
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2310,
+      "nombre": "Pildora10",
+      "texto": "PILDORA EDUCATIVA:\n\nLa sangre est‡ compuesta por: Plasma, Gl—bulos Rojos, Gl—bulos Blancos y Plaquetas.\nEl Plasma es donde se generan las prote’nas y las sustancias nutritivas. \nLos Gl—bulos  Rojos o Eritrocitos que se encargan del transporte de ox’geno, desde los pulmones a todas las cŽlulas del cuerpo. \nLos Gl—bulos Blancos o Leucocitos  que ayudan a combatir las bacterias, virus y cuerpos extra–os que entran al organismo. \nFinalmente, las Plaquetas o Trombocitos cuya funci—n es participar en el proceso de coagulaci—n sangu’nea.\nLa sangre es un l’quido que cumple funciones vitales, tales como transportar el ox’geno, sustancias nutritivas, sales minerales y prote’nas a todo el organismo. Adem‡s, lleva sustancias t—xicas (en forma de gases) a los pulmones y (como desechos o molŽculas no utilizables) a los ri–ones, para que sean eliminadas. TambiŽn protege al organismo de infecciones por medio de los  Gl—bulos  Blancos y evita hemorragias, gracias al proceso de coagulaci—n. Otra funci—n es la de regular la temperatura, ya que distribuye el calor a todas las regiones del  cuerpo.\nLa cantidad normal de sangre que circula por nuestro organismo, es igual al siete porciento del peso total del cuerpo. Es as’, como una persona de setenta kilos tendr‡ un volumen de  sangre aproximado a cinco litros, el cual es el promedio de un adulto."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2419,
+      "nombre": "H10Bombero2",
+      "texto": "Para que sepan esos cables llevan m‡s de 13000 volts de carga, mucho m‡s que los 220 volts de las casas, ÀquŽ les parece?, es como para tenerle respeto a la corriente Àverdad?."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 2485,
+      "nombre": "Todasimpri",
+      "texto": "CONDICION DE RIESGO:\n\nAmiguito, una olla hirviendo en la cocina y con el mango hacia afuera, es una condici—n de mucho riesgo. Esta puede  contener l’quidos calientes que, si se dan vuelta sobre tu cuerpo, te pueden producir graves quemaduras.\nCuando veas esta situaci—n, llama a tu mam‡ y adviŽrtele del peligro, para que as’ pueda prevenir este riesgo.\n\nLAS QUEMADURAS:\n\n¥ÀQuŽ es una quemadura?\nUna quemadura es el da–o que sufre la piel al ponerse en contacto con ciertos elementos calientes, lo que produce mucho dolor. \n¥ÀCu‡les son los elementos que provocan las quemaduras?\nLas quemaduras pueden ser producidas por elementos como: l’quidos calientes (agua, aceite, sopa); fuego (braseros, fogones, estufas, f—sforos, fuegos artificiales); corriente elŽctrica (enchufes, cables).\n¥ÀC—mo son las quemaduras?\nExisten tres tipos de quemaduras:\n1¼ Grado: La piel se ve seca, enrojecida y produce picaz—n.\n2¼ Grado: La piel se ve enrojecida, se forman ampollas y se produce un intenso dolor.\n3¼ Grado:  La piel se ve gruesa como cart—n, de color cafŽ y seca. A pesar de ser indolora, esta quemadura es la m‡s grave, porque destruye todos los elementos de la piel.\n\n\nPRIMEROS AUXILIOS:\n\nÀQuŽ hacer cuando se produce una quemadura?\n1) Retirar la ropa de la zona   \n      quemada.\n2) Enfriar la zona afectada,  \n      colocando la quemadura \n      bajo el chorro de agua fr’a.\n3) Evitar la infecci—n   \n    cubriendo la quemadura \n    con un pa–o o s‡bana \n    limpia, sin poner en la \n    herida ningœn tipo de \n    aceite, crema o polvo.\n4) Trasladar al accidentado \n    al hospital o posta m‡s   \n    cercana.\n\nÁPERO, LO MAS IMPORTANTE ES EVITAR LAS QUEMADURAS, TENIENDO UNA ACTITUD INTELIGENTE FRENTE A ESTAS SITUACIONES!\nPILDORA EDUCATIVA:\n\nLa piel es un elemento muy importante del cuerpo. Nos protege del calor o del fr’o excesivo. TambiŽn nos protege de infecciones, impidiendo que los microbios penetren en el organismo.\nPor esto, es fundamental que te cuides, evitando las quemaduras, ya que producen da–os irreparables en la piel e incluso pueden causar la muerte.\nCONDICION DE RIESGO:\n\nNi–os, una alcantarilla en mal estado o mal puesta, un hoyo o una excavaci—n en la calle, pueden ser causa de un accidente y provocar serias lesiones en tu cuerpo, como torceduras de brazos y piernas, golpes en la cabeza o quebrar algœn hueso de tu cuerpo.\nCuando te encuentres en la calle con estos riesgos, sortŽalos con inteligencia, evitando lo peligros innecesarios.\n\n\nLAS FRACTURAS:\n\n¥ÀQuŽ es una fractura?\nUna fractura es la ruptura de un hueso, producida por un golpe fuerte o una ca’da. Las fracturas pueden ser de dos tipos:\nCerradas: cuando hay s—lo ruptura del hueso y no existe herida externa.\nAbiertas: cuando, adem‡s de la fractura del hueso, se produce una herida en la piel de la zona afectada.\n¥ÀC—mo reconocer una fractura?\nAl haber una fractura se produce:\n- Dolor muy fuerte\n- Hinchaz—n de la zona\n- Deformidad\n-Incapacidad de realizar cualquier movimiento. En cambio en una torcedura s’  hay movilidad.\n\n\nPRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer si hay fractura?\n1.- Inmovilizar inmediatamente la zona afectada. Esto se puede hacer con una tabla o cart—n grueso, el cual se amarra con una venda.\n2.- Si es abierta, lavar con abundante agua fr’a la zona de la herida.\n3.- Trasladar al accidentado r‡pidamente al hospital o consultorio.\nÁPERO RECUERDA, LAS FRACTURAS SE PRODUCEN POR ACCIONES DE RIESGOS O JUEGOS BRUSCOS. NO ARRIESGUES TU CUERPO EN FORMA INNECESARIA!\n\nPILDORA EDUCATIVA:\n\nLos huesos, al igual que todas las partes del cuerpo, est‡n formados por cŽlulas, venas, arterias y nervios.\nCada persona tiene aproximadamente doscientos huesos, los cuales se unen unos a otros, a travŽs de junturas llamadas articulaciones. Por ejemplo; las rodillas, los codos, las mu–ecas, las caderas, etc.\n\nLos huesos cumplen varias funciones:\n1.- Protecci—n: forman paredes que cubren a los —rganos vitales, tales como el coraz—n, pulmones, h’gado, cerebro, etc.\n2.-  Soporte: los huesos sostienen el cuerpo.\n3.-  Movimiento: sirven para que los mœsculos se afirmen y podamos llevar a cabo movimientos como caminar, correr, saltar, etc.\n4.-  Producci—n de cŽlulas de la sangre: en el interior de los huesos se encuentra una zona llamada MŽdula Osea. Es ah’ donde se forman los gl—bulos rojos, blancos y las plaquetas. Todos, elementos que conforman la sangre.\n5.-  Almacenamiento:  en los huesos se almacena el calcio y el f—sforo que son necesarios para nuestro cuerpo.\n\nCONDICION DE RIESGO:\n\nNo s—lo los enchufes en mal estado pueden producir un golpe elŽctrico o dar la corriente. TambiŽn, es una condici—n de riesgo un cable sin protecci—n, es decir que estŽ pelado o sin engŸinchar. Es de esta manera como ocurren los cortocircuitos.\nAmiguito, enfrenta estas situaciones con inteligencia, nunca trates tœ de arreglar un problema elŽctrico. A la electricidad hay que respetarla, es muy œtil, pero muy peligrosa para las personas imprudentes o descuidadas.\n\n\n\nLOS GOLPES DE CORRIENTE:\n\n¥ ÀQuŽ es un golpe de corriente?\nEs lo que se conoce comœnmente como \"dar la corriente\" y se produce cuando una persona entra en contacto directo con la corriente elŽctrica. Ejemplo, introducir objetos met‡licos por los orificios de los enchufes.\n¥ ÀC—mo da la corriente?\nDa la corriente cuando tocas directamente un cable sin aislar, un enchufe quebrado o bien algœn aparato elŽctrico en el que existe liberaci—n de corriente. Otra causa es la manipulaci—n de artefactos elŽctricos cerca del agua, pues Žsta es conductora de la electricidad, un ejemplo es el uso del secador de pelo en el ba–o.\n¥ À QuŽ produce un golpe de corriente?\nUn golpe de corriente puede producir una sacudida del cuerpo, asfixia (falta de ox’geno), paro card’aco e inclusive graves quemaduras.\nLa asfixia se produce porque  la corriente recorre el cuerpo de la persona, a travŽs del sistema nervioso, este contrae los mœsculos comprimiendo los pulmones y las v’as respiratorias, impidiendo que llegue ox’geno a los pulmones.\nLas quemaduras son producto de la energ’a que libera la corriente al ponerse en contacto con el cuerpo, da–ando los tejidos al igual que una quemadura con fuego.\n\nPRIMEROS AUXILIOS:\n\n¥ À QuŽ hacer cuando a una persona le da la corriente?\n1.- Lo primero es cortar la corriente desde el interruptor autom‡tico o interruptor general, antes de tocar al accidentado. Si esto no es posible, utilizar un palo seco u otro elemento aislante, para separar al accidentado de la fuente de corriente.\n2.- Si la persona qued— inconsciente, taparlo con alguna chaqueta o frazada. La cabeza debe quedar levantada, para lo cual se puede utilizar  algœn bolso, mochila o una chaqueta entre el cuello y la cabeza.\n3.- Luego asistir al accidentado con respiraci—n artificial. Esto s—lo lo debe hacer una persona adulta y capacitada.\n4.- Si se produce alguna quemadura es necesario cubrir la zona afectada con un trozo de gŽnero limpio, para as’ evitar la infecci—n.\n5.- No colocar aceites, cremas ni otros productos sobre la herida, de lo contrario s—lo lograr’as infectarla m‡s.\n6.- Trasladar al accidentado inmediatamente al hospital.\n\nLA CORRIENTE ELECTRICA ES MUY UTIL, PERO MUY PELIGROSA SI NO SE TIENE CUIDADO. ÁNO LE TEMAS, PERO RESPETALA!\nPILDORA EDUCATIVA:\n\nLa corriente elŽctrica es una energ’a que sirve para hacer funcionar los aparatos elŽctricos, tales como lavadoras, radios, televisores, etc. Adem‡s, la usamos para iluminar con luz artificial las casas, las calles, etc. TambiŽn genera calor, como en el caso de los secadores de pelo, las planchas y estufas elŽctricas.\nLa electricidad circula a travŽs de cables, al igual que la corriente de agua corre por un r’o. \n\n\nCONDICION DE RIESGO:\n\nNi–os, las escaleras sin antideslizantes o gomas en sus pelda–os, pueden ser causa de peligrosos accidentes. Si resbalas y caes, te puedes golpear la cabeza y eventualmente producir un Traumatismo EncŽfalo Craneano (T.E.C.).\nCuando te veas enfrentado a esta condici—n de riesgo, debes caminar con cuidado y recuerdar que siempre hay que subir o bajar tomado del pasamano.\nLOS T.E.C.:\n\n¥ÀQuŽ es un T.E.C.?\nEs una alteraci—n de la salud causada por un golpe dado en la cabeza (Traumatismo).\nExisten dos tipos de T.E.C. los abiertos y los cerrados.\nT.E.C. abierto: cuando se produce una ruptura o herida de las meninges, las que se encuentran bajo el craneo.\nT.E.C. cerrado: cuando el golpe, no produce ruptura o herida de las meninges, a pesar de que el cr‡neo estŽ fracturado.\n¥ÀC—mo reconocer la gravedad de un golpe en la cabeza?\nUn golpe grave se reconoce cuando se pueden ver los huesos del cr‡neo y el cerebro. Adem‡s, se produce la secreci—n de sangre y de l’quido transparente por la nariz u o’dos.\n¥ÀCu‡les son los signos y s’ntomas de un T.E.C.?\n1.-Dolor y v—mitos.\n2.-PŽrdida del conocimiento.\n3.-Hemorragia por la herida, o’dos y/o nariz.\n4.-Salida de l’quido claro por o’dos y/o nariz.\n5.-PŽrdida de la memoria.\n6.-Dificultad para mover las extremidades.\n7.-Se puede nublar la vista.\nPRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer en caso de un golpe en la cabeza?\n1.-Si el golpe es suave, sin pŽrdida del conocimiento, ni salida de sangre o l’quido, hay que colocar al accidentado en posici—n semisentado, dej‡ndolo en reposo absoluto.\n2.-Observar las pupilas, ambas deben ser del mismo tama–o y con reacci—n a la luz. En caso contrario, trasladar al accidentado al hospital o consultorio.\n3.-No proporcionar l’quidos, pues pueden producir v—mitos con facilidad.\n4.- Si es un golpe fuerte, con pŽrdida del conocimiento o con hemorragia, por ningœn motivo se debe mover al accidentado. Hay que llamar enseguida a una unidad de asistencia mŽdica, para que sean personas capacitadas las que atiendan al accidentado.\n\nEVITAR ESTOS ACCIDENTES ES MUY FACIL, PERO SE NECESITA TU COLABORACION. ÁNO CORRAS CUANDO BAJES LAS ESCALERAS Y UTILIZA LOS PASAMANOS!\nPILDORA EDUCATIVA:\n\nLa cabeza es una de las partes m‡s importantes y delicadas del cuerpo humano. En ella est‡n los —rganos que nos permiten estar en contacto con el mundo (ver, oir, hablar, percibir olores y pensar).\nLa cabeza est‡ formada por: el cr‡neo, las meninges, el cerebro y la cara (ojos, boca, nariz, oidos).\nMeninges: son una especie de tela o membrana que envuelve al cerebro.\nCr‡neo: es la cubierta —sea que proteje al cerebro y est‡ constituido por varios huesos, los cuales est‡n unidos entre s’ por junturas llamadas \"suturas\".\nCerebro: es un —rgano que pertenece al sistema nervioso y que est‡ constituido por cŽlulas llamadas neuronas, vasos sangu’neos y grasas. Aqu’ es donde llegan todos los impulsos nerviosos para que el cerebro los procese y genere respuestas. \n\nCONDICION DE RIESGO:\n\nEl tener enchufes en mal estado, quebrados, fuera de lugar o  muchos artefactos elŽctricos conectados a un mismo enchufe, pueden constituir una condici—n de riesgo. En estos casos la consecuencia es un cortocircuito, el cual  puede llegar a provocar un incendio.\nSi en tu casa o escuela te percatas de estos problemas, Áno trates de solucionarlos, ya que te puede dar la corriente! Av’sale a alguna persona mayor y hazle ver el peligro de estas situaciones.\n\nLOS GOLPES DE CORRIENTE:\n\n¥ ÀQuŽ es un golpe de corriente?\nEs lo que se conoce comœnmente como \"dar la corriente\" y se produce cuando una persona entra en contacto directo con la corriente elŽctrica. Ejemplo, introducir objetos met‡licos por los orificios de los enchufes.\n¥ ÀC—mo da la corriente?\nDa la corriente cuando tocas directamente un cable sin aislar, un enchufe quebrado o bien algœn aparato elŽctrico en el que existe liberaci—n de corriente. Otra causa es la manipulaci—n de artefactos elŽctricos cerca del agua, pues Žsta es conductora de la electricidad, un ejemplo es el uso del secador de pelo en el ba–o.\n¥ À QuŽ produce un golpe de corriente?\nUn golpe de corriente puede producir una sacudida del cuerpo, asfixia (falta de ox’geno), paro card’aco e inclusive graves quemaduras.\nLa asfixia se produce porque  la corriente recorre el cuerpo de la persona, a travŽs del sistema nervioso, este contrae los mœsculos comprimiendo los pulmones y las v’as respiratorias, impidiendo que llegue ox’geno a los pulmones.\nLas quemaduras son producto de la energ’a que libera la corriente al ponerse en contacto con el cuerpo, da–ando los tejidos al igual que una quemadura con fuego.\n\nPRIMEROS AUXILIOS:\n\n¥ À QuŽ hacer cuando a una persona le da la corriente?\n1.- Lo primero es cortar la corriente desde el interruptor autom‡tico o interruptor general, antes de tocar al accidentado. Si esto no es posible, utilizar un palo seco u otro elemento aislante, para separar al accidentado de la fuente de corriente.\n2.- Si la persona qued— inconsciente, taparlo con alguna chaqueta o frazada. La cabeza debe quedar levantada, para lo cual se puede utilizar  algœn bolso, mochila o una chaqueta entre el cuello y la cabeza.\n3.- Luego asistir al accidentado con respiraci—n artificial. Esto s—lo lo debe hacer una persona adulta y capacitada.\n4.- Si se produce alguna quemadura es necesario cubrir la zona afectada con un trozo de gŽnero limpio, para as’ evitar la infecci—n.\n5.- No colocar aceites, cremas ni otros productos sobre la herida, de lo contrario s—lo lograr’as infectarla m‡s.\n6.- Trasladar al accidentado inmediatamente al hospital.\n\nLA CORRIENTE ELECTRICA ES MUY UTIL, PERO MUY PELIGROSA SI NO SE TIENE CUIDADO. ÁNO LE TEMAS, PERO RESPETALA!\nPILDORA EDUCATIVA:\n\n¥À C—mo se producen los cortocircuitos?\nGeneralmente el cortocircuito se produce cuando  se juntan los cables de un enchufe quebrado o suelto. Debido a Žsto se generan chispazos que son causantes de incendios.\nOtra forma de producir cortocircuitos es cuando se conectan muchos artefactos al mismo dispositivo. Esto puede originar una sobrecarga y provocar un calentamiento de los pl‡sticos con que est‡n cubiertos los enchufes.\nCONDICION DE RIESGO:\n\nÁAtenci—n ni–os! Una intoxicaci—n por gases es muy peligrosa. Un brasero mal encendido no s—lo puede provocar quemaduras, sino que tambiŽn es causa de intoxicaciones, debido a los gases que emite el carb—n. El peligro es mayor, si Žste se encuentra mal encendido, en lugares encerrados o con poca ventilaci—n.\nPor eso, cuando veas en tu casa esta condici—n de riesgo, adviŽrtele a tus mayores sobre los peligros de intoxicaciones y quemaduras producidas por un brasero.\nLAS INTOXICACIONES: \n\n¥ÀC—mo se produce una intoxicaci—n por mon—xido de carbono (CO)?\nEl CO es un gas incoloro, inodoro e ins’pido, por lo que la persona, no se da cuenta que lo esta respirando. Se produce por la combusti—n incompleta de carb—n o le–a, as’ como tambiŽn en incendios, fugas en ca–er’as de gas y calefont o estufas en mal estado.\n¥ÀCu‡les son sus efectos en el organismo?\nEl CO al llegar a los pulmones, forma un compuesto llamado Carboxihemoglobina, el cual impide que la sangre transporte el ox’geno hacia los tejidos. Adem‡s, el CO tiene una acci—n t—xica directa sobre el h’gado, cerebro y coraz—n.\n¥ÀCu‡les son los tipos de intoxicaciones?\nIntoxicaci—n Aguda: produce cefalea, mareos, n‡useas y zumbido de o’dos. Luego comienza a dar sue–o, las piernas se ponen pesadas y la piel de color rosado cereza. Finalmente, se cae en un estado de inconciencia, pudiendo llegar a la muerte por paro respiratorio.\nIntoxicaci—n Cr—nica: produce cefalea, mareo, insomnio, alteraciones de la conducta, bajo rendimiento escolar y disminuci—n del apetito.\nPRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer cuando se produce una intoxicaci—n?\n1.- Sacar a la persona del sitio contaminado y llevarlo al aire libre.\n2.- Si el accidentado est‡ en estado de inconsciencia, con signos vitales dŽbiles o sin ellos (pulso, respiraci—n), es fundamental el proceso de respiraci—n artificial. Esto s—lo lo debe realizar una persona adulta y capacitada.\n3.- Trasladar al accidentado r‡pidamente al hospital. \nPILDORA EDUCATIVA:\n\nEl carb—n que es utilizado en los braseros como calefacci—n, es del tipo vegetal. Proviene de la le–a, la cual se somete a un proceso de quemado lento. Este consiste en poner trozos de madera en forma de pir‡mide. Luego se tapan con tierra humeda, dejando algunos hoyos o respiraderos. A continuaci—n se enciende la le–a y se deja que se queme por una a dos semanas.\nExiste otro tipo de carb—n que es un mineral, m‡s conocido como carb—n de piedra. Este se extrae de las entra–as de la tierra y es utilizado en las industrias para el funcionamiento de calderas, hornos, etc. Nuestro pa’s posee muchas minas de carb—n, como por ejemplo la mina de Lota, ubicada en la VIII Regi—n.\n\nCONDICION DE RIESGO:\n\nLos vidrios que est‡n quebrados o trizados, son una condici—n de riesgo. Esto, porque los bordes son filosos  y pueden producir cortes profundos en la piel.\nSi ves alguna  ventana con un vidrio quebrado, no trates de tomar los pedazos con las manos, pues te puedes causar cortaduras de diversos tipos.\nTampoco trates de utilizarlo como herramienta cortante, ya que el vidrio se puede volver a quebrar y saltarte pedazos a los ojos u otra parte sensible de tu cuerpo.\n\nLAS HERIDAS: \n\n¥ÀQuŽ son las heridas?\nSon lesiones producidas generalmente, por elementos duros o filosos, que producen pŽrdida en la continuidad de la piel.\n¥ÀCu‡les son los elementos que provocan heridas?\nElementos duros y filosos como piedras, palos, fierros, cuchillos, vidrios, pedazos de loza, hojas de afeitar, etc.\n¥ÀCu‡les son los tipos de heridas?\nPueden ser de dos tipos: \n\nCerradas: aparentemente no hay lesi—n, sin embargo s’ existen peque–as heridas microsc—picas de la piel, las que se ven como hematomas o moretones. Generalmente son producto de golpes.\n\nAbiertas, que se dividen  en:\n-Cortantes: producidas por objetos con bordes filosos, tales como cuchillos, vidrios, etc.\n-Contusas: producidas por elementos de bordes irregulares, por ejemplo palos con astillas.\n-Por Aplastamientos: son producidas por objetos como rodillos o prensas que da–an los tejidos superficiales y profundos.\n-Punzantes: son producidas  por clavos o punzones y se caracterizan por ser estrechas, profundas y con probabilidades de infecci—n.\n-Rasmillones o Abrasiones: se producen por roce superficial, originando pŽrdida de piel. Parecen erosiones que luego forman costra producto de la sangre que se seca.\n-Por Mordedura: son producto de la mordedura de algœn animal, frecuentemente un perro. Son peligrosas por el alto grado de posibilidad de infecci—n.\n\nPRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer cuando se produce una herida?\nLo m‡s importante es evitar que se infecte, para lo cual es necesario hacer una buena limpieza y curaci—n de la herida. Esto es:\n1.- Lavar cuidadosamente la herida con agua jabonosa.\n2.- Enjuagar la herida con agua tibia o fr’a.\n3.- Eliminar cuerpos extra–os usando pinzas.\n4.- Aplicar desinfectante en la herida.\n5.- Cubrirla con un ap—sito, gasa o pa–o limpio.\n6.- Cuando son contusiones, aplicar inicialmente compresas fr’as o hielo. DespuŽs de 24 horas aplicar calor en la zona afectada.\n7.-Cuando la herida es punzante, lavar con agua oxigenada, aplicar desinfectante, cubrirla y trasladar de inmediato al herido a un hospital. \n\nEs muy importante llevar al herido a un centro asistencial cuando las heridas:\n-Son grandes.\n-Hechas por un objeto sucio.\n-Producidas por mordedura de un animal.\nNunca hay que dejar pasar m‡s de seis horas desde que se produjo la herida sin que un mŽdico la revice.\n\nÁRECUERDA QUE LOS CUCHILLOS, VIDRIOS, ETC. NO CORTAN SOLOS, SINO POR UN MAL USO. NO ARRIEGUES TU CUERPO! \nPILDORA EDUCATIVA:\n \nEl Tetan— es una enfermedad muy grave que se origina cuando las heridas son producidas por objetos con tierra.\nLa enfermedad se genera por una sustancia toxina del tipo bacteria (Clostridium Tetani) Es trasmitida, a travŽs de la sangre y se caracteriza por provocar espasmos generalizados, pudiendo incluso, paralizar los mœsculos respiratorios. Si una persona con TŽtano no es tratada oportuna y adecuadamente, se puede asfixiar producto de un paro respiratorio.\nEsta enfermedad debe ser tratada usando antibi—ticos y una inmunoglobulina antitet‡nica. Es muy importante llevar al herido a un consultorio, posta u hospital, para que sea el mŽdico quien recomiende si es necesario tratar la herida poniendo una inyecci—n contra el TŽtano.\n\nCONDICION DE RIESGO:\n\nNi–os, un ba–o se puede constituir en un lugar de riesgo cuando el piso est‡ mojado. ÀPor quŽ? Porque te puedes resbalar y caer. ÁImag’nate si te llegas a golpear la cabeza! Las consecuencias podr’an ir desde un simple chich—n, hasta un T.E.C. (Traumatismo EncŽfalo Craneano), lo cual ser’a muy grave.\nEn un lugar con estas condiciones de riesgo, actœa con inteligencia. ÀC—mo? Primero, caminando en forma cuidadosa por el piso con agua, y segundo, avis‡ndole del riesgo a tus pap‡s si est‡s en la casa o a tu profesor si est‡s en la escuela.\nLOS T.E.C.:\n\n¥ÀQuŽ es un T.E.C.?\nEs una alteraci—n de la salud causada por un golpe dado en la cabeza (Traumatismo).\nExisten dos tipos de T.E.C. los abiertos y los cerrados.\nT.E.C. abierto: cuando se produce una ruptura o herida de las meninges, las que se encuentran bajo el craneo.\nT.E.C. cerrado: cuando el golpe, no produce ruptura o herida de las meninges, a pesar de que el cr‡neo estŽ fracturado.\n¥ÀC—mo reconocer la gravedad de un golpe en la cabeza?\nUn golpe grave se reconoce cuando se pueden ver los huesos del cr‡neo y el cerebro. Adem‡s, se produce la secreci—n de sangre y de l’quido transparente por la nariz u o’dos.\n¥ÀCu‡les son los signos y s’ntomas de un T.E.C.?\n1.-Dolor y v—mitos.\n2.-PŽrdida del conocimiento.\n3.-Hemorragia por la herida, o’dos y/o nariz.\n4.-Salida de l’quido claro por o’dos y/o nariz.\n5.-PŽrdida de la memoria.\n6.-Dificultad para mover las extremidades.\n7.-Se puede nublar la vista.\nPRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer en caso de un golpe en la cabeza?\n1.-Si el golpe es suave, sin pŽrdida del conocimiento, ni salida de sangre o l’quido, hay que colocar al accidentado en posici—n semisentado, dej‡ndolo en reposo absoluto.\n2.-Observar las pupilas, ambas deben ser del mismo tama–o y con reacci—n a la luz. En caso contrario, trasladar al accidentado al hospital o consultorio.\n3.-No proporcionar l’quidos, pues pueden producir v—mitos con facilidad.\n4.- Si es un golpe fuerte, con pŽrdida del conocimiento o con hemorragia, por ningœn motivo se debe mover al accidentado. Hay que llamar enseguida a una unidad de asistencia mŽdica, para que sean personas capacitadas las que atiendan al accidentado.\n\nEVITAR ESTOS ACCIDENTES ES MUY FACIL, PERO SE NECESITA TU COLABORACION. \nPILDORA EDUCATIVA:\n\nEs bien sabido por todos que el agua que bebemos proviene de los r’os, embalses, lagos, lagunas o aguas subterr‡neas. Antes de llegar a nuestras casas, el l’quido elemento ha sufrido un largo proceso en el que se han ido eliminando todo tipo de sustancias que puedan perjudicar la salud de los habitantes. \nA este proceso se le llama \"depuraci—n\" y consiste en modificar las caracter’sticas qu’micas, f’sicas o bacteriol—gicas. Este es realizado en plantas de tratamiento de aguas, con el fin de cumplir con las normas o requisitos establecidos para el agua potable.\nEn tŽrminos de higiene, el tratamiento consiste en eliminar o reducir las bacterias, protozoos, quistes, huevos de par‡sitos y en especial, aquellos organismos capaces de producir enfermedades. TambiŽn se reducen los niveles de mineralizaci—n o de materias org‡nicas, que pueden originar transtornos fisiol—gicos en las personas.\nCONDICION DE RIESGO:\n\nNi–os, los medicamentos e insecticidas son elementos qu’micos muy especiales. Los medicamentos, est‡n hechos para ayudar al organismo a enfrentar las enfermedades y los pesticidas, para combatir insectos, par‡sitos, etc. Pero a la vez, por su composici—n qu’mica, son muy t—xicos. Los remedios ingeridos sin prescripci—n mŽdica o en altas cantidades, pueden producir severos transtornos fisiol—gicos. En tanto, el contacto directo con los pesticidas puede causar envenenamiento.\nEntonces, la ingesta o manipulaci—n de estos elementos debe ser hecha por un adulto y s—lo con prescripci—n mŽdica. \nÁNUNCA INGIERAS POR TU CUENTA MEDICAMENTOS Y MENOS PONERTE EN CONTACTO DIRECTO CON PESTICIDAS!\nLOS ENVENENAMIENTOS:\n\nÀC—mo se produce un envenenamiento?\nSe produce cuando hay una sobredosis de medicamentos, cuando se ingieren pesticidas y elementos de alta toxicidad que generan situaciones de alto riesgo para el organismo humano.\nÀQuŽ produce un envenenamiento?\nEn el caso de los medicamentos, existen depresores que se usan como sedantes, relajantes musculares o anestŽsicos. Al ingerirlos en forma inadecuada pueden producir los siguiente s’ntomas: lenguaje poco claro, desorientaci—n y conducta como la ebriedad. Una sobredosis puede desencadenar en respiraci—n entrecortada, piel hœmeda y fr’a, pulso r‡pido y pupilas dilatadas, lo que sin una adecuada y oportuna atenci—n, deriba en la muerte.\nLa ingesta de pesticidas organofosforados causan s’ntomas como temblor, cofusi—n mental, salivaciones, convulsiones, n‡useas, v—mitos, diarrea, c—licos instestinales, par‡lisis de mœsculos, paro respiratorio y finalmente la muerte.\nPRIMEROS AUXILIOS:\n\nÀQuŽ hacer cuando una persona tine s’ntomas de envenenamiento?\n1.- En estos casos, lo œnico que se puede hacer, es trasladar lo m‡s r‡pido posible a la persona a un centro asistencial, donde ser‡ evaluado y conectado a un respirador mec‡nico. \n2.- Si el paro respiratorio se produce antes de trasladarlo al hospital, realizar la maniobra de respiraci—n artificial. Esto s—lo lo debe hacer una persona adulta y que estŽ capacitada.\n3.- Siempre es conveniente llevar, junto con el enfermo, el envase del medicamento o pesticida ingerido lo que facilitar‡ al mŽdico la confecci—n del ant’doto y el tratamiento posterior.\nPILDORA EDUCATIVA:\n\nLos pesticidas son elaborados a base de elementos qu’micos, tales como aletrina, but—xido, solventes, perfumes, prepolentes, etc. Esto hace a los pesticidas, productos de alta toxicidad.\nSus componentes son muy venenosos, porque est‡n fabricados para combatir los insectos, par‡sitos y microrganismos que perjudican la vida de las plantas y las semillas. El problema es que, por un lado, benefician la calidad de vida del hombre, pero por otro, deterioran el medio ambiente, ya que muchos de estos productos, sobre todo los aerosoles, son da–inos para la atm—sfera, en particular para la ya da–ada capa de ozono.\nCONDICION DE RIESGO:\n\nAmiguitos ÀSab’an ustedes que cortarse con una lata es muy peligroso? Esto se debe al alto porcentaje de probabilidades de infecci—n de la herida, aunque la lata con la que se produce el corte, a simple vista no se vea sucia.\nEntonces, es m‡s peligroso aœn cuando se trata de un recipiente para la basura, ya que las posibilidades de infecci—n aumentan, pues lo m‡s seguro es que la lata s’ este sucia. Si en tu colegio ves algœn tarro para la basura con sus bordes filosos o irregulares, av’sale a tus profesores para que lo cambien, porque esa es una condici—n de riesgo.\nLAS HERIDAS: \n\n¥ÀQuŽ son las heridas?\nSon lesiones producidas generalmente, por elementos duros o filosos, que producen pŽrdida en la continuidad de la piel.\n¥ÀCu‡les son los elementos que provocan heridas?\nElementos duros y filosos como piedras, palos, fierros, cuchillos, vidrios, pedazos de loza, hojas de afeitar, etc.\n¥ÀCu‡les son los tipos de heridas?\nPueden ser de dos tipos: \n\nCerradas: aparentemente no hay lesi—n, sin embargo s’ existen peque–as heridas microsc—picas de la piel, las que se ven como hematomas o moretones. Generalmente son producto de golpes.\n\nAbiertas, que se dividen  en:\n-Cortantes: producidas por objetos con bordes filosos, tales como cuchillos, vidrios, etc.\n-Contusas: producidas por elementos de bordes irregulares, por ejemplo palos con astillas.\n-Por Aplastamientos: son producidas por objetos como rodillos o prensas que da–an los tejidos superficiales y profundos.\n-Punzantes: son producidas  por clavos o punzones y se caracterizan por ser estrechas, profundas y con probabilidades de infecci—n.\n-Rasmillones o Abrasiones: se producen por roce superficial, originando pŽrdida de piel. Parecen erosiones que luego forman costra producto de la sangre que se seca.\n-Por Mordedura: son producto de la mordedura de algœn animal, frecuentemente un perro. Son peligrosas por el alto grado de posibilidad de infecci—n.\n\nPRIMEROS AUXILIOS:\n\n¥ÀQuŽ hacer cuando se produce una herida?\nLo m‡s importante es evitar que se infecte, para lo cual es necesario hacer una buena limpieza y curaci—n de la herida. Esto es:\n1.- Lavar cuidadosamente la herida con agua jabonosa.\n2.- Enjuagar la herida con agua tibia o fr’a.\n3.- Eliminar cuerpos extra–os usando pinzas.\n4.- Aplicar desinfectante en la herida.\n5.- Cubrirla con un ap—sito, gasa o pa–o limpio.\n6.- Cuando son contusiones, aplicar inicialmente compresas fr’as o hielo. DespuŽs de 24 horas aplicar calor en la zona afectada.\n7.-Cuando la herida es punzante, lavar con agua oxigenada, aplicar desinfectante, cubrirla y trasladar de inmediato al herido a un hospital. \n\nEs muy importante llevar al herido a un centro asistencial cuando las heridas:\n-Son grandes.\n-Hechas por un objeto sucio.\n-Producidas por mordedura de un animal.\nNunca hay que dejar pasar m‡s de seis horas desde que se produjo la herida sin que un mŽdico la revice.\n\nÁRECUERDA QUE LOS CUCHILLOS, VIDRIOS, ETC. NO CORTAN SOLOS, SINO POR UN MAL USO. NO ARRIEGUES TU CUERPO! \nPILDORA EDUCATIVA:\n\nLa sangre est‡ compuesta por: Plasma, Gl—bulos Rojos, Gl—bulos Blancos y Plaquetas.\nEl Plasma es donde se generan las prote’nas y las sustancias nutritivas. \nLos Gl—bulos  Rojos o Eritrocitos que se encargan del transporte de ox’geno, desde los pulmones a todas las cŽlulas del cuerpo. \nLos Gl—bulos Blancos o Leucocitos  que ayudan a combatir las bacterias, virus y cuerpos extra–os que entran al organismo. \nFinalmente, las Plaquetas o Trombocitos cuya funci—n es participar en el proceso de coagulaci—n sangu’nea.\nLa sangre es un l’quido que cumple funciones vitales, tales como transportar el ox’geno, sustancias nutritivas, sales minerales y prote’nas a todo el organismo. Adem‡s, lleva sustancias t—xicas (en forma de gases) a los pulmones y (como desechos o molŽculas no utilizables) a los ri–ones, para que sean eliminadas. TambiŽn protege al organismo de infecciones por medio de los  Gl—bulos  Blancos y evita hemorragias, gracias al proceso de coagulaci—n. Otra funci—n es la de regular la temperatura, ya que distribuye el calor a todas las regiones del  cuerpo.\nLa cantidad normal de sangre que circula por nuestro organismo, es igual al siete porciento del peso total del cuerpo. Es as’, como una persona de setenta kilos tendr‡ un volumen de  sangre aproximado a cinco litros, el cual es el promedio de un adulto."
+    },
+    {
+      "pelicula": "PROTO.DIR",
+      "castId": 3017,
+      "nombre": "Auxilio1",
+      "texto": "PRIMEROS AUXILIOS:\n\nÀQuŽ hacer cuando se produce una quemadura?\n1) Retirar la ropa de la zona quemada.\n2) Enfriar la zona afectada, colocando la quemadura bajo el chorro de agua fr’a.\n3) Evitar la infecci—n cubriendo la quemadura con un pa–o o s‡bana limpia, sin poner en la herida ningœn tipo de aceite, crema o polvo.\n4) Trasladar al accidentado al hospital o posta m‡s cercana.\n\nÁPERO, LO MAS IMPORTANTE ES EVITAR LAS QUEMADURAS, TENIENDO UNA ACTITUD INTELIGENTE FRENTE A ESTAS SITUACIONES!"
+    },
+    {
+      "pelicula": "DICCIO.DIR",
+      "castId": 6,
+      "nombre": null,
+      "texto": "Significado:"
+    },
+    {
+      "pelicula": "DICCIO.DIR",
+      "castId": 43,
+      "nombre": "texto1",
+      "texto": "@Abdomen: es la  mitad inferior del tronco del cuerpo humano, donde se encuentran la mayor parte de las vísceras de los aparatos digestivo y urinario.\n\n\n@Abdominal: se refiere al abdomen.\n\n\n@AcidoUrico: es un desecho orgánico que se libera después  de la utilización de  substancias nutritivas como las proteínas.\n\n\n@AnhídridoCarbónico: es lo mismo que el dióxido de carbono.\n\n\n@Ano: corresponde a la parte terminal  del  recto por donde se eliminan las heces fecales.\n\n\n@ApéndiceVermiforme: es una especie de tripita  de unos 9 cm. que está unida al ciego del intestino grueso y que no cumple ninguna función definida en el adulto.\n\n\n@ArcosAlveolares: están constituidos por el  hueso donde se ubican los alvéolos de la maxila y de la mandíbula  para la ubicación de los dientes.\n\n\n@ArteriaAorta:  es la gran arteria que saca la sangre del corazón, desde el ventrículo izquierdo, para distribuirla por todo el organismo.\n\n\n@ArteriaPulmonar: es la arteria que saca  la sangre desde el ventrículo derecho del corazón   en dirección a los pulmones , para ser  enriquecida con oxígeno."
+    },
+    {
+      "pelicula": "DICCIO.DIR",
+      "castId": 78,
+      "nombre": "Indice",
+      "texto": "@a,dic_tabA.txt\n\n\n@b,dic_tabB.txt\n\n\n@c,dic_tabC.txt\n\n\n@d,dic_tabD.txt\n\n\n@e,dic_tabE.txt\n\n\n@f,dic_tabF.txt\n\n\n@g,dic_tabG.txt\n\n\n@h,dic_tabH.txt\n\n\n@i,dic_tabI.txt\n\n\n@j,dic_tabJ.txt\n\n\n@k,dic_tabK.txt\n\n\n@l,dic_tabL.txt\n\n\n@m,dic_tabM.txt\n\n\n@n,dic_tabN.txt\n\n\n@ñ,dic_tabÑ.txt\n\n\n@o,dic_tabO.txt\n\n\n@p,dic_tabP.txt\n\n\n@q,dic_tabQ.txt\n\n\n@r,dic_tabR.txt\n\n\n@s,dic_tabS.txt\n\n\n@t,dic_tabT.txt\n\n\n@u,dic_tabU.txt\n\n\n@v,dic_tabV.txt\n\n\n@x,dic_tabX.txt\n\n\n@y,dic_tabY.txt\n\n\n@z,dic_tabZ.txt"
+    },
+    {
+      "pelicula": "DICCIO.DIR",
+      "castId": 104,
+      "nombre": null,
+      "texto": "Palabra a Buscar:"
+    },
+    {
+      "pelicula": "DICCIO.DIR",
+      "castId": 130,
+      "nombre": "IndicePalabras",
+      "texto": "Abrasiones\nAnhídrido Carbónico\nAntibióticos\nApósito\nArteria\nArteria Aorta\nArteria Pulmonar\nBacteria\nCartílago\nCefalea\nCélula\nCerebro\nCoagulación\nCoágulos\nColumna Vertebral\nCráneo\nDióxido de Carbono\nElementos Figurados\nEspasmo\nGlándula\nGlóbulos Blancos\nHematomas\nHemorragia\nInconsciencia\nInfección\nInsípido\nInsomnio\nMeninges\nMoléculas\nMúsculos\nNervios\nNeuronas\nNutrientes\nOrganismo\nOxígeno\nPiel\nPlaqueta\nProteínas\nSales Minerales\nSustancias Nutritivas\nSustancias Tóxicas\nTejido\nTejido Fibroso\nVasos Sanguíneos\nVena\nVenas Cavas\nVirus\nVitaminas"
+    },
+    {
+      "pelicula": "IMPRI1.DIR",
+      "castId": 59,
+      "nombre": null,
+      "texto": "Seleciona el tipo de lámina a imprimir"
+    },
+    {
+      "pelicula": "IMPRI2.DIR",
+      "castId": 71,
+      "nombre": null,
+      "texto": "Seleciona lo que deseas imprimir"
+    },
+    {
+      "pelicula": "IMPRI3.DIR",
+      "castId": 71,
+      "nombre": null,
+      "texto": "Seleciona todo lo que deseas imprimir"
+    },
+    {
+      "pelicula": "SALIR.DIR",
+      "castId": 19,
+      "nombre": null,
+      "texto": "¿Realmente deseas salir?"
+    }
+  ]
+}

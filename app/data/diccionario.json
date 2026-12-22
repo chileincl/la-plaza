@@ -1,0 +1,458 @@
+{
+  "fuente": "Pueblo de la Prevención (TEXT_DIC)",
+  "codificacionOrigen": "windows-1252",
+  "totalArchivosTxt": 26,
+  "archivosConDatos": 16,
+  "archivosVacios": [
+    "DIC_TABF.TXT",
+    "DIC_TABJ.TXT",
+    "DIC_TABK.TXT",
+    "DIC_TABL.TXT",
+    "DIC_TABQ.TXT",
+    "DIC_TABR.TXT",
+    "DIC_TABU.TXT",
+    "DIC_TABX.TXT",
+    "DIC_TABY.TXT",
+    "DIC_TABZ.TXT"
+  ],
+  "totalEntradas": 49,
+  "letrasDisponibles": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "G",
+    "H",
+    "I",
+    "M",
+    "N",
+    "O",
+    "P",
+    "S",
+    "T",
+    "V"
+  ],
+  "indiceOriginal": [
+    "@a,dic_tabA.txt",
+    "@b,dic_tabB.txt",
+    "@c,dic_tabC.txt",
+    "@d,dic_tabD.txt",
+    "@e,dic_tabE.txt",
+    "@f,dic_tabF.txt",
+    "@g,dic_tabG.txt",
+    "@h,dic_tabH.txt",
+    "@i,dic_tabI.txt",
+    "@j,dic_tabJ.txt",
+    "@k,dic_tabK.txt",
+    "@l,dic_tabL.txt",
+    "@m,dic_tabM.txt",
+    "@n,dic_tabN.txt",
+    "@ñ,dic_tabÑ.txt",
+    "@o,dic_tabO.txt",
+    "@p,dic_tabP.txt",
+    "@q,dic_tabQ.txt",
+    "@r,dic_tabR.txt",
+    "@s,dic_tabS.txt",
+    "@t,dic_tabT.txt",
+    "@u,dic_tabU.txt",
+    "@v,dic_tabV.txt",
+    "@x,dic_tabX.txt",
+    "@y,dic_tabY.txt",
+    "@z,dic_tabZ.txt"
+  ],
+  "entradas": [
+    {
+      "id": "a_abrasiones",
+      "letra": "A",
+      "termino": "Abrasiones",
+      "terminoOriginal": "Abrasiones",
+      "definicion": "Herida superficial de la piel, más conocida como \"rasmilladura\".",
+      "archivoOrigen": "DIC_TABA.TXT"
+    },
+    {
+      "id": "a_anhidridocarbonico",
+      "letra": "A",
+      "termino": "Anhídrido Carbónico",
+      "terminoOriginal": "AnhídridoCarbónico",
+      "definicion": "Es lo mismo que el dióxido de carbono.",
+      "archivoOrigen": "DIC_TABA.TXT"
+    },
+    {
+      "id": "a_antibioticos",
+      "letra": "A",
+      "termino": "Antibióticos",
+      "terminoOriginal": "Antibióticos",
+      "definicion": "Medicamento que destruye los microorganismos patógenos o detiene su reproducción.",
+      "archivoOrigen": "DIC_TABA.TXT"
+    },
+    {
+      "id": "a_aposito",
+      "letra": "A",
+      "termino": "Apósito",
+      "terminoOriginal": "Apósito",
+      "definicion": "Pedazo de algodón envuelto en una tela de gasa, utilizada para cubrir las heridas.",
+      "archivoOrigen": "DIC_TABA.TXT"
+    },
+    {
+      "id": "a_arteria",
+      "letra": "A",
+      "termino": "Arteria",
+      "terminoOriginal": "Arteria",
+      "definicion": "Su función es llevar la sangre desde el corazón hasta los tejidos. Esta sangre va oxigenada.",
+      "archivoOrigen": "DIC_TABA.TXT"
+    },
+    {
+      "id": "a_arteriaaorta",
+      "letra": "A",
+      "termino": "Arteria Aorta",
+      "terminoOriginal": "ArteriaAorta",
+      "definicion": "Es la gran arteria que saca la sangre del corazón, desde el ventrículo izquierdo, para distribuirla por todo el organismo.",
+      "archivoOrigen": "DIC_TABA.TXT"
+    },
+    {
+      "id": "a_arteriapulmonar",
+      "letra": "A",
+      "termino": "Arteria Pulmonar",
+      "terminoOriginal": "ArteriaPulmonar",
+      "definicion": "Es la arteria que saca la sangre desde el ventrículo derecho del corazón en dirección a los pulmones, para ser enriquecida con oxígeno.",
+      "archivoOrigen": "DIC_TABA.TXT"
+    },
+    {
+      "id": "b_bacteria",
+      "letra": "B",
+      "termino": "Bacteria",
+      "terminoOriginal": "Bacteria",
+      "definicion": "Organismos o seres muy pequeños, compuestos de una sola célula, y que son sólo visibles bajo un microscopio. Conviven con el ser humano, ya sea dentro o fuera del organismo. Existen bacterias buenas y malas para el hombre.",
+      "archivoOrigen": "DIC_TABB.TXT"
+    },
+    {
+      "id": "c_cartilago",
+      "letra": "C",
+      "termino": "Cartílago",
+      "terminoOriginal": "Cartílago",
+      "definicion": "Es el tejido orgánico semirígido que se ubica en relación con las estructuras del esqueleto, es decir, junto a los huesos y articulaciones.",
+      "archivoOrigen": "DIC_TABC.TXT"
+    },
+    {
+      "id": "c_cefalea",
+      "letra": "C",
+      "termino": "Cefalea",
+      "terminoOriginal": "Cefalea",
+      "definicion": "Dolor de cabeza.",
+      "archivoOrigen": "DIC_TABC.TXT"
+    },
+    {
+      "id": "c_celula",
+      "letra": "C",
+      "termino": "Célula",
+      "terminoOriginal": "Célula",
+      "definicion": "Son unidades microscópicas que constituyen los tejidos en un ser vivo.",
+      "archivoOrigen": "DIC_TABC.TXT"
+    },
+    {
+      "id": "c_cerebro",
+      "letra": "C",
+      "termino": "Cerebro",
+      "terminoOriginal": "Cerebro",
+      "definicion": "Es el órgano donde radican la sensibilidad consciente, la movilidad voluntaria y la inteligencia. Es denominado el centro nervioso más importante.",
+      "archivoOrigen": "DIC_TABC.TXT"
+    },
+    {
+      "id": "c_coagulacion",
+      "letra": "C",
+      "termino": "Coagulación",
+      "terminoOriginal": "Coagulación",
+      "definicion": "Es un proceso que compromete a las paredes de los vasos sanguíneos y a la sangre, y que tiene como producto final la formación de un tapón o coágulo de sangre.",
+      "archivoOrigen": "DIC_TABC.TXT"
+    },
+    {
+      "id": "c_coagulos",
+      "letra": "C",
+      "termino": "Coágulos",
+      "terminoOriginal": "Coágulos",
+      "definicion": "Agrupación de los elementos de la sangre, principalmente plaquetas, destinados a impedir la salida de sangre desde un vaso sanguíneo roto.",
+      "archivoOrigen": "DIC_TABC.TXT"
+    },
+    {
+      "id": "c_columnavertebral",
+      "letra": "C",
+      "termino": "Columna Vertebral",
+      "terminoOriginal": "ColumnaVertebral",
+      "definicion": "Corresponde al eje central del esqueleto humano y que está constituida por los huesos llamados vértebras.",
+      "archivoOrigen": "DIC_TABC.TXT"
+    },
+    {
+      "id": "c_craneo",
+      "letra": "C",
+      "termino": "Cráneo",
+      "terminoOriginal": "Cráneo",
+      "definicion": "Es lo mismo que huesos de la cabeza.",
+      "archivoOrigen": "DIC_TABC.TXT"
+    },
+    {
+      "id": "d_desechosorganicos",
+      "letra": "D",
+      "termino": "Desechos Orgánicos",
+      "terminoOriginal": "DesechosOrgánicos",
+      "definicion": "Son los restos no utilizables de los nutrientes y que el cuerpo elimina a través de diferentes órganos, por Ej: los riñones.",
+      "archivoOrigen": "DIC_TABD.TXT"
+    },
+    {
+      "id": "d_dioxidodecarbono",
+      "letra": "D",
+      "termino": "Dióxidode Carbono",
+      "terminoOriginal": "DióxidodeCarbono",
+      "definicion": "Gas que eliminamos como un desecho del trabajo celular y que viaja en la sangre para ser eliminado en los pulmones durante la respiración.",
+      "archivoOrigen": "DIC_TABD.TXT"
+    },
+    {
+      "id": "e_elementosfigurados",
+      "letra": "E",
+      "termino": "Elementos Figurados",
+      "terminoOriginal": "ElementosFigurados",
+      "definicion": "Corresponden a los glóbulos rojos, glóbulos blancos y plaquetas de la sangre.",
+      "archivoOrigen": "DIC_TABE.TXT"
+    },
+    {
+      "id": "e_espasmo",
+      "letra": "E",
+      "termino": "Espasmo",
+      "terminoOriginal": "Espasmo",
+      "definicion": "Contractura duradera o permanente, de uno o más grupos musculares.",
+      "archivoOrigen": "DIC_TABE.TXT"
+    },
+    {
+      "id": "g_glandula",
+      "letra": "G",
+      "termino": "Glándula",
+      "terminoOriginal": "Glándula",
+      "definicion": "Es una estructura orgánica especializada en producir secreciones.",
+      "archivoOrigen": "DIC_TABG.TXT"
+    },
+    {
+      "id": "g_globulosblancos",
+      "letra": "G",
+      "termino": "Glóbulos Blancos",
+      "terminoOriginal": "GlóbulosBlancos",
+      "definicion": "Corresponden a los elementos figurados de la sangre encargados de defender al organismo contra elementos extraños de todo tipo.",
+      "archivoOrigen": "DIC_TABG.TXT"
+    },
+    {
+      "id": "h_hematomas",
+      "letra": "H",
+      "termino": "Hematomas",
+      "terminoOriginal": "Hematomas",
+      "definicion": "Acumulación de sangre que se produce en un tejido, generalmente producto de un trauma (golpe).",
+      "archivoOrigen": "DIC_TABH.TXT"
+    },
+    {
+      "id": "h_hemorragia",
+      "letra": "H",
+      "termino": "Hemorragia",
+      "terminoOriginal": "Hemorragia",
+      "definicion": "Es la salida anormal y en gran cantidad, de sangre desde el interior de los vasos sanguíneos.",
+      "archivoOrigen": "DIC_TABH.TXT"
+    },
+    {
+      "id": "i_inconsciencia",
+      "letra": "I",
+      "termino": "Inconsciencia",
+      "terminoOriginal": "Inconsciencia",
+      "definicion": "Es la pérdida de los sentidos.",
+      "archivoOrigen": "DIC_TABI.TXT"
+    },
+    {
+      "id": "i_infeccion",
+      "letra": "I",
+      "termino": "Infección",
+      "terminoOriginal": "Infección",
+      "definicion": "Invasión de un tejido u órgano del cuerpo por bacterias o virus patógenos ( malos).",
+      "archivoOrigen": "DIC_TABI.TXT"
+    },
+    {
+      "id": "i_insipido",
+      "letra": "I",
+      "termino": "Insípido",
+      "terminoOriginal": "Insípido",
+      "definicion": "Que no tiene sabor.",
+      "archivoOrigen": "DIC_TABI.TXT"
+    },
+    {
+      "id": "i_insomnio",
+      "letra": "I",
+      "termino": "Insomnio",
+      "terminoOriginal": "Insomnio",
+      "definicion": "Imposibilidad de conciliar el sueño o dificultad para dormir.",
+      "archivoOrigen": "DIC_TABI.TXT"
+    },
+    {
+      "id": "m_meninges",
+      "letra": "M",
+      "termino": "Meninges",
+      "terminoOriginal": "Meninges",
+      "definicion": "Especies de cubiertas muy delgadas que envuelven el cerebro y la médula espinal.",
+      "archivoOrigen": "DIC_TABM.TXT"
+    },
+    {
+      "id": "m_moleculas",
+      "letra": "M",
+      "termino": "Moléculas",
+      "terminoOriginal": "Moléculas",
+      "definicion": "Pequeñísimas unidades que se ubican dentro y fuera de las células y que están constituidas por átomos que son las partes mas pequeñas de una materia.",
+      "archivoOrigen": "DIC_TABM.TXT"
+    },
+    {
+      "id": "m_musculos",
+      "letra": "M",
+      "termino": "Músculos",
+      "terminoOriginal": "Músculos",
+      "definicion": "Están formados por células llamadas fibras musculares, las cuales se hallan reunidas en masas. Estas agrupaciones se encuentran cubiertas por una vaina o membrana resistente, impidiendo que el músculo se desplace.",
+      "archivoOrigen": "DIC_TABM.TXT"
+    },
+    {
+      "id": "n_nervios",
+      "letra": "N",
+      "termino": "Nervios",
+      "terminoOriginal": "Nervios",
+      "definicion": "Están constituidos, fundamentalmente, por axones (prolongación alargada de una célula nerviosa), los que se hallan rodeados por tejido conectivo. Los axones conducen impulsos nerviosos desde o hacia el sistema nervioso central.",
+      "archivoOrigen": "DIC_TABN.TXT"
+    },
+    {
+      "id": "n_neuronas",
+      "letra": "N",
+      "termino": "Neuronas",
+      "terminoOriginal": "Neuronas",
+      "definicion": "Es la unidad anatómica y funcional del tejido nervioso. Es una célula altamente especializada, cuyas propiedades de excitabilidad y conducción son la base de las funciones del sistema.",
+      "archivoOrigen": "DIC_TABN.TXT"
+    },
+    {
+      "id": "n_nutrientes",
+      "letra": "N",
+      "termino": "Nutrientes",
+      "terminoOriginal": "Nutrientes",
+      "definicion": "Son elementos útiles para la mantención de los organismos vivos.",
+      "archivoOrigen": "DIC_TABN.TXT"
+    },
+    {
+      "id": "o_organismo",
+      "letra": "O",
+      "termino": "Organismo",
+      "terminoOriginal": "Organismo",
+      "definicion": "Corresponde al cuerpo del hombre o de un animal.",
+      "archivoOrigen": "DIC_TABO.TXT"
+    },
+    {
+      "id": "o_oxigeno",
+      "letra": "O",
+      "termino": "Oxígeno",
+      "terminoOriginal": "Oxígeno",
+      "definicion": "Elemento que forma parte del aire que respiramos y que permite la realización del metabolismo aeróbico (trabajo celular con oxígeno), para la utilización de la energía que moverá todo el organismo.",
+      "archivoOrigen": "DIC_TABO.TXT"
+    },
+    {
+      "id": "p_piel",
+      "letra": "P",
+      "termino": "Piel",
+      "terminoOriginal": "Piel",
+      "definicion": "Tejido exterior que cubre el cuerpo, formada por tres capas: epidermis, dermis e hipodermis.",
+      "archivoOrigen": "DIC_TABP.TXT"
+    },
+    {
+      "id": "p_plaqueta",
+      "letra": "P",
+      "termino": "Plaqueta",
+      "terminoOriginal": "Plaqueta",
+      "definicion": "Elemento de la sangre que participa en el proceso de coagulación.",
+      "archivoOrigen": "DIC_TABP.TXT"
+    },
+    {
+      "id": "p_proteinas",
+      "letra": "P",
+      "termino": "Proteínas",
+      "terminoOriginal": "Proteínas",
+      "definicion": "Son principios nutritivos fundamentales que se encuentran en los animales y vegetales cuya función está destinada a formar las paredes y el armazón de las células y tejidos.",
+      "archivoOrigen": "DIC_TABP.TXT"
+    },
+    {
+      "id": "s_salesminerales",
+      "letra": "S",
+      "termino": "Sales Minerales",
+      "terminoOriginal": "SalesMinerales",
+      "definicion": "Son sustancias que se encuentran en los alimentos, como por ejemplo la sal común (nitrato de sodio).",
+      "archivoOrigen": "DIC_TABS.TXT"
+    },
+    {
+      "id": "s_sustanciasnutritivas",
+      "letra": "S",
+      "termino": "Sustancias Nutritivas",
+      "terminoOriginal": "SustanciasNutritivas",
+      "definicion": "Es sinónimo de nutrientes.",
+      "archivoOrigen": "DIC_TABS.TXT"
+    },
+    {
+      "id": "s_sustanciastoxicas",
+      "letra": "S",
+      "termino": "Sustancias Tóxicas",
+      "terminoOriginal": "SustanciasTóxicas",
+      "definicion": "Son elementos de desecho que se producen como producto del trabajo celular.",
+      "archivoOrigen": "DIC_TABS.TXT"
+    },
+    {
+      "id": "t_tejido",
+      "letra": "T",
+      "termino": "Tejido",
+      "terminoOriginal": "Tejido",
+      "definicion": "Conjunto de células que pueden ser diferentes, pero que en conjunto cumplen una función determinada, ej: tejido muscular, tejido nervioso.",
+      "archivoOrigen": "DIC_TABT.TXT"
+    },
+    {
+      "id": "t_tejidofibroso",
+      "letra": "T",
+      "termino": "Tejido Fibroso",
+      "terminoOriginal": "TejidoFibroso",
+      "definicion": "Es un tejido que tiene una consistencia firme, pues en su interior se encuentran muchas fibras de tamaño pequeño. Puede compararse con la tela que envuelve la carne.",
+      "archivoOrigen": "DIC_TABT.TXT"
+    },
+    {
+      "id": "v_vasossanguineos",
+      "letra": "V",
+      "termino": "Vasos Sanguíneos",
+      "terminoOriginal": "VasosSanguíneos",
+      "definicion": "Se refiere a los conductos que transportan sangre y linfa en los organismos animales. Existen dos tipos de vasos: sanguíneos (venas, arterias) y linfáticos.",
+      "archivoOrigen": "DIC_TABV.TXT"
+    },
+    {
+      "id": "v_vena",
+      "letra": "V",
+      "termino": "Vena",
+      "terminoOriginal": "Vena",
+      "definicion": "Al contrario de la Arteria, su función es de restituir la sangre de los tejidos al corazón.",
+      "archivoOrigen": "DIC_TABV.TXT"
+    },
+    {
+      "id": "v_venascavas",
+      "letra": "V",
+      "termino": "Venas Cavas",
+      "terminoOriginal": "VenasCavas",
+      "definicion": "Son las grandes venas que llevan la sangre hacia el corazón y que llegan al atrio (aurícula) derecho.",
+      "archivoOrigen": "DIC_TABV.TXT"
+    },
+    {
+      "id": "v_virus",
+      "letra": "V",
+      "termino": "Virus",
+      "terminoOriginal": "Virus",
+      "definicion": "Son estructuras vivas de constitución muy simple y más pequeñas que las bacterias, que se desarrollan dentro de las células de los organismos vivos y que producen enfermedades, al igual que las bacterias patógenas o malas. Ejs: el virus del SIDA (VIH, virus de inmunodeficiencia humana), rotavirus (provoca diarrea), virus influenza (provoca la gripe).",
+      "archivoOrigen": "DIC_TABV.TXT"
+    },
+    {
+      "id": "v_vitaminas",
+      "letra": "V",
+      "termino": "Vitaminas",
+      "terminoOriginal": "Vitaminas",
+      "definicion": "Son elementos nutritivos que se ingieren en alimentos como la leche, carne, etc. y cuya función es formar parte de las enzimas, sustancias que ayudan al funcionamiento de las células, haciendo que éstas se desarrollen en forma sana y funcionen normalmente.",
+      "archivoOrigen": "DIC_TABV.TXT"
+    }
+  ]
+}

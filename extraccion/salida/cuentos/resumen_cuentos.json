@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "el_senor",
+    "carpeta": "El senor",
+    "exe": "PALABRAS.EXE",
+    "titulo": "El Señor de Señores",
+    "color": "Amarillo",
+    "colorHex": "#f5e13b",
+    "peliculasDir": 1,
+    "totalSprites": 38,
+    "totalPantallas": 8,
+    "totalAudios": 2,
+    "totalTextos": 24,
+    "cluts": [
+      "8bpp:clut0",
+      "32bpp:clut0"
+    ],
+    "pantallas": [
+      {
+        "memberNum": 1,
+        "nombre": null,
+        "archivo": "pantallas/m001_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 2,
+        "nombre": null,
+        "archivo": "pantallas/m002_361x336.png",
+        "ancho": 361,
+        "alto": 336
+      },
+      {
+        "memberNum": 3,
+        "nombre": null,
+        "archivo": "pantallas/m003_490x370.png",
+        "ancho": 490,
+        "alto": 370
+      },
+      {
+        "memberNum": 4,
+        "nombre": null,
+        "archivo": "pantallas/m004_361x384.png",
+        "ancho": 361,
+        "alto": 384
+      },
+      {
+        "memberNum": 10,
+        "nombre": null,
+        "archivo": "pantallas/m010_371x335.png",
+        "ancho": 371,
+        "alto": 335
+      },
+      {
+        "memberNum": 11,
+        "nombre": null,
+        "archivo": "pantallas/m011_371x335.png",
+        "ancho": 371,
+        "alto": 335
+      },
+      {
+        "memberNum": 42,
+        "nombre": null,
+        "archivo": "pantallas/m042_411x391.png",
+        "ancho": 411,
+        "alto": 391
+      },
+      {
+        "memberNum": 77,
+        "nombre": null,
+        "archivo": "pantallas/m077_535x392.png",
+        "ancho": 535,
+        "alto": 392
+      }
+    ],
+    "audios": [
+      {
+        "memberNum": 48,
+        "nombre": "click",
+        "archivo": "audio/m048_click.mp3"
+      },
+      {
+        "memberNum": 54,
+        "nombre": "rana",
+        "archivo": "audio/m054_rana.mp3"
+      }
+    ],
+    "textos": [
+      {
+        "memberNum": 14,
+        "nombre": null,
+        "texto": "Cuento popular Inglés"
+      },
+      {
+        "memberNum": 15,
+        "nombre": null,
+        "texto": "Había una vez una niña que fue a trabajar de mucama \na la casa de un señor muy cómico. \nApenas había llegado, el viejo le dijo:\n\n- \"Tengo que enseñarte algo.\" \n\nElla le preguntó: \n\n- \"¿A barrer?, ¿a lavar?, \n¿a preparar la comida?\" - y, orgullosa le aseguró - \"No hace falta.\""
+      },
+      {
+        "memberNum": 16,
+        "nombre": null,
+        "texto": "Sonriendo, el viejo le dijo entonces:\n\n- \"Lo que tienes que \naprender son los \nnombres de las \ncosas de mi casa \nporque yo les puse \nnombre a todas. \nAh, también a mí. \nPor ejemplo, \n¿cómo vas a llamarme?\""
+      },
+      {
+        "memberNum": 17,
+        "nombre": null,
+        "texto": "- \"Caballero, jefe, patrón o como usted quiera\" - le contestó la niña.\n\n- \"Ajá, pero no. \nDebes llamarme señor \nde todos los señores\"."
+      },
+      {
+        "memberNum": 18,
+        "nombre": null,
+        "texto": "-\"¿Y que nombre le das a esto?\" - dijo él señalando sus pantalones.\n\n- \"Pantalones\n... o como a usted le guste\".\n\n- \"Los debes llamar \ntiribundios y floripondios.\""
+      },
+      {
+        "memberNum": 19,
+        "nombre": null,
+        "texto": "-\"¿Y qué nombre le das a eso?\" -agregó, mostrando su cama.\n\n- \"Cama o lecho o \ncomo a usted le guste...\"\n\n- \"No, eso es mi \nescaramujo.\""
+      },
+      {
+        "memberNum": 20,
+        "nombre": null,
+        "texto": "-\"¿Y cómo le dices a ella?\"- le dijo mostrándole la gata.\n\n- \"Gata o gatita  o como a usted le guste...\"\n\n- \"Tienes que llamarla Piringundina Carablanca.\""
+      },
+      {
+        "memberNum": 21,
+        "nombre": null,
+        "texto": "-\"¿Y qué es esto?\"- continuó señalando el agua.\n\n-\"Agua..o...humedad...o...\"\n\n- \"No, su nombre \nes acualorum.\""
+      },
+      {
+        "memberNum": 22,
+        "nombre": null,
+        "texto": "-\"¿Y cómo designarías a todo esto?\"- le preguntó, por último mostrando \ntoda la casa.\n\n- \"Este... bueno, le diría casa o cabaña o...\"\n\n- \"Le debes decir alta montaña chiribítica\"."
+      },
+      {
+        "memberNum": 23,
+        "nombre": null,
+        "texto": "-\"Y ahora, esto\"-indicando el \nfuego de la chimenea-\n\"¿cómo le llamarías?\"\n\n- \"Fuego o llama...\"\n\n- \"No, debes decirle \nfocalorum caliente.\""
+      },
+      {
+        "memberNum": 24,
+        "nombre": null,
+        "texto": "Esa misma noche, la mucama despertó a su patrón muy asustada y le dijo:\n\n- \"Señor de todos los señores, salga de su escaramujo \ny póngase sus tiribundios \ny floripondios, porque \na Piringundina Carablanca \nse le ha prendido la \npunta de la cola en \nel focalorum y a \nmenos que usted \nle eche un poco de \nacualorum, su Alta \nmontaña chiribítica se \nconvertirá en un gran \nfocalurum caliente.\""
+      },
+      {
+        "memberNum": 25,
+        "nombre": null,
+        "texto": "El viejo salió \ndisparado hacia \nla calle, gritando:\n\n- \"¡¡bomberos, \nsocorro, bomberos...!!\""
+      },
+      {
+        "memberNum": 26,
+        "nombre": null,
+        "texto": "El Señor de Todos los Señores\n(Cuento popular InglŽs)\n\nHabía una vez una niña que fue a trabajar de \nmucama a la casa de un señor muy cómico. \nApenas había llegado, el viejo le dijo:\n\n- \"Tengo que enseñarte algo.\" \n\nElla le preguntó: \n\n- \"¿A barrer?, ¿a lavar?, \n¿a preparar la comida?\" - y, orgullosa le aseguró - \n\"No hace falta.\""
+      },
+      {
+        "memberNum": 27,
+        "nombre": null,
+        "texto": "Sonriendo, el viejo le dijo entonces:\n\n- \"Lo que tienes que aprender son los nombres de las \ncosas de mi casa porque yo les puse nombre a todas. \nAh, también a mí. \nPor ejemplo, ¿cómo vas a llamarme?\"\n\n- \"Caballero, jefe, patrón o como usted quiera\" \n- le contestó la niña.\n\n- \"Ajá, pero no. Debes llamarme señor de todos los señores\".\n¿Y qué nombre le das a eso?\" -agregó, mostrando su cama.\n\n- \"Cama o lecho o como a usted le guste...\"\n\n- \"No, eso es mi escaramujo."
+      },
+      {
+        "memberNum": 28,
+        "nombre": null,
+        "texto": "¿Y que nombre le das a esto?\" - dijo él señalando\nsus pantalones.\n\n- \"Pantalones... o como a usted le guste\".\n\n- \"Los debes llamar tiribundios y floripondios. \n\n¿Y cómo le dices a ella?\"- le dijo mostrándole la gata.\n\n- \"Gata o gatita  o como a usted le guste...\"\n\n- \"Tienes que llamarla Piringundina Carablanca.\n\nY ahora, esto  -indicando el fuego de la chimenea-. \n¿Cómo le llamarías?\n\n- \"Fuego o llama...\"\n\n- \"No, debes decirle focalorum caliente."
+      },
+      {
+        "memberNum": 29,
+        "nombre": null,
+        "texto": "ÀY qué es esto?- continuó señalando el agua.\n\n-\"Agua..o...humedad...o...\"\n\n- \"No, su nombre es acualorum. \n\n¿Y cómo designarías a todo esto? -le preguntó, por último mostrando toda la casa.\n\n- \"Este... bueno, le diría casa o cabaña o...\"\n\n- \"Le debes decir alta montaña chiribítica\".\n\nEsa misma noche, la mucama despertó a su patrón \nmuy asustada y le dijo:\n\n- \"Señor de todos los señores, salga de su escaramujo y póngase sus tiribundos y floripondios, porque a Piringundina Carablanca se le ha prendido la punta de la cola en el focalorum y a menos que usted le eche un poco de acualorum, su Alta montaña chiribítica se convertirá en un gran focalurum caliente.\""
+      },
+      {
+        "memberNum": 30,
+        "nombre": null,
+        "texto": "Fin"
+      },
+      {
+        "memberNum": 31,
+        "nombre": null,
+        "texto": "Fin"
+      },
+      {
+        "memberNum": 41,
+        "nombre": null,
+        "texto": "El Señor de \nTodos los Señores"
+      },
+      {
+        "memberNum": 50,
+        "nombre": null,
+        "texto": "Sí"
+      },
+      {
+        "memberNum": 51,
+        "nombre": null,
+        "texto": "No"
+      },
+      {
+        "memberNum": 60,
+        "nombre": null,
+        "texto": "SI"
+      },
+      {
+        "memberNum": 61,
+        "nombre": null,
+        "texto": "NO"
+      },
+      {
+        "memberNum": 62,
+        "nombre": null,
+        "texto": "¿Quieres imprimir este cuento?"
+      }
+    ]
+  },
+  {
+    "id": "el_viento_y_el_sol",
+    "carpeta": "El viento y el sol",
+    "exe": "VIENTO.EXE",
+    "titulo": "El Viento y el Sol",
+    "color": "Verde",
+    "colorHex": "#4be08a",
+    "peliculasDir": 1,
+    "totalSprites": 54,
+    "totalPantallas": 12,
+    "totalAudios": 3,
+    "totalTextos": 9,
+    "cluts": [
+      "8bpp:clut0",
+      "32bpp:clut0"
+    ],
+    "pantallas": [
+      {
+        "memberNum": 1,
+        "nombre": null,
+        "archivo": "pantallas/m001_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 2,
+        "nombre": null,
+        "archivo": "pantallas/m002_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 3,
+        "nombre": null,
+        "archivo": "pantallas/m003_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 4,
+        "nombre": null,
+        "archivo": "pantallas/m004_513x384.png",
+        "ancho": 513,
+        "alto": 384
+      },
+      {
+        "memberNum": 42,
+        "nombre": null,
+        "archivo": "pantallas/m042_338x399.png",
+        "ancho": 338,
+        "alto": 399
+      },
+      {
+        "memberNum": 45,
+        "nombre": null,
+        "archivo": "pantallas/m045_320x313.png",
+        "ancho": 320,
+        "alto": 313
+      },
+      {
+        "memberNum": 54,
+        "nombre": "Dib.1B/N",
+        "archivo": "pantallas/m054_Dib_1B_N_472x376.png",
+        "ancho": 472,
+        "alto": 376
+      },
+      {
+        "memberNum": 55,
+        "nombre": "Dib.2B/N",
+        "archivo": "pantallas/m055_Dib_2B_N_512x361.png",
+        "ancho": 512,
+        "alto": 361
+      },
+      {
+        "memberNum": 56,
+        "nombre": "Dib.3B/N",
+        "archivo": "pantallas/m056_Dib_3B_N_511x343.png",
+        "ancho": 511,
+        "alto": 343
+      },
+      {
+        "memberNum": 57,
+        "nombre": "Dib.4B/N",
+        "archivo": "pantallas/m057_Dib_4B_N_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 58,
+        "nombre": "LetrasB/N",
+        "archivo": "pantallas/m058_LetrasB_N_493x298.png",
+        "ancho": 493,
+        "alto": 298
+      },
+      {
+        "memberNum": 90,
+        "nombre": null,
+        "archivo": "pantallas/m090_667x408.png",
+        "ancho": 667,
+        "alto": 408
+      }
+    ],
+    "audios": [
+      {
+        "memberNum": 6,
+        "nombre": "hoja",
+        "archivo": "audio/m006_hoja.mp3"
+      },
+      {
+        "memberNum": 16,
+        "nombre": "Soni 2",
+        "archivo": "audio/m016_Soni_2.mp3"
+      },
+      {
+        "memberNum": 40,
+        "nombre": "click",
+        "archivo": "audio/m040_click.mp3"
+      }
+    ],
+    "textos": [
+      {
+        "memberNum": 15,
+        "nombre": null,
+        "texto": "-Yo soy más fuerte que tú-\nle dijo una vez el viento al sol.\n-Estás equivocado, yo soy el más fuerte- \nrespondió el sol.\n  A partir de entonces, todos los \n  días discutían siempre lo mismo."
+      },
+      {
+        "memberNum": 39,
+        "nombre": null,
+        "texto": "El sol se escondió detrás de \nunas nubes y el viento empezó \n    a soplar con toda fuerza \n    sobre la capa del hombre.\n    Pero mientras más fuerte \n    soplaba y aullaba, más \n    sujetaba el hombre la capa \n              a su cuerpo.\n   Por fin, el viento muy agotado \n   de soplar, se dio por vencido."
+      },
+      {
+        "memberNum": 41,
+        "nombre": null,
+        "texto": "El sol se escondió detrás de unas nubes y el viento empezó a soplar con toda fuerza sobre la capa del hombre.\nPero mientras más fuerte soplaba y aullaba, más sujetaba el hombre la capa a su cuerpo.\nPor fin, el viento muy agotado de soplar, se dio por vencido."
+      },
+      {
+        "memberNum": 46,
+        "nombre": null,
+        "texto": "Entonces salió el sol de su             \n  escondite.\n  Primero deshizo las nubes         \n  traídas por el viento, y \n  luego lanzó sus rayos \n  sobre el caminante.\n  El hombre sintió tanto tanto     \n  calor, que se quitó la capa y se     \n  protegió rápidamente, bajo la     \n  sombra de un gran árbol.\n  Y así fue como el sol ganó la     \n  apuesta.\n\n    Á No siempre gana el \n  que mete más ruido !\n                 Fin"
+      },
+      {
+        "memberNum": 52,
+        "nombre": null,
+        "texto": "Cuento extraído de\"Caracol, caracol, \n    saca tus libritos al sol\" \nde C. Beuchat & M. Condemarín.\nEditorial Andrés Bello 1992"
+      },
+      {
+        "memberNum": 62,
+        "nombre": null,
+        "texto": "Sí"
+      },
+      {
+        "memberNum": 63,
+        "nombre": null,
+        "texto": "No"
+      },
+      {
+        "memberNum": 64,
+        "nombre": null,
+        "texto": "¿Quieres imprimir este cuento?"
+      },
+      {
+        "memberNum": 66,
+        "nombre": null,
+        "texto": "Una vez vieron a un hombre \n        caminando cubierto con una \n        gran capa.                                - Tengo una buena idea. \n                                                            Hagamos una prueba \n                                                         - dijo radiante el sol -, \n                                                            aquel que sea el más             \n                                                            fuerte será capaz de         \n                                                            sacarle la capa a ese     \n                                                            hombre.\n                                                            ¡ Comienza tú !"
+      }
+    ]
+  },
+  {
+    "id": "los_flamencos",
+    "carpeta": "Los flamencos",
+    "exe": "FLAME.EXE",
+    "titulo": "Los Flamencos",
+    "color": "Rosado",
+    "colorHex": "#f07ad8",
+    "peliculasDir": 1,
+    "totalSprites": 38,
+    "totalPantallas": 7,
+    "totalAudios": 2,
+    "totalTextos": 33,
+    "cluts": [
+      "8bpp:clut0",
+      "32bpp:clut0"
+    ],
+    "pantallas": [
+      {
+        "memberNum": 30,
+        "nombre": null,
+        "archivo": "pantallas/m030_450x294.png",
+        "ancho": 450,
+        "alto": 294
+      },
+      {
+        "memberNum": 32,
+        "nombre": null,
+        "archivo": "pantallas/m032_406x271.png",
+        "ancho": 406,
+        "alto": 271
+      },
+      {
+        "memberNum": 34,
+        "nombre": null,
+        "archivo": "pantallas/m034_325x227.png",
+        "ancho": 325,
+        "alto": 227
+      },
+      {
+        "memberNum": 42,
+        "nombre": null,
+        "archivo": "pantallas/m042_311x260.png",
+        "ancho": 311,
+        "alto": 260
+      },
+      {
+        "memberNum": 43,
+        "nombre": null,
+        "archivo": "pantallas/m043_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 44,
+        "nombre": null,
+        "archivo": "pantallas/m044_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 47,
+        "nombre": null,
+        "archivo": "pantallas/m047_381x239.png",
+        "ancho": 381,
+        "alto": 239
+      }
+    ],
+    "audios": [
+      {
+        "memberNum": 2,
+        "nombre": "rana",
+        "archivo": "audio/m002_rana.mp3"
+      },
+      {
+        "memberNum": 51,
+        "nombre": "click",
+        "archivo": "audio/m051_click.mp3"
+      }
+    ],
+    "textos": [
+      {
+        "memberNum": 13,
+        "nombre": null,
+        "texto": "Cierta vez las víboras dieron un gran baile. Invitaron a las ranas y los sapos, a los flamencos y a los cocodrilos y los pescados.\nLos pescados, como no caminan, no pudieron \nbailar; pero siendo \nel baile a la orilla del río, \nlos pescados estaban asomados a la arena, \ny aplaudían con la cola..."
+      },
+      {
+        "memberNum": 14,
+        "nombre": null,
+        "texto": "Los sapos se habían \npegado escamas de \npescado en todo el cuerpo, \ny caminaban meneándose, \ncomo si nadaran.\n\nY cada vez que pasaban muy serios por la orilla del rio, los pescados les gritaban haciendoles burla. \n\nLos cocodrilos, para adornarse bien, se habían puesto en el pescuezo un collar de bananas, y fumaban cigarros paraguayos."
+      },
+      {
+        "memberNum": 15,
+        "nombre": null,
+        "texto": "Pero las que estaban hermosísimas eran la víboras. Todas, sin excepción, estaban vestidas con trajes de bailarina, del mismo color de cada víbora. Las víboras coloradas llevaban una pollerita de tul colorado; las verdes, una de tul verde; las amarillas, de tul amarillo y las yararaes, una pollerita de tul gris pintada con rayas de polvo de ladrillo y cenizas, porque así es el color de las yararaes."
+      },
+      {
+        "memberNum": 16,
+        "nombre": null,
+        "texto": "Y las más espléndidas de todas eran las víboras de coral, que estaban vestidas con larguísimas gasas rojas, blancas, y negras, y bailaban como serpentinas. Cuando las víboras danzaban y daban vueltas apoyadas en la punta de la cola, todos lo invitados aplaudían como locos.\nSólo los flamencos, que entonces tenían las patas blancas, y tienen ahora como antes la nariz muy gruesa y torcida, sólo los flamencos estaban tristes, porque como tienen muy poca inteligencia, no habían sabido como adornarse. \nEnvidiaban el traje de todos y sobre todo el de las víboras de coral."
+      },
+      {
+        "memberNum": 17,
+        "nombre": null,
+        "texto": "Cada vez que una víbora pasaba por delante de ellos, coqueteando y haciendo ondular las gasas de serpentina, los flamencos se morían de envidia.\nUn flamenco dijo entonces:\n-Yo sé lo que vamos a hacer, Vamos a ponernos medias coloradas, blancas y negras, y las víboras de coral se van a enamorar de nosotros.\nY levantando todos juntos el vuelo, cruzaron el río y fueron a golpear en un almacén del pueblo.\n-¡Tan tan!- pegaron con las patas.\n-¿Quién es?- respondió el almacenero.\n-Somos los flamencos. ¿Tiene medias coloradas, blancas y negras?.\n-No, no hay - contestó el almacenero-. ¿Están locos? En ninguna parte van a encontrar medias así."
+      },
+      {
+        "memberNum": 18,
+        "nombre": null,
+        "texto": "Los flamencos fueron entonces a otro almacén.\n-¡Tan tan! ¿Tiene medias coloradas, blancas y negras?\nEl almacenero contestó:\n-¿Cómo dicen? ¿Coloradas, blancas y negras? No hay medias así en ninguna parte. Ustedes están locos. ¿Quiénes son?\n-Somos los flamencos-\nrespondieron ellos.\nY el hombre dijo:\n- Entonces son con seguridad flamencos locos."
+      },
+      {
+        "memberNum": 19,
+        "nombre": null,
+        "texto": "Fueron entonces a otro almacén.\n-¡Tan-tan! ¿Tiene medias coloradas, blancas y negras?\nEl almacenero gritó:\n-¿De qué color? ¿Coloradas, blancas y negras? Solamente a pájaros narigudos como ustedes se les ocurre pedir medias así.\n¡Váyanse en seguida!\nY el hombre los echó con la escoba. Los flamencos recorrieron así todos los almacenes, y de todas partes los echaban como locos."
+      },
+      {
+        "memberNum": 20,
+        "nombre": null,
+        "texto": "Entonces un tatú, que había ido a tomar agua al río, se quiso burlar de los flamencos y les dijo, haciéndoles un gran saludo:\n-¡Buenas noches, señores flamencos! Yo sé lo que ustedes buscan. No van a encontrar medias así en ningún almacén. Tal vez haya en Buenos Aires, pero tendrán que pedirlas por encomienda postal. Mi cuñada, la lechuza, tiene medias así. Pídanselas, y ella les va a dar las medias colorada, blancas y negras.\nLos flamencos le dieron las gracias y se fueron volando a la cueva de la lechuza. Y le dijeron:\n-¡Buenas noches, lechuza! Venimos a pedirte las medias coloradas blancas y negras. Hoy es el gran baile de las víboras, y si nos ponemos esas medias, las víboras de coral se van a enamorar de nosotros."
+      },
+      {
+        "memberNum": 21,
+        "nombre": null,
+        "texto": "-¡Con mucho gusto!- respondió la lechuza- Esperen un segundo y vuelvo en seguida.\n\nY echando a volar, dejó solos a los flamencos; y al rato volvió con las medias. Pero no eran medias, sino cueros de víboras de coral, lindísimos cueros recién sacados a las víboras que la lechuza había cazado.\n\n-\"Aquí están las medias\"- les dijo la lechuza-. \"No se preocupen por nada, sino de una sola cosa: bailen toda la noche, bailen sin parar un momento, bailen de costado, de pico de cabeza, como ustedes quieran; pero no paren un momento, porque en vez de bailar, van entonces a llorar."
+      },
+      {
+        "memberNum": 22,
+        "nombre": null,
+        "texto": "Pero los flamencos, como son tan tontos, no comprendían bien qué peligro había para ellos en eso, y locos de alegría se pusieron los cueros de las víboras de coral como medias, metiendo las patas dentro de los cueros que eran como tubos. Y muy contentos se fueron volando al baile. \nCuando vieron a los \nflamencos con sus \nhermosísimas medias, \ntodos le tuvieron envidia.\nLas víboras querían bailar \ncon ellos únicamente, \ny como los flamencos \nno dejaban un momento \nde mover las patas, \nlas víboras no podían \nver bien de qué estaban \nhechas aquellas \npreciosas medias."
+      },
+      {
+        "memberNum": 23,
+        "nombre": null,
+        "texto": "Pero poco a poco, sin embargo, \nlas víboras comenzaron \na desconfiar. \ncuando los flamencos \npasaban bailando al lado de ellas, \nse agachaban hasta el suelo \npara ver bien.\nlas víboras de coral, sobre todo, \nestaban muy inquietas. \nNo apartaban la vista de las medias, \ny se agachaban también, tratando \nde tocar con la lengua las patas de los flamencos, porque la lengua de las víboras es como las manos de las personas. Pero los flamencos bailaban sin cesar, aunque estaban cansadísimos \ny ya no podían más."
+      },
+      {
+        "memberNum": 24,
+        "nombre": null,
+        "texto": "Las víboras de coral, que conocieron esto, pidieron en seguida a las ranas sus farolitos, que eran bichitos de luz, y esperaron todas juntas a que los flamencos se cayeran de cansados. Efectivamente, un minuto después, un flamenco, que ya no podía más, tropezó con el cigarro de un yacaré , se tambaleó y cayó de costado.\nEn seguida las víboras de coral corrieron con sus farolitos, y alumbraron bien las patas de los flamencos. Y vieron qué eran aquellas medias, y lanzaron un silbido que se oyó desde la otra orilla del Paraná."
+      },
+      {
+        "memberNum": 25,
+        "nombre": null,
+        "texto": "-¡No son medias!- gritaron las víboras- ¡Sabemos lo que es!\n¡Nos han engañado! Los flamencos han matado a nuestras hermanas y se han puesto sus cueros como medias! ¡Las medias que tienen son de víboras de coral!\nAl oír esto, los flamencos, llenos de miedo porque estaban descubiertos, quisieron volar; pero estaban tan cansados que no pudieron levantar una sola ala. Entonces las víboras de coral se lanzaron sobre ellos, y enroscándose en sus patas les deshicieron a mordiscos las medias."
+      },
+      {
+        "memberNum": 26,
+        "nombre": null,
+        "texto": "Les arrancaban las medias a pedazos, enfurecidas, y les mordían también las patas, para que murieran.\nLos flamencos, locos de dolor, saltaban de un lado para otro sin que las víboras de coral se desenroscaran de sus patas. Hasta que al fin, viendo que ya no quedaba un pedazo de media, las víboras las dejaron libres, cansadas y arreglándose las gasas de sus trajes de baile.\nAdemás, las víboras de coral estaban seguras de que los flamencos iban a morir, porque la mitad, por lo menos, de las víboras de coral que los habían mordido eran venenosas."
+      },
+      {
+        "memberNum": 27,
+        "nombre": null,
+        "texto": "Pero los flamencos no murieron. Corrieron a echarse al agua, sintiendo un grandísimo dolor. Gritaban de dolor, y sus patas, que eran blancas, estaban entonces coloradas por el veneno de las víboras. Pasaron días y días, y siempre sentían terrible ardor en las patas, y las tenían siempre de color de sangre, porque estaban envenenadas."
+      },
+      {
+        "memberNum": 28,
+        "nombre": null,
+        "texto": "Hace de eso muchísimo tiempo. Y ahora todavía están los flamencos casi todo el día con sus patas coloradas metidas en el agua, tratando de calmar el ardor que sienten en ellas.\nA veces se apartan de la orilla, y dan algunas pasos por tierra, para ver cómo se hallan. Pero los dolores del veneno vuelven en seguida, y corren a meterse en el agua. A veces el ardor que sienten es tan grande, que encogen una pata y quedan así horas enteras, porque no pueden estirarla."
+      },
+      {
+        "memberNum": 29,
+        "nombre": null,
+        "texto": "Esta es la historia de los flamencos, que antes tenían las patas blancas y ahora las tienen coloradas. Todos los pescados saben por qué es, y se burlan de ellos. Pero los flamencos, mientras se curan en el agua, no pierden ocasión de vengarse, comiéndose a cuanto pescadito se acerca demasiado a burlarse de ellos."
+      },
+      {
+        "memberNum": 45,
+        "nombre": null,
+        "texto": "Horacio Quiroga"
+      },
+      {
+        "memberNum": 52,
+        "nombre": null,
+        "texto": "FIN"
+      },
+      {
+        "memberNum": 53,
+        "nombre": null,
+        "texto": "FIN"
+      },
+      {
+        "memberNum": 54,
+        "nombre": null,
+        "texto": "LAS MEDIAS DE LOS FLAMENCOS\n\nHoracio Quiroga\n\nCierta vez las víboras dieron un gran baile. Invitaron a las ranas y los sapos, a los flamencos y a los cocodrilos y los pescados.\nLos pescados, como no caminan, no pudieron bailar; pero siendo el baile a la orilla del río, los pescados estaban asomados a la arena, y aplaudían con la cola...\nLos sapos se habían pegado escamas de pescado en todo el cuerpo, y caminaban meneándose, como si nadaran.\nY cada vez que pasaban muy serios por la orilla del rio, los pescados les gritaban haciendoles burla. \nLos cocodrilos, para adornarse bien, se habían puesto en el pescuezo un collar de bananas, y fumaban cigarros paraguayos.\nPero las que estaban hermosísimas eran la víboras. Todas, sin excepción, estaban vestidas con trajes de bailarina, del mismo color de cada víbora."
+      },
+      {
+        "memberNum": 55,
+        "nombre": null,
+        "texto": "Las víboras coloradas llevaban una pollerita de tul colorado; las verdes, una de tul verde; las amarillas, de tul amarillo y las yararaes, una pollerita de tul gris pintada con rayas de polvo de ladrillo y cenizas, porque así es el color de las yararaes.\nY las más espléndidas de todas eran las víboras de coral, que estaban vestidas con larguísimas gasas rojas, blancas, y negras, y bailaban como serpentinas. Cuando las víboras danzaban y daban vueltas apoyadas en la punta de la cola, todos los invitados aplaudían como locos.\nSólo los flamencos, que entonces tenían las patas blancas, y tienen ahora como antes la nariz muy gruesa y torcida, sólo los flamencos estaban tristes, porque como tienen muy poca inteligencia, no habían sabido como adornarse.  Envidiaban el traje de todos y sobre todo el de las víboras de coral. Cada vez que una víbora pasaba por delante de ellos, coqueteando y haciendo ondular las gasas de serpentina, los flamencos se morían de envidia."
+      },
+      {
+        "memberNum": 56,
+        "nombre": null,
+        "texto": "Un flamenco dijo entonces:\n-\"Yo sé lo que vamos a hacer. Vamos a ponernos medias coloradas, blancas y negras, y las víboras de coral se van a enamorar de nosotros\"-.\nY levantando todos juntos el vuelo, cruzaron el río y fueron a golpear en un almacén del pueblo.\n\n-\"¡Tan tan!\"- pegaron con las patas.\n\n-\"¿Quién es?\"- respondió el almacenero.\n\n-\"Somos los flamencos. ¿Tiene medias coloradas, blancas y negras?\".\n\n-\"No, no hay\" - contestó el almacenero-. \"¿Están locos? En ninguna parte van a encontrar medias así\".\n\nLos flamencos fueron entonces a otro almacén. -\"¡Tan tan! ¿Tiene medias coloradas, blancas y negras?\""
+      },
+      {
+        "memberNum": 57,
+        "nombre": null,
+        "texto": "El almacenero contestó:\"¿Cómo dicen? ¿Coloradas, blancas y negras? No hay medias así en ninguna parte. Ustedes están locos. ¿Quiénes son?\".-\n\n-\"Somos los flamencos\"-respondieron ellos.\n\nY el hombre dijo:\n-\"Entonces son con seguridad flamencos locos\".\n\nFueron entonces a otro almacén.\n-\"¡Tan-tan! ¿Tiene medias coloradas, blancas y negras?\"\n\nEl almacenero gritó:\n-\"¿De qué color? ¿Coloradas, blancas y negras? Solamente a pájaros narigudos como ustedes se les ocurre pedir medias así.\n¡Váyanse en seguida!\"\n\nY el hombre los echó con la escoba. Los flamencos recorrieron así todos los almacenes, y de todas partes los echaban como locos."
+      },
+      {
+        "memberNum": 58,
+        "nombre": null,
+        "texto": "Entonces un tatú, que había ido a tomar agua al río, se quiso burlar de los flamencos y les dijo, haciéndoles un gran saludo:\n\n-\"¡Buenas noches, señores flamencos! Yo sé lo que ustedes buscan. No van a encontrar medias así en ningún almacén. Tal vez haya en Buenos Aires, pero tendrán que pedirlas por encomienda postal. Mi cuñada, la lechuza, tiene medias así. Pídanselas, y ella les va a dar las medias colorada, blancas y negras\".\n\nLos flamencos le dieron las gracias y se fueron volando a la cueva de la lechuza. Y le dijeron:\n-\"¡Buenas noches, lechuza! Venimos a pedirte las medias coloradas blancas y negras. Hoy es el gran baile de las víboras, y si nos ponemos esas medias, las víboras de coral se van a enamorar de nosotros\".\n\n-\"¡Con mucho gusto!\"- respondió la lechuza- \"Esperen un segundo y vuelvo en seguida\"."
+      },
+      {
+        "memberNum": 59,
+        "nombre": null,
+        "texto": "Y echando a volar, dejó solos a los flamencos; y al rato volvió con las medias. Pero no eran medias, sino cueros de víboras de coral, lindísimos cueros recién sacados a las víboras que la lechuza había cazado.\n\n-\"Aquí están las medias\"- les dijo la lechuza-. \"No se preocupen por nada, sino de una sola cosa: bailen toda la noche, bailen sin parar un momento, bailen de costado, de pico de cabeza, como ustedes quieran; pero no paren un momento, porque en vez de bailar, van entonces a llorar\".\n\nPero los flamencos, como son tan tontos, no comprendían bien qué peligro había para ellos en eso, y locos de alegría se pusieron los cueros de las víboras de coral como medias, metiendo las patas dentro de los cueros que eran como tubos. Y muy contentos se fueron volando al baile."
+      },
+      {
+        "memberNum": 60,
+        "nombre": null,
+        "texto": "Cuando vieron a los flamencos con sus hermosísimas medias, \ntodos le tuvieron envidia. Las víboras querían bailar con ellos únicamente, y como los flamencos no dejaban un momento de mover las patas, las víboras no podían ver bien de qué estaban hechas aquellas preciosas medias. Pero poco a poco, sin embargo, las víboras comenzaron a desconfiar. \nCuando los flamencos pasaban bailando al lado de ellas, se agachaban hasta el suelo para ver bien. Las víboras de coral, sobre todo, estaban muy inquietas. No apartaban la vista de las medias, y se agachaban también, tratando de tocar con la lengua las patas de los flamencos, porque la lengua de las víboras es como las manos de las personas. Pero los flamencos bailaban sin cesar, aunque estaban cansadísimos y ya no podían más.\nLas víboras de coral, que conocieron esto, pidieron en seguida a las ranas sus farolitos, que eran bichitos de luz, y esperaron todas juntas a que los flamencos se cayeran de cansados. Efectivamente, un minuto después, un flamenco, que ya no podía más, tropezó con el cigarro de un yacaré , se tambaleó y cayó de costado."
+      },
+      {
+        "memberNum": 61,
+        "nombre": null,
+        "texto": "En seguida las víboras de coral corrieron con sus farolitos, y alumbraron bien las patas de los flamencos. Y vieron qué eran aquellas medias, y lanzaron un silbido que se oyó desde la otra orilla del Paraná.\n\n-\"¡No son medias!\"- gritaron las víboras- \"¡Sabemos lo que es!¡Nos han engañado! ¡Los flamencos han matado a nuestras hermanas y se han puesto sus cueros como medias! ¡Las medias que tienen son de víboras de coral!\"\n\nAl oír esto, los flamencos, llenos de miedo porque estaban descubiertos, quisieron volar; pero estaban tan cansados que no pudieron levantar una sola ala. Entonces las víboras de coral se lanzaron sobre ellos, y enroscándose en sus patas les deshicieron a mordiscos las medias.\nLes arrancaban las medias a pedazos, enfurecidas, y les mordían también las patas, para que murieran."
+      },
+      {
+        "memberNum": 62,
+        "nombre": null,
+        "texto": "Los flamencos, locos de dolor, saltaban de un lado para otro sin que las víboras de coral se deseroscaran de sus patas. Hasta que al fin, viendo que ya no quedaba un pedazo de media, las víboras las dejaron libres, cansadas y arreglándose las gasas de sus trajes de baile.\nAdemás, las víboras de coral estaban seguras de que los flamencos iban a morir, porque la mitad, por lo menos, de las víboras de coral que los habían mordido eran venenosas.\nPero los flamencos no murieron. Corrieron a echarse al agua, sintiendo un grandísimo dolor. Gritaban de dolor, y sus patas, que eran balncas, estaban entonces coloradas por el veneno de las víboras. Pasaron días y días, y siempre sentían terrible ardor en las patas, y las tenían siempre de color de sangre, porque estaban envenenadas.\nHace de eso muchísimo tiempo. Y ahora todavía están los flamencos casi todo el día con sus patas coloradas metidas en el agua, tratando de calmar el ardor que sienten en ellas."
+      },
+      {
+        "memberNum": 63,
+        "nombre": null,
+        "texto": "A veces se apartan de la orilla, y dan algunas pasos por tierra, para ver cómo se hallan. Pero los dolores del veneno vuelven en seguida, y corren a meterse en el agua. A veces el ardor que sienten es tan grande, que encogen una pata y quedan así horas enteras, porque no pueden estirarla.\n\nEsta es la historia de los flamencos, que antes tenían las patas blancas y ahora las tienen coloradas. Todos los pescados saben por qué es, y se burlan de ellos. Pero los flamencos, mientras se curan en el agua, no pierden ocasión de vengarse, comiéndose a cuanto pescadito se acerca demasiado a burlarse de ellos."
+      },
+      {
+        "memberNum": 68,
+        "nombre": null,
+        "texto": "Sí"
+      },
+      {
+        "memberNum": 69,
+        "nombre": null,
+        "texto": "No"
+      },
+      {
+        "memberNum": 70,
+        "nombre": null,
+        "texto": "¿Quieres imprimir este cuento?"
+      }
+    ]
+  },
+  {
+    "id": "los_monos",
+    "carpeta": "Los monos",
+    "exe": "GORROS.EXE",
+    "titulo": "Los Monos",
+    "color": "Celeste",
+    "colorHex": "#48d9f0",
+    "peliculasDir": 1,
+    "totalSprites": 66,
+    "totalPantallas": 19,
+    "totalAudios": 1,
+    "totalTextos": 13,
+    "cluts": [
+      "8bpp:clut0",
+      "32bpp:clut0"
+    ],
+    "pantallas": [
+      {
+        "memberNum": 1,
+        "nombre": null,
+        "archivo": "pantallas/m001_484x360.png",
+        "ancho": 484,
+        "alto": 360
+      },
+      {
+        "memberNum": 2,
+        "nombre": null,
+        "archivo": "pantallas/m002_480x368.png",
+        "ancho": 480,
+        "alto": 368
+      },
+      {
+        "memberNum": 3,
+        "nombre": null,
+        "archivo": "pantallas/m003_479x364.png",
+        "ancho": 479,
+        "alto": 364
+      },
+      {
+        "memberNum": 4,
+        "nombre": null,
+        "archivo": "pantallas/m004_484x368.png",
+        "ancho": 484,
+        "alto": 368
+      },
+      {
+        "memberNum": 5,
+        "nombre": null,
+        "archivo": "pantallas/m005_511x358.png",
+        "ancho": 511,
+        "alto": 358
+      },
+      {
+        "memberNum": 6,
+        "nombre": null,
+        "archivo": "pantallas/m006_479x356.png",
+        "ancho": 479,
+        "alto": 356
+      },
+      {
+        "memberNum": 7,
+        "nombre": null,
+        "archivo": "pantallas/m007_488x362.png",
+        "ancho": 488,
+        "alto": 362
+      },
+      {
+        "memberNum": 8,
+        "nombre": null,
+        "archivo": "pantallas/m008_492x366.png",
+        "ancho": 492,
+        "alto": 366
+      },
+      {
+        "memberNum": 9,
+        "nombre": null,
+        "archivo": "pantallas/m009_485x336.png",
+        "ancho": 485,
+        "alto": 336
+      },
+      {
+        "memberNum": 10,
+        "nombre": null,
+        "archivo": "pantallas/m010_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 65,
+        "nombre": null,
+        "archivo": "pantallas/m065_472x318.png",
+        "ancho": 472,
+        "alto": 318
+      },
+      {
+        "memberNum": 67,
+        "nombre": null,
+        "archivo": "pantallas/m067_323x321.png",
+        "ancho": 323,
+        "alto": 321
+      },
+      {
+        "memberNum": 68,
+        "nombre": null,
+        "archivo": "pantallas/m068_335x329.png",
+        "ancho": 335,
+        "alto": 329
+      },
+      {
+        "memberNum": 69,
+        "nombre": null,
+        "archivo": "pantallas/m069_312x345.png",
+        "ancho": 312,
+        "alto": 345
+      },
+      {
+        "memberNum": 70,
+        "nombre": null,
+        "archivo": "pantallas/m070_341x274.png",
+        "ancho": 341,
+        "alto": 274
+      },
+      {
+        "memberNum": 72,
+        "nombre": null,
+        "archivo": "pantallas/m072_331x339.png",
+        "ancho": 331,
+        "alto": 339
+      },
+      {
+        "memberNum": 73,
+        "nombre": null,
+        "archivo": "pantallas/m073_358x312.png",
+        "ancho": 358,
+        "alto": 312
+      },
+      {
+        "memberNum": 74,
+        "nombre": null,
+        "archivo": "pantallas/m074_345x299.png",
+        "ancho": 345,
+        "alto": 299
+      },
+      {
+        "memberNum": 81,
+        "nombre": null,
+        "archivo": "pantallas/m081_523x406.png",
+        "ancho": 523,
+        "alto": 406
+      }
+    ],
+    "audios": [
+      {
+        "memberNum": 40,
+        "nombre": "click",
+        "archivo": "audio/m040_click.mp3"
+      }
+    ],
+    "textos": [
+      {
+        "memberNum": 18,
+        "nombre": null,
+        "texto": "Había una vez un comerciante que  vendía gorros. Encima de la cabeza se ponía un gorro café, que él usaba; encima del café se ponía los gorros amarillos, encima de éstos se ponía los azules, encima de los azules los verdes y sobre todos se ponía los rojos. Entonces se iba al pueblo y caminaba calle arriba, calle abajo, gritando: -Vendo gorros, a diez pesos los gorros."
+      },
+      {
+        "memberNum": 19,
+        "nombre": null,
+        "texto": "Un día nadie quería comprar gorros. Ni siquiera querían comprar un gorro rojo.  Bueno-pensó el comerciante-, estaría bueno que me tomara un descanso. Entonces se fue caminando hasta que salió del pueblo.\nAllí encontró un árbol; se acomodó allegado al tronco afirmando la cabeza con todos sus gorros y se quedó profundamente dormido."
+      },
+      {
+        "memberNum": 20,
+        "nombre": null,
+        "texto": "Durmió un largo rato, y cuando despertó lo primero que hizo fue tocar su cabeza a ver si estaban los gorros. Pero el único que pudo tocar fue el gorro café que él usaba. Entonces miró para el frente, miró a la derecha, pero tampoco vio nada."
+      },
+      {
+        "memberNum": 21,
+        "nombre": null,
+        "texto": "Entonces miró hacia arriba, a la copa del árbol.\n¿Y qué creen ustedes que vio?\nVio unos monos y cada uno tenía puesto un gorro. Unos se habían puesto los gorros amarillos, los otros los azules, otros los verdes y otros los rojos."
+      },
+      {
+        "memberNum": 22,
+        "nombre": null,
+        "texto": "-Oigan, monos -les dijo el comerciante, amenazándolos con el otro dedo-, devuélvanme mis gorros.  Pero lo único que hicieron los monos fue sacudir el dedo tal como lo hacía el comerciante y le contestaron:    -Tzs, tsz, tsz..."
+      },
+      {
+        "memberNum": 23,
+        "nombre": null,
+        "texto": "-Miren, monos- decía el comerciante, amenazándolos con el otro dedo-, devuélvanme mis gorros.\nPero los monos hicieron lo mismo con el otro dedo y le contestaron:\n-Tsz, tsz, tsz..."
+      },
+      {
+        "memberNum": 25,
+        "nombre": null,
+        "texto": "-Miren, monos -decía el comerciante, amenazándolos con la punta del pie-, devuélvanme mis gorros.\nPero los monos no hicieron otra cosa que amenazarlo con la punta del pie, diciendo:\nTsz, tsz, tsz...\n\n-Oigan, monos -le suplicó el comerciante, levantando el otro pie-, devuélvanme por favor mis gorros.\nPero los monos no hicieron otra cosa que levantar el otro pie y contestaron:\n-Tsz, tsz, tsz..."
+      },
+      {
+        "memberNum": 29,
+        "nombre": null,
+        "texto": "Entonces el comerciante se enojó tanto, que sacó su gorro café y ...\n\nlo tiró con rabia al suelo y...\n\ntodos los monos se sacaron los gorros y los tiraron al suelo..."
+      },
+      {
+        "memberNum": 34,
+        "nombre": null,
+        "texto": "Inmediatamente el comerciante recogió los gorros, encima de la cabeza se puso su gorro café, encima de éste los amarillos, después los azules, encima los verdes y sobre todos los rojos."
+      },
+      {
+        "memberNum": 35,
+        "nombre": null,
+        "texto": "Entonces se fue a la aldea, y anduvo calle arriba, calle abajo, gritando:\n- Vendo gorros, a diez pesos los gorros."
+      },
+      {
+        "memberNum": 75,
+        "nombre": null,
+        "texto": "No"
+      },
+      {
+        "memberNum": 76,
+        "nombre": null,
+        "texto": "Sí"
+      },
+      {
+        "memberNum": 77,
+        "nombre": null,
+        "texto": "¿Quieres imprimir este cuento?"
+      }
+    ]
+  },
+  {
+    "id": "medio_kilo_de_azucar",
+    "carpeta": "Medio kilo de azúcar",
+    "exe": "GMONO.EXE",
+    "titulo": "Medio Kilo de Azúcar",
+    "color": "Rojo",
+    "colorHex": "#d9534f",
+    "peliculasDir": 1,
+    "totalSprites": 68,
+    "totalPantallas": 8,
+    "totalAudios": 3,
+    "totalTextos": 40,
+    "cluts": [
+      "8bpp:clut0",
+      "32bpp:clut0"
+    ],
+    "pantallas": [
+      {
+        "memberNum": 1,
+        "nombre": null,
+        "archivo": "pantallas/m001_658x476.png",
+        "ancho": 658,
+        "alto": 476
+      },
+      {
+        "memberNum": 2,
+        "nombre": null,
+        "archivo": "pantallas/m002_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 3,
+        "nombre": null,
+        "archivo": "pantallas/m003_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 4,
+        "nombre": null,
+        "archivo": "pantallas/m004_403x381.png",
+        "ancho": 403,
+        "alto": 381
+      },
+      {
+        "memberNum": 5,
+        "nombre": null,
+        "archivo": "pantallas/m005_430x381.png",
+        "ancho": 430,
+        "alto": 381
+      },
+      {
+        "memberNum": 8,
+        "nombre": null,
+        "archivo": "pantallas/m008_306x245.png",
+        "ancho": 306,
+        "alto": 245
+      },
+      {
+        "memberNum": 9,
+        "nombre": null,
+        "archivo": "pantallas/m009_306x238.png",
+        "ancho": 306,
+        "alto": 238
+      },
+      {
+        "memberNum": 84,
+        "nombre": null,
+        "archivo": "pantallas/m084_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      }
+    ],
+    "audios": [
+      {
+        "memberNum": 7,
+        "nombre": "click",
+        "archivo": "audio/m007_click.mp3"
+      },
+      {
+        "memberNum": 60,
+        "nombre": "rana",
+        "archivo": "audio/m060_rana.mp3"
+      },
+      {
+        "memberNum": 86,
+        "nombre": "toc",
+        "archivo": "audio/m086_toc.mp3"
+      }
+    ],
+    "textos": [
+      {
+        "memberNum": 55,
+        "nombre": null,
+        "texto": "-\"¡Soy yo, Castorín! ¡Abrame!\""
+      },
+      {
+        "memberNum": 56,
+        "nombre": null,
+        "texto": "\"Vaya -pensó el \nGnomo Jeromo-\néste me viene \na devolver \nla harina.\""
+      },
+      {
+        "memberNum": 57,
+        "nombre": null,
+        "texto": "Fin"
+      },
+      {
+        "memberNum": 58,
+        "nombre": null,
+        "texto": "Pero Castorín le pidió \nun huevo, aunque \nfuese de paloma. \nSu madre estaba \nhaciendo un pastel...\n\n-\"Con que un pastel, ¿eh? \n¡Grrr!\""
+      },
+      {
+        "memberNum": 59,
+        "nombre": null,
+        "texto": "Y el enano egoísta cerró \nla puerta, le dio una vuelta a la llave, encendió su pipa y se puso a leer delante de la chimenea."
+      },
+      {
+        "memberNum": 61,
+        "nombre": null,
+        "texto": "El Gnomo Jeromo se \nllevó las manos al \ngorro verde y \npuntiagudo que \ntapaba el poco pelo \nque le quedaba. \n¡Nada menos que un kilo \nde harina! ¿Y cuándo se lo devolverían?"
+      },
+      {
+        "memberNum": 62,
+        "nombre": null,
+        "texto": "-\"Buenas tardes, mi querido vecino. \nVenía a pedirle un favor...\""
+      },
+      {
+        "memberNum": 63,
+        "nombre": null,
+        "texto": "Ahora era la \nfamilia de los \ncastores entera. \nVenían todos \njuntos a felicitarlo \npor su cumpleaños,"
+      },
+      {
+        "memberNum": 64,
+        "nombre": null,
+        "texto": "El Gnomo Jeromo \nfrunció el ceño. \nSiempre pidiéndole \nfavores a él, \ncon la fama de egoísta \nque tenía.\n¿Por qué no se aburrían? \nEl vivía tranquilamente \nen su Macetero \nGigante, sin pedir \nnunca nada a nadie."
+      },
+      {
+        "memberNum": 65,
+        "nombre": null,
+        "texto": "Castorín aseguró que \nenseguida, en \ncuanto mamá \nCastora fuese al \nmercado el jueves."
+      },
+      {
+        "memberNum": 66,
+        "nombre": null,
+        "texto": "De mala gana, \nel Gnomo Jeromo \nse metió en \nla cocina y salió \ncon el paquete, que era \nmás grande que él.\n\nCastorín se lo cargó\nen la espalda, apenas, \ny salió tambaleándose."
+      },
+      {
+        "memberNum": 67,
+        "nombre": null,
+        "texto": "... pero salió con \nun paquete de sal \ny se lo dio \na Castorín. \nPensó que los \ncastores no se darían \ncuenta y se les \nestropearía el pastel, \npor pedigüeños."
+      },
+      {
+        "memberNum": 68,
+        "nombre": null,
+        "texto": "Durante el verano \npreparaba sus \nprovisiones para \nel invierno, \ny durante el \ninvierno se las comía \ny nada más. \n¿Por qué no hacían lo mismo \ntodos sus vecinos, \nque siempre andaban \npidiéndole que un huevo, \nque un poquito de sal, \nque una taza de néctar, \nque un grano de pimienta?"
+      },
+      {
+        "memberNum": 69,
+        "nombre": null,
+        "texto": "-\"¡Grrr!\n¿Qué quieres ahora, pequeño?\"-gruño \nal ver que el más chiquitito de los castores seguía \nparado en la puerta."
+      },
+      {
+        "memberNum": 70,
+        "nombre": null,
+        "texto": "-\"Mamá está haciendo \nun pastel y dice que \nsi usted, que es \ntan bueno, me \npuede prestar un \nkilo de harina.\""
+      },
+      {
+        "memberNum": 71,
+        "nombre": null,
+        "texto": "Pero al poco \ntiempo \nvolvieron \na llamar.\n\n-\"¿Quién es?\""
+      },
+      {
+        "memberNum": 72,
+        "nombre": null,
+        "texto": "Por poco, en lugar \ndel huevo, le da \nun garrotazo. \nPero, entonces, \nacaso no podría \nrecuperar nunca el kilo de \nharina prestado."
+      },
+      {
+        "memberNum": 73,
+        "nombre": null,
+        "texto": "Y le dio el huevo... \npero de gorrión.\nCastorín a pesar \nde todo, \nse marchó tan contento."
+      },
+      {
+        "memberNum": 74,
+        "nombre": null,
+        "texto": "Y el Gnomo \nJeromo cerró \nla puerta, le dio \ndos vueltas a la \nllave, y se \npuso a leer."
+      },
+      {
+        "memberNum": 75,
+        "nombre": null,
+        "texto": "Al cabo de \nun rato \nvolvieron \na llamar."
+      },
+      {
+        "memberNum": 76,
+        "nombre": null,
+        "texto": "¡Era Castorín de nuevo! Ahora pedía una \ntacita de \nmermelada de frambuesa.\n\n-\"También para el pastelito, ¿verdad? ¡Grrr!\""
+      },
+      {
+        "memberNum": 77,
+        "nombre": null,
+        "texto": "...y el Gnomo \nJeromo tuvo \nque encerrarse \nen la cocina, \npara que Castorín \nno lo viera \nquitarse el gorro \ny morderlo de \nrabia.\nPero para \nrecuperar \nla harina y \nel huevo, no le \npodía pegar \nal pedigüeño..."
+      },
+      {
+        "memberNum": 78,
+        "nombre": null,
+        "texto": "Y Castorín se \nmarchó tan \ncontento. \nY el Gnomo \nJeromo cerró\nla puerta, \ndando tres \nvueltas a \nla llave. \nVolvió a \nencender \nsu pipa y\nse puso \na leer."
+      },
+      {
+        "memberNum": 79,
+        "nombre": null,
+        "texto": "Y al cabo de \nun instante, \nCastorín llamó \nuna última vez."
+      },
+      {
+        "memberNum": 80,
+        "nombre": null,
+        "texto": "Necesitaban, para el pastel...\n... ¡medio kilo de azúcar!"
+      },
+      {
+        "memberNum": 81,
+        "nombre": null,
+        "texto": "En el colmo de \nla desesperación, \nel Gnomo Jeromo \nentró en \nla cocina..."
+      },
+      {
+        "memberNum": 82,
+        "nombre": null,
+        "texto": "¡Y el Gnomo \nJeromo estaba leyendo, cuando llamaron a \nsu puerta \notra vez!"
+      },
+      {
+        "memberNum": 83,
+        "nombre": null,
+        "texto": "...y le prestó \nla tacita de \nmermelada sólo \nque en lugar de \nuna taza de desayuno \nfue una de las de café, \ny en vez de mermelada \nde frambuesa \nle pasó de ciruela, \npara que les cayera mal y \nse enfermaran."
+      },
+      {
+        "memberNum": 85,
+        "nombre": null,
+        "texto": "Cuento de Antonio Laiglesia, Español"
+      },
+      {
+        "memberNum": 87,
+        "nombre": null,
+        "texto": "...y a regalarle \n¡el pastel!\n\nTan impresionado \nquedó el Gnomo \nJeromo que al verlos, \nse desmayó..."
+      },
+      {
+        "memberNum": 92,
+        "nombre": null,
+        "texto": "MEDIO KILO DE AZUCAR\n\nCuento de Juan Antonio de Laiglesia, español\n\n\n\n-\"Buenas tardes, mi querido vecino. Venía a pedirle un favor...\"\n\nEl Gnomo Jeromo frunció el ceño. Siempre pidiéndole favores a él, con la fama de egoísta que tenía. ¿Por qué no se aburrían? El vivía tranquilamente en su Macetero Gigante, sin pedir nunca nada a nadie.\nDurante el verano preparaba sus provisiones para el invierno, y durante el invierno se las comía y nada más. ¿Por qué no hacían lo mismo todos sus vecinos, que siempre andaban pidiéndole que un huevo, que un poquito de sal, que una taza de néctar, que un grano de pimienta?"
+      },
+      {
+        "memberNum": 93,
+        "nombre": null,
+        "texto": "-\"¡Grrr! ¿Qué quieres ahora, pequeño?\"- gruñó al ver que el más chiquitito de los Castores seguía parado en la puerta.\n\n-\"Mamá está haciendo un pastel y dice que si usted, que es tan bueno, me puede prestar un kilo de harina.\"\n\nEl Gnomo Jeromo se llevó las manos al gorro verde y puntiagudo que tapaba el poco pelo que le quedaba. ¡Nada menos que un kilo de harina! ¿Y cuándo se lo devolverían?\n\nCastorín aseguró que enseguida, en cuanto mamá Castora fuese al mercado el jueves.\nDe mala gana, el Gnomo Jeromo se metió en la cocina y salió con el paquete, que era más grande que él. Castorín se lo cargó en la espalda, apenas, y salió tambaléandose.\nY el enano egoísta cerró la puerta, le dio una vuelta a la llave, encendió su pipa y se puso a leer delante de la chimenea. Pero al poco tiempo volvieron a llamar."
+      },
+      {
+        "memberNum": 94,
+        "nombre": null,
+        "texto": "¡Toc! ¡Toc!\n\n-\"¿Quién es?\"\n\n-\"¡Soy yo, Castorín! ¡Abrame!\"\n\n\"Vaya -pensó el Gnomo Jeromo- éste me viene a devolver la harina.\"\n\nPero Castorín le pidió un huevo, aunque fuese de paloma. Su madre estaba haciendo un pastel...\n\n-\"Con que un pastel, ¿eh? ¡Grrr!\"\n\nPor poco, en lugar del huevo, le da un garrotazo. Pero, entonces, acaso no podría recuperar nunca el kilo de harina prestado. Y le dio el huevo... pero de gorrión.\nCastorín a pesar de todo, se marchó tan contento. Y el Gnomo Jeromo cerró la puerta, le dio dos vueltas a la llave, y se puso a leer.\nAl cabo de un rato volvieron a llamar."
+      },
+      {
+        "memberNum": 95,
+        "nombre": null,
+        "texto": "¡Era Castorín de nuevo! Ahora pedía una tacita de mermelada de frambuesa.\n\n-\"También para el pastelito, ¿verdad? ¡Grrr!\"- y el Gnomo Jeromo tuvo que encerrarse en la cocina, para que Castorín no lo viera quitarse el gorro y morderlo de rabia.\nPero para recuperar la harina y el huevo, no le podía pegar al pedigúeño, y le prestó la tacita de mermelada, sólo que en lugar de una taza de desayuno fue una de las de café, y en vez de mermelada de frambuesa le pasó de ciruela, para que les cayera mal y se enfermaran.\nY Castorín se marchó tan contento. Y el Gnomo Jeromo cerró la puerta, dando tres vueltas a la llave. Volvió a encender su pipa y se puso a leer. Y al cabo de un instante, Castorín llamó una última vez. Necesitaban, para el pastel... ¡medio kilo de azúcar!"
+      },
+      {
+        "memberNum": 98,
+        "nombre": null,
+        "texto": "En el colmo de la desesperación, el Gnomo Jeromo entró en la cocina, pero salió con un paquete de sal y se lo dio a Castorín. Pensó que los Castores no se darían cuenta y se les estropearía el pastel, por pedigüeños.\n¡Y el Gnomo Jeromo estaba leyendo, cuando llamaron a su puerta otra vez!\nAhora era la familia de los castores entera. Venían todos juntos a fecilitarlo por su cumpleaños, y a regalarle... ¡el pastel!\nTan impresionado quedó el Gnomo Jeromo que al verlos, se desmayó..."
+      },
+      {
+        "memberNum": 101,
+        "nombre": null,
+        "texto": "SI"
+      },
+      {
+        "memberNum": 102,
+        "nombre": null,
+        "texto": "NO"
+      },
+      {
+        "memberNum": 103,
+        "nombre": null,
+        "texto": "¿Quieres imprimir este cuento?"
+      },
+      {
+        "memberNum": 110,
+        "nombre": null,
+        "texto": "Sí"
+      },
+      {
+        "memberNum": 111,
+        "nombre": null,
+        "texto": "No"
+      }
+    ]
+  },
+  {
+    "id": "una_trenza_tan_larga",
+    "carpeta": "Una trenza tan larga",
+    "exe": "TRENZA.EXE",
+    "titulo": "Una Trenza Tan Larga",
+    "color": "Naranjo",
+    "colorHex": "#f29a38",
+    "peliculasDir": 1,
+    "totalSprites": 20,
+    "totalPantallas": 12,
+    "totalAudios": 1,
+    "totalTextos": 19,
+    "cluts": [
+      "8bpp:clut0",
+      "32bpp:clut0"
+    ],
+    "pantallas": [
+      {
+        "memberNum": 1,
+        "nombre": null,
+        "archivo": "pantallas/m001_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 2,
+        "nombre": null,
+        "archivo": "pantallas/m002_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 4,
+        "nombre": null,
+        "archivo": "pantallas/m004_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 5,
+        "nombre": null,
+        "archivo": "pantallas/m005_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 6,
+        "nombre": null,
+        "archivo": "pantallas/m006_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 9,
+        "nombre": null,
+        "archivo": "pantallas/m009_553x388.png",
+        "ancho": 553,
+        "alto": 388
+      },
+      {
+        "memberNum": 14,
+        "nombre": null,
+        "archivo": "pantallas/m014_512x384.png",
+        "ancho": 512,
+        "alto": 384
+      },
+      {
+        "memberNum": 16,
+        "nombre": null,
+        "archivo": "pantallas/m016_348x383.png",
+        "ancho": 348,
+        "alto": 383
+      },
+      {
+        "memberNum": 17,
+        "nombre": null,
+        "archivo": "pantallas/m017_512x292.png",
+        "ancho": 512,
+        "alto": 292
+      },
+      {
+        "memberNum": 18,
+        "nombre": null,
+        "archivo": "pantallas/m018_512x292.png",
+        "ancho": 512,
+        "alto": 292
+      },
+      {
+        "memberNum": 19,
+        "nombre": null,
+        "archivo": "pantallas/m019_349x372.png",
+        "ancho": 349,
+        "alto": 372
+      },
+      {
+        "memberNum": 20,
+        "nombre": null,
+        "archivo": "pantallas/m020_310x384.png",
+        "ancho": 310,
+        "alto": 384
+      }
+    ],
+    "audios": [
+      {
+        "memberNum": 7,
+        "nombre": "click",
+        "archivo": "audio/m007_click.mp3"
+      }
+    ],
+    "textos": [
+      {
+        "memberNum": 24,
+        "nombre": null,
+        "texto": "Argentina"
+      },
+      {
+        "memberNum": 25,
+        "nombre": null,
+        "texto": "A Margarita nunca le habían \ncortado el pelo, ni siquiera se \nlo habían recortado, porque \nella no quería. Por eso lo tenía \nlargo, larguísimo. \nSu trenza negra, estirada \nalcanzaba a cubrir una cuadra.\nCuando Margarita dormía, \nsu trenza se estiraba por \nel dormitorio, doblaba por \nel living, seguía por el \nbalcón y, -desde el \ntercer piso de la casa- \ncaía hacia la calle, \nsaliendo por la ventana \nque dejaban abierta \na propósito."
+      },
+      {
+        "memberNum": 26,
+        "nombre": null,
+        "texto": "Para peinarse viajaba una vez por semana al campo, con su mamá, su papá, su abuela y sus dos hermanas mayores. Allá, sobre el ancho verde, la destrenzaban. Luego, se turnaban para cepillarla, así no se cansaban.\nUna vez, en plena labor de cepillado, los sorprendió un viento fuerte."
+      },
+      {
+        "memberNum": 27,
+        "nombre": null,
+        "texto": "El pelo de Margarita se levantó entonces, abriéndose como un abanico\n\n-\"¡Una nube negra!\"- gritaron los campesinos.- \"¡Tormenta!\"-mientras pájaros, matapiojos, mariposas y saltamontes se quedaban enredados.\n\n-\"¡Deberemos cortarle el pelo!\"- \nchillaban el papá, la mamá y la abuela.\n\n-\"¡Bien corto!\"- agregaban\nlas hermanas."
+      },
+      {
+        "memberNum": 28,
+        "nombre": null,
+        "texto": "El problema más grande se presentó la mañana que Margarita debía ir a la escuela, por primera vez. \nLa mamá trató de buscar una \nsolución que no fuera\n cortarle el pelo:\n\n-\"Te recogeré la trenza alrededor \nde la cabeza como si fuera \nun carrete de hilo, \nMargarita...\"-le dijo .\n\n-\"¡Manos a la obra!\"- se \nescuchó a la abuela. \n\nY tomando varios \nmetros de trenza cada una, \nempezaron a girar \nalrededor de la cabeza \nde Margarita hasta \nformar un enorme \ncarrete sobre su cabeza."
+      },
+      {
+        "memberNum": 29,
+        "nombre": null,
+        "texto": "¡Ay! Era tan pesado que Margarita \nno pudo moverse... \n¡Ay! Era tan alto que Margarita \nno podía salir de la casa...\n¡Llegaba hasta el techo!\nEntonces, Margarita tuvo \nuna buena idea: \nllamó a todos sus amigos \npor teléfono y esperó a que \nllegaran a buscarla.\nMientras tanto, su mamá, \nsu abuela y sus hermanas \ntrabajaban deshaciendo \nel carrete.\nEn media hora la \ntrenza negra ya \nestaba en libertad."
+      },
+      {
+        "memberNum": 30,
+        "nombre": null,
+        "texto": "Al rato, Margarita salió a la calle, bajando por la escalera los tres pisos de su casa, seguida por su trenza. Sus amigos ya la estaban esperando, todos con sus uniformes de colegio.\nMargarita se subió en su \nbicicleta rumbo a la escuela...\nY hacia allá fue, con \nsus amigos en hilera \ncargando la trenza \ntras ella:"
+      },
+      {
+        "memberNum": 31,
+        "nombre": null,
+        "texto": "Sebastián la seguía en triciclo. Carlitos en skate. Gustavo en bicicleta. Pilar en monopatín. Agustín en un autito. Matías corriendo. Sonia en carrito, empujada por Darío y \nHernán, y finalmente, \nCristina, en patines, sujetándose del \ngran moño floreado y dejándose arrastrar \npor los demás."
+      },
+      {
+        "memberNum": 32,
+        "nombre": null,
+        "texto": "¡Cómo se divirtieron en la escuela! Cada recreo, la trenza de Margarita servía para saltar la cuerda, para enrollarse en caracol, para hacer dibujos en el suelo...¡y hasta para colgar un ratito al sol la ropa recién lavada de la portera!\nAsí, sucedió por mucho tiempo...Ah...¿Ustedes creen que Margarita se cortó su pelo?"
+      },
+      {
+        "memberNum": 33,
+        "nombre": null,
+        "texto": "No, no y mil veces no. \nNi siquiera se lo ha recortado.\nSu trenza negra cubre ahora dos cuadras y sigue siendo, \na veces, una nube oscura, un pedazo de noche...\no simplemente una trenza, una trenza tan larga..."
+      },
+      {
+        "memberNum": 34,
+        "nombre": null,
+        "texto": "FIN"
+      },
+      {
+        "memberNum": 35,
+        "nombre": null,
+        "texto": "FIN"
+      },
+      {
+        "memberNum": 36,
+        "nombre": null,
+        "texto": "UNA TRENZA TAN LARGA\nCuento de Elsa Isabel Bornemann, Argentina\n\n\nA Margarita nunca le habían cortado el pelo, ni siquiera se lo habían recortado, porque ella no quería. Por eso lo tenía largo, larguísimo. \nSu trenza negra, estirada alcanzaba a cubrir una cuadra.\nCuando Margarita dormía, su trenza se estiraba por el dormitorio, doblaba por el living, seguía por el balcón y, -desde el tercer piso de la casa- caía hacia la calle, saliendo por la ventana que dejaban abierta a propósito.\nPara peinarse viajaba una vez por semana al campo, con su mamá, su papá, su abuela y sus dos hermanas mayores. Allá, sobre el ancho verde, la destrenzaban. Luego, se turnaban para cepillarla, así no se cansaban.\nUna vez, en plena labor de cepillado, los sorprendió un viento fuerte.\nEl pelo de Margarita se levantó entonces, abriéndose como un abanico.\n\n-\"¡Una nube negra!\"- gritaron los campesinos.\n- \"¡Tormenta!\"-mientras pájaros, matapiojos, mariposas y saltamontes se quedaban enredados."
+      },
+      {
+        "memberNum": 37,
+        "nombre": null,
+        "texto": "-\"¡Deberemos cortarle el pelo!\"- chillaban el papá, la mamá y la abuela.\n\n-\"¡Bien corto!\"- agregaban las hermanas.\n\nEl problema más grande se presentó la mañana que Margarita debía ir a la escuela, por primera vez. La mamá trató de buscar una solución que no fuera cortarle el pelo:\n\n-\"Te recogeré la trenza alrededor de la cabeza como si fuera un carrete de hilo, Margarita...\"-le dijo .\n\n-\"¡Manos a la obra!\"-se escuchó a la abuela. \n\nY tomando varios metros de trenza cada una, empezaron a girar alrededor de la cabeza de Margarita hasta formar un enorme \ncarrete sobre su cabeza.\n¡Ay! Era tan pesado que Margarita no pudo moverse... \n¡Ay! Era tan alto que Margarita no podía salir de la casa...\n¡Llegaba hasta el techo! \nEntonces, Margarita tuvo una buena idea: llamó a todos sus amigos por teléfono y esperó a que llegaran a buscarla."
+      },
+      {
+        "memberNum": 38,
+        "nombre": null,
+        "texto": "Mientras tanto, su mamá, su abuela y sus hermanas \ntrabajaban deshaciendo el carrete.\nEn media hora la trenza negra ya estaba en libertad.\nAl rato, Margarita salió a la calle, bajando por la escalera los tres pisos de su casa, seguida por su trenza. Sus amigos ya la estaban esperando, todos con sus uniformes de colegio.\nMargarita se subió en su bicicleta rumbo a la escuela...\nY hacia allá fue, con sus amigos en hilera cargando la trenza tras ella: Sebastián la seguía en triciclo. Carlitos en skate. Gustavo en bicicleta. Pilar en monopatín. Agustín en un autito. Matías corriendo. Sonia en carrito, empujada por Darío y Hernán, y finalmente, Cristina, en patines, sujetándose del gran moño floreado y dejándose arrastrar por los demás.\n¡Cómo se divirtieron en la escuela! Cada recreo, la trenza de Margarita servía para saltar la cuerda, para enrollarse en caracol, para hacer dibujos en el suelo...¡y hasta para colgar un ratito al sol la ropa recién lavada de la portera!"
+      },
+      {
+        "memberNum": 39,
+        "nombre": null,
+        "texto": "Así, sucedió por mucho tiempo...Ah...¿Ustedes creen que Margarita se cortó su pelo?\nNo, no y mil veces no. \nNi siquiera se lo ha recortado.\nSu trenza negra cubre ahora dos cuadras y sigue siendo, \na veces, una nube oscura, un pedazo de noche...\no simplemente una trenza, una trenza tan larga..."
+      },
+      {
+        "memberNum": 45,
+        "nombre": null,
+        "texto": "Sí"
+      },
+      {
+        "memberNum": 46,
+        "nombre": null,
+        "texto": "No"
+      },
+      {
+        "memberNum": 47,
+        "nombre": null,
+        "texto": "¿Quieres imprimir este cuento?"
+      }
+    ]
+  }
+]

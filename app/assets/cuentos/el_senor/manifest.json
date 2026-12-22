@@ -1,0 +1,212 @@
+{
+  "id": "el_senor",
+  "codigo": "PALABRAS.EXE",
+  "titulo": "El Señor de Señores",
+  "color": "Amarillo",
+  "colorHex": "#f5e13b",
+  "totalPantallas": 8,
+  "totalAudios": 2,
+  "totalTextos": 24,
+  "pantallas": [
+    {
+      "memberNum": 1,
+      "nombre": null,
+      "ancho": 512,
+      "alto": 384,
+      "ruta": "assets/cuentos/el_senor/pantallas/m001_512x384.png"
+    },
+    {
+      "memberNum": 2,
+      "nombre": null,
+      "ancho": 361,
+      "alto": 336,
+      "ruta": "assets/cuentos/el_senor/pantallas/m002_361x336.png"
+    },
+    {
+      "memberNum": 3,
+      "nombre": null,
+      "ancho": 490,
+      "alto": 370,
+      "ruta": "assets/cuentos/el_senor/pantallas/m003_490x370.png"
+    },
+    {
+      "memberNum": 4,
+      "nombre": null,
+      "ancho": 361,
+      "alto": 384,
+      "ruta": "assets/cuentos/el_senor/pantallas/m004_361x384.png"
+    },
+    {
+      "memberNum": 10,
+      "nombre": null,
+      "ancho": 371,
+      "alto": 335,
+      "ruta": "assets/cuentos/el_senor/pantallas/m010_371x335.png"
+    },
+    {
+      "memberNum": 11,
+      "nombre": null,
+      "ancho": 371,
+      "alto": 335,
+      "ruta": "assets/cuentos/el_senor/pantallas/m011_371x335.png"
+    },
+    {
+      "memberNum": 42,
+      "nombre": null,
+      "ancho": 411,
+      "alto": 391,
+      "ruta": "assets/cuentos/el_senor/pantallas/m042_411x391.png"
+    },
+    {
+      "memberNum": 77,
+      "nombre": null,
+      "ancho": 535,
+      "alto": 392,
+      "ruta": "assets/cuentos/el_senor/pantallas/m077_535x392.png"
+    }
+  ],
+  "audios": [
+    {
+      "memberNum": 48,
+      "nombre": "click",
+      "ruta": "assets/cuentos/el_senor/audio/m048_click.mp3"
+    },
+    {
+      "memberNum": 54,
+      "nombre": "rana",
+      "ruta": "assets/cuentos/el_senor/audio/m054_rana.mp3"
+    }
+  ],
+  "textos": [
+    {
+      "memberNum": 14,
+      "nombre": null,
+      "texto": "Cuento popular Inglés"
+    },
+    {
+      "memberNum": 15,
+      "nombre": null,
+      "texto": "Había una vez una niña que fue a trabajar de mucama \na la casa de un señor muy cómico. \nApenas había llegado, el viejo le dijo:\n\n- \"Tengo que enseñarte algo.\" \n\nElla le preguntó: \n\n- \"¿A barrer?, ¿a lavar?, \n¿a preparar la comida?\" - y, orgullosa le aseguró - \"No hace falta.\""
+    },
+    {
+      "memberNum": 16,
+      "nombre": null,
+      "texto": "Sonriendo, el viejo le dijo entonces:\n\n- \"Lo que tienes que \naprender son los \nnombres de las \ncosas de mi casa \nporque yo les puse \nnombre a todas. \nAh, también a mí. \nPor ejemplo, \n¿cómo vas a llamarme?\""
+    },
+    {
+      "memberNum": 17,
+      "nombre": null,
+      "texto": "- \"Caballero, jefe, patrón o como usted quiera\" - le contestó la niña.\n\n- \"Ajá, pero no. \nDebes llamarme señor \nde todos los señores\"."
+    },
+    {
+      "memberNum": 18,
+      "nombre": null,
+      "texto": "-\"¿Y que nombre le das a esto?\" - dijo él señalando sus pantalones.\n\n- \"Pantalones\n... o como a usted le guste\".\n\n- \"Los debes llamar \ntiribundios y floripondios.\""
+    },
+    {
+      "memberNum": 19,
+      "nombre": null,
+      "texto": "-\"¿Y qué nombre le das a eso?\" -agregó, mostrando su cama.\n\n- \"Cama o lecho o \ncomo a usted le guste...\"\n\n- \"No, eso es mi \nescaramujo.\""
+    },
+    {
+      "memberNum": 20,
+      "nombre": null,
+      "texto": "-\"¿Y cómo le dices a ella?\"- le dijo mostrándole la gata.\n\n- \"Gata o gatita  o como a usted le guste...\"\n\n- \"Tienes que llamarla Piringundina Carablanca.\""
+    },
+    {
+      "memberNum": 21,
+      "nombre": null,
+      "texto": "-\"¿Y qué es esto?\"- continuó señalando el agua.\n\n-\"Agua..o...humedad...o...\"\n\n- \"No, su nombre \nes acualorum.\""
+    },
+    {
+      "memberNum": 22,
+      "nombre": null,
+      "texto": "-\"¿Y cómo designarías a todo esto?\"- le preguntó, por último mostrando \ntoda la casa.\n\n- \"Este... bueno, le diría casa o cabaña o...\"\n\n- \"Le debes decir alta montaña chiribítica\"."
+    },
+    {
+      "memberNum": 23,
+      "nombre": null,
+      "texto": "-\"Y ahora, esto\"-indicando el \nfuego de la chimenea-\n\"¿cómo le llamarías?\"\n\n- \"Fuego o llama...\"\n\n- \"No, debes decirle \nfocalorum caliente.\""
+    },
+    {
+      "memberNum": 24,
+      "nombre": null,
+      "texto": "Esa misma noche, la mucama despertó a su patrón muy asustada y le dijo:\n\n- \"Señor de todos los señores, salga de su escaramujo \ny póngase sus tiribundios \ny floripondios, porque \na Piringundina Carablanca \nse le ha prendido la \npunta de la cola en \nel focalorum y a \nmenos que usted \nle eche un poco de \nacualorum, su Alta \nmontaña chiribítica se \nconvertirá en un gran \nfocalurum caliente.\""
+    },
+    {
+      "memberNum": 25,
+      "nombre": null,
+      "texto": "El viejo salió \ndisparado hacia \nla calle, gritando:\n\n- \"¡¡bomberos, \nsocorro, bomberos...!!\""
+    },
+    {
+      "memberNum": 26,
+      "nombre": null,
+      "texto": "El Señor de Todos los Señores\n(Cuento popular InglŽs)\n\nHabía una vez una niña que fue a trabajar de \nmucama a la casa de un señor muy cómico. \nApenas había llegado, el viejo le dijo:\n\n- \"Tengo que enseñarte algo.\" \n\nElla le preguntó: \n\n- \"¿A barrer?, ¿a lavar?, \n¿a preparar la comida?\" - y, orgullosa le aseguró - \n\"No hace falta.\""
+    },
+    {
+      "memberNum": 27,
+      "nombre": null,
+      "texto": "Sonriendo, el viejo le dijo entonces:\n\n- \"Lo que tienes que aprender son los nombres de las \ncosas de mi casa porque yo les puse nombre a todas. \nAh, también a mí. \nPor ejemplo, ¿cómo vas a llamarme?\"\n\n- \"Caballero, jefe, patrón o como usted quiera\" \n- le contestó la niña.\n\n- \"Ajá, pero no. Debes llamarme señor de todos los señores\".\n¿Y qué nombre le das a eso?\" -agregó, mostrando su cama.\n\n- \"Cama o lecho o como a usted le guste...\"\n\n- \"No, eso es mi escaramujo."
+    },
+    {
+      "memberNum": 28,
+      "nombre": null,
+      "texto": "¿Y que nombre le das a esto?\" - dijo él señalando\nsus pantalones.\n\n- \"Pantalones... o como a usted le guste\".\n\n- \"Los debes llamar tiribundios y floripondios. \n\n¿Y cómo le dices a ella?\"- le dijo mostrándole la gata.\n\n- \"Gata o gatita  o como a usted le guste...\"\n\n- \"Tienes que llamarla Piringundina Carablanca.\n\nY ahora, esto  -indicando el fuego de la chimenea-. \n¿Cómo le llamarías?\n\n- \"Fuego o llama...\"\n\n- \"No, debes decirle focalorum caliente."
+    },
+    {
+      "memberNum": 29,
+      "nombre": null,
+      "texto": "ÀY qué es esto?- continuó señalando el agua.\n\n-\"Agua..o...humedad...o...\"\n\n- \"No, su nombre es acualorum. \n\n¿Y cómo designarías a todo esto? -le preguntó, por último mostrando toda la casa.\n\n- \"Este... bueno, le diría casa o cabaña o...\"\n\n- \"Le debes decir alta montaña chiribítica\".\n\nEsa misma noche, la mucama despertó a su patrón \nmuy asustada y le dijo:\n\n- \"Señor de todos los señores, salga de su escaramujo y póngase sus tiribundos y floripondios, porque a Piringundina Carablanca se le ha prendido la punta de la cola en el focalorum y a menos que usted le eche un poco de acualorum, su Alta montaña chiribítica se convertirá en un gran focalurum caliente.\""
+    },
+    {
+      "memberNum": 30,
+      "nombre": null,
+      "texto": "Fin"
+    },
+    {
+      "memberNum": 31,
+      "nombre": null,
+      "texto": "Fin"
+    },
+    {
+      "memberNum": 41,
+      "nombre": null,
+      "texto": "El Señor de \nTodos los Señores"
+    },
+    {
+      "memberNum": 50,
+      "nombre": null,
+      "texto": "Sí"
+    },
+    {
+      "memberNum": 51,
+      "nombre": null,
+      "texto": "No"
+    },
+    {
+      "memberNum": 60,
+      "nombre": null,
+      "texto": "SI"
+    },
+    {
+      "memberNum": 61,
+      "nombre": null,
+      "texto": "NO"
+    },
+    {
+      "memberNum": 62,
+      "nombre": null,
+      "texto": "¿Quieres imprimir este cuento?"
+    }
+  ],
+  "imagenes": [
+    "assets/cuentos/el_senor/pantallas/m001_512x384.png",
+    "assets/cuentos/el_senor/pantallas/m002_361x336.png",
+    "assets/cuentos/el_senor/pantallas/m003_490x370.png",
+    "assets/cuentos/el_senor/pantallas/m004_361x384.png",
+    "assets/cuentos/el_senor/pantallas/m010_371x335.png",
+    "assets/cuentos/el_senor/pantallas/m011_371x335.png",
+    "assets/cuentos/el_senor/pantallas/m042_411x391.png",
+    "assets/cuentos/el_senor/pantallas/m077_535x392.png"
+  ]
+}

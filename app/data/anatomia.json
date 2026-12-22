@@ -1,0 +1,1712 @@
+{
+  "fuente": "Centro de Anatomía v2.1 (UFRO / Lazos)",
+  "generado": "2026-12-22T01:32:51.684Z",
+  "resumen": {
+    "videosDisponibles": 63,
+    "videosTotalOriginal": 63,
+    "videosFallidos": 0,
+    "entradasDiccionario": 83,
+    "letrasDiccionario": 21,
+    "parrafosActividades": 85,
+    "pantallasUi": 20,
+    "fotosOrganos": 32,
+    "audiosUi": 19
+  },
+  "ui": {
+    "pantallas": {
+      "fachada": "assets/centro_anatomia/ui/pantallas/portada_c0179_512x384.png",
+      "pasillo1": "assets/centro_anatomia/ui/pantallas/ent_soft_c0013_512x384.png",
+      "pasillo1Cerrado": "assets/centro_anatomia/ui/pantallas/ent_soft_c0583_513x385.png",
+      "pasillo2": "assets/centro_anatomia/ui/pantallas/ent_soft_c0592_512x385.png",
+      "consulta": "assets/centro_anatomia/ui/pantallas/ent_soft_c0491_512x384.png",
+      "biblioteca": "assets/centro_anatomia/ui/pantallas/ent_soft_c0175_512x384.png",
+      "rayosx": "assets/centro_anatomia/ui/pantallas/rayosx_c0232_512x384.png",
+      "rayosxApagado": "assets/centro_anatomia/ui/pantallas/rayosx_c0017_512x384.png",
+      "mapa": "assets/centro_anatomia/ui/pantallas/contenid_c1959_512x384.png",
+      "digestivo": "assets/centro_anatomia/ui/pantallas/contenid_c0149_512x384.png",
+      "urinario": "assets/centro_anatomia/ui/pantallas/contenid_c0901_512x384.png",
+      "respiratorio": "assets/centro_anatomia/ui/pantallas/contenid_c1297_512x384.png",
+      "circulatorio": "assets/centro_anatomia/ui/pantallas/contenid_c1705_512x384.png",
+      "cuerpo": "assets/centro_anatomia/ui/pantallas/contenid_c1034_512x384.png",
+      "puzzle": "assets/centro_anatomia/ui/pantallas/puzzle_c0020_512x384.png",
+      "puzzleWin": "assets/centro_anatomia/ui/pantallas/puzzle_c0037_512x384.png",
+      "scanner": "assets/centro_anatomia/ui/pantallas/colgado_c0200_512x384.png",
+      "sala1": "assets/centro_anatomia/ui/pantallas/memoria_c0279_512x384.png",
+      "memoria": "assets/centro_anatomia/ui/pantallas/memoria_c0303_512x384.png",
+      "dibuja": "assets/centro_anatomia/ui/pantallas/dibuja_c2016_512x384.png"
+    },
+    "audios": {
+      "puerta": "assets/centro_anatomia/ui/audio/ent_soft_c0434_puerta.mp3",
+      "ascensor": "assets/centro_anatomia/ui/audio/ent_soft_c0344_ascensor.mp3",
+      "maletin": "assets/centro_anatomia/ui/audio/ent_soft_c0159_powerbook.mp3",
+      "click": "assets/centro_anatomia/ui/audio/ent_soft_c0169_click.mp3",
+      "luz": "assets/centro_anatomia/ui/audio/rayosx_c0341_luz.mp3",
+      "felicita": "assets/centro_anatomia/ui/audio/rayosx_c0125_felicita.mp3",
+      "error": "assets/centro_anatomia/ui/audio/rayosx_c0106_error.mp3",
+      "pajaros": "assets/centro_anatomia/ui/audio/portada_c0123_pajaros.mp3",
+      "abrir": "assets/centro_anatomia/ui/audio/portada_c0216_abrir.mp3",
+      "puzzleBien": "assets/centro_anatomia/ui/audio/puzzle_c0110_bien.mp3",
+      "puzzleMuyBien": "assets/centro_anatomia/ui/audio/puzzle_c0193_muybien.mp3",
+      "puzzleBoing": "assets/centro_anatomia/ui/audio/puzzle_c0172_boing.mp3",
+      "puzzleFelicita": "assets/centro_anatomia/ui/audio/puzzle_c0980_felicita.mp3",
+      "tecla": "assets/centro_anatomia/ui/audio/colgado_c0871_tecla.mp3",
+      "colgadoError": "assets/centro_anatomia/ui/audio/colgado_c0971_error.mp3",
+      "colgadoFelicita": "assets/centro_anatomia/ui/audio/colgado_c0764_felicita.mp3",
+      "carta": "assets/centro_anatomia/ui/audio/memoria_c0671_Carta.mp3",
+      "cartaMatch": "assets/centro_anatomia/ui/audio/memoria_c0792_carta2.mp3",
+      "memoriaFelicita": "assets/centro_anatomia/ui/audio/memoria_c0839_felicita.mp3"
+    },
+    "fotos": [
+      {
+        "id": "digesti",
+        "archivo": "c0070_fotoDigesti_204x196.png",
+        "nombre": "Sistema Digestivo",
+        "sistema": "Digestivo",
+        "esSistema": true,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0070_fotoDigesti_204x196.png"
+      },
+      {
+        "id": "vejiga",
+        "archivo": "c0096_fotoVejiga_204x196.png",
+        "nombre": "Vejiga",
+        "sistema": "Urinario",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0096_fotoVejiga_204x196.png"
+      },
+      {
+        "id": "uretramas",
+        "archivo": "c0125_fotoUretraMas_204x196.png",
+        "nombre": "Uretra Masculina",
+        "sistema": "Urinario",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0125_fotoUretraMas_204x196.png"
+      },
+      {
+        "id": "uretrafem",
+        "archivo": "c0162_fotoUretraFem_204x196.png",
+        "nombre": "Uretra Femenina",
+        "sistema": "Urinario",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0162_fotoUretraFem_204x196.png"
+      },
+      {
+        "id": "corazon",
+        "archivo": "c0260_fotoCorazon_204x196.png",
+        "nombre": "Corazón",
+        "sistema": "Circulatorio",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0260_fotoCorazon_204x196.png"
+      },
+      {
+        "id": "estomago",
+        "archivo": "c0293_fotoEstomago_204x196.png",
+        "nombre": "Estómago",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0293_fotoEstomago_204x196.png"
+      },
+      {
+        "id": "higado",
+        "archivo": "c0556_fotoHigado_204x196.png",
+        "nombre": "Hígado",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0556_fotoHigado_204x196.png"
+      },
+      {
+        "id": "laringe",
+        "archivo": "c0562_fotoLaringe_204x196.png",
+        "nombre": "Laringe",
+        "sistema": "Respiratorio",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0562_fotoLaringe_204x196.png"
+      },
+      {
+        "id": "pulmones",
+        "archivo": "c0569_fotoPulmones_204x196.png",
+        "nombre": "Pulmones",
+        "sistema": "Respiratorio",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0569_fotoPulmones_204x196.png"
+      },
+      {
+        "id": "bronquios",
+        "archivo": "c0580_fotoBronquios_204x196.png",
+        "nombre": "Bronquios",
+        "sistema": "Respiratorio",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0580_fotoBronquios_204x196.png"
+      },
+      {
+        "id": "lengua",
+        "archivo": "c0778_fotoLengua_204x196.png",
+        "nombre": "Lengua",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0778_fotoLengua_204x196.png"
+      },
+      {
+        "id": "alveolo",
+        "archivo": "c0818_fotoAlveolo_204x196.png",
+        "nombre": "Alvéolo",
+        "sistema": "Respiratorio",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0818_fotoAlveolo_204x196.png"
+      },
+      {
+        "id": "sangre",
+        "archivo": "c0895_fotoSangre_204x196.png",
+        "nombre": "Sangre",
+        "sistema": "Circulatorio",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0895_fotoSangre_204x196.png"
+      },
+      {
+        "id": "faringe",
+        "archivo": "c0930_fotoFaringe_204x196.png",
+        "nombre": "Faringe",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0930_fotoFaringe_204x196.png"
+      },
+      {
+        "id": "dientes",
+        "archivo": "c0933_fotoDientes_204x196.png",
+        "nombre": "Dientes",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c0933_fotoDientes_204x196.png"
+      },
+      {
+        "id": "glandulas",
+        "archivo": "c1025_fotoGlandulas_204x196.png",
+        "nombre": "Glándulas Salivales",
+        "sistema": "General",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1025_fotoGlandulas_204x196.png"
+      },
+      {
+        "id": "grueso",
+        "archivo": "c1074_fotoGrueso_204x196.png",
+        "nombre": "Intestino Grueso",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1074_fotoGrueso_204x196.png"
+      },
+      {
+        "id": "paladar",
+        "archivo": "c1084_fotoPaladar_204x196.png",
+        "nombre": "Paladar",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1084_fotoPaladar_204x196.png"
+      },
+      {
+        "id": "esofago",
+        "archivo": "c1092_fotoEsofago_204x196.png",
+        "nombre": "Esófago",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1092_fotoEsofago_204x196.png"
+      },
+      {
+        "id": "urinario",
+        "archivo": "c1135_fotoUrinario_204x196.png",
+        "nombre": "Sistema Urinario",
+        "sistema": "Urinario",
+        "esSistema": true,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1135_fotoUrinario_204x196.png"
+      },
+      {
+        "id": "traquea",
+        "archivo": "c1154_fotoTraquea_204x196.png",
+        "nombre": "Tráquea",
+        "sistema": "Respiratorio",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1154_fotoTraquea_204x196.png"
+      },
+      {
+        "id": "ureteres",
+        "archivo": "c1206_fotoUreteres_204x196.png",
+        "nombre": "Uréteres",
+        "sistema": "Urinario",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1206_fotoUreteres_204x196.png"
+      },
+      {
+        "id": "urinario",
+        "archivo": "c1337_fotoUrinario_204x196.png",
+        "nombre": "Sistema Urinario",
+        "sistema": "Urinario",
+        "esSistema": true,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1337_fotoUrinario_204x196.png"
+      },
+      {
+        "id": "nariz",
+        "archivo": "c1395_fotoNariz_204x196.png",
+        "nombre": "Nariz",
+        "sistema": "Respiratorio",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1395_fotoNariz_204x196.png"
+      },
+      {
+        "id": "circula",
+        "archivo": "c1546_fotoCircula_204x196.png",
+        "nombre": "Sistema Circulatorio",
+        "sistema": "Circulatorio",
+        "esSistema": true,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1546_fotoCircula_204x196.png"
+      },
+      {
+        "id": "respira",
+        "archivo": "c1564_fotoRespira_204x196.png",
+        "nombre": "Sistema Respiratorio",
+        "sistema": "Respiratorio",
+        "esSistema": true,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1564_fotoRespira_204x196.png"
+      },
+      {
+        "id": "ri_ones",
+        "archivo": "c1577_fotoRi_ones_204x196.png",
+        "nombre": "Riñones",
+        "sistema": "General",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1577_fotoRi_ones_204x196.png"
+      },
+      {
+        "id": "nefron",
+        "archivo": "c1580_fotoNefron_204x196.png",
+        "nombre": "Nefrón",
+        "sistema": "Urinario",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1580_fotoNefron_204x196.png"
+      },
+      {
+        "id": "venas",
+        "archivo": "c1582_fotoVenas_204x196.png",
+        "nombre": "Venas",
+        "sistema": "Circulatorio",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1582_fotoVenas_204x196.png"
+      },
+      {
+        "id": "delgado",
+        "archivo": "c1607_fotoDelgado_204x196.png",
+        "nombre": "Intestino Delgado",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1607_fotoDelgado_204x196.png"
+      },
+      {
+        "id": "boca",
+        "archivo": "c1645_fotoBoca_204x196.png",
+        "nombre": "Boca",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1645_fotoBoca_204x196.png"
+      },
+      {
+        "id": "pancreas",
+        "archivo": "c1733_fotoPancreas_204x196.png",
+        "nombre": "Páncreas",
+        "sistema": "Digestivo",
+        "esSistema": false,
+        "ruta": "assets/centro_anatomia/ui/fotos/c1733_fotoPancreas_204x196.png"
+      }
+    ],
+    "stamps": [
+      {
+        "id": "dibuja_stamp_1",
+        "nombre": "Lámina 1",
+        "ruta": "assets/centro_anatomia/ui/stamps/c0959_Sprite35Nivel1_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_2",
+        "nombre": "Lámina 2",
+        "ruta": "assets/centro_anatomia/ui/stamps/c0965_Sprite36Nivel1_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_3",
+        "nombre": "Lámina 3",
+        "ruta": "assets/centro_anatomia/ui/stamps/c0979_Sprite37Nivel1_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_4",
+        "nombre": "Lámina 4",
+        "ruta": "assets/centro_anatomia/ui/stamps/c0989_Sprite38Nivel1_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_5",
+        "nombre": "Lámina 5",
+        "ruta": "assets/centro_anatomia/ui/stamps/c1005_Sprite35Nivel2_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_6",
+        "nombre": "Lámina 6",
+        "ruta": "assets/centro_anatomia/ui/stamps/c1025_Sprite36Nivel2_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_7",
+        "nombre": "Lámina 7",
+        "ruta": "assets/centro_anatomia/ui/stamps/c1030_Sprite37Nivel2_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_8",
+        "nombre": "Lámina 8",
+        "ruta": "assets/centro_anatomia/ui/stamps/c1047_Sprite35Nivel3_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_9",
+        "nombre": "Lámina 9",
+        "ruta": "assets/centro_anatomia/ui/stamps/c1064_Sprite37Nivel3_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_10",
+        "nombre": "Lámina 10",
+        "ruta": "assets/centro_anatomia/ui/stamps/c1080_Sprite35Nivel4_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_11",
+        "nombre": "Lámina 11",
+        "ruta": "assets/centro_anatomia/ui/stamps/c1093_Sprite36Nivel4_204x196.png"
+      },
+      {
+        "id": "dibuja_stamp_12",
+        "nombre": "Lámina 12",
+        "ruta": "assets/centro_anatomia/ui/stamps/c1105_Sprite37Nivel4_204x196.png"
+      }
+    ]
+  },
+  "sistemas": [
+    {
+      "nombre": "Sistema Circulatorio",
+      "organos": "Corazón, venas, arterias, sangre."
+    },
+    {
+      "nombre": "Sistema Urinario",
+      "organos": "Riñones, vejiga, uretra, nefrón, uréteres."
+    },
+    {
+      "nombre": "Sistema Digestivo",
+      "organos": "Boca, faringe, esófago, estómago, intestino delgado, intestino grueso, dientes, lengua, paladar, glándulas salivales, hígado, páncreas."
+    },
+    {
+      "nombre": "Sistema Respiratorio",
+      "organos": "Nariz, laringe, tráquea, bronquios, pulmones, alvéolos."
+    }
+  ],
+  "leeme": "Esta  ficha descriptiva de software educativo ha sido elaborada por el Centro de Recursos \npara Educación del Instituto de Informática Educativa de la Universidad de La Frontera - IX \nRegión.\n\nNombre:  CENTRO DE ANATOMIA\n------------\n\nVersión:  2.1\n------------\n\nProducción:  Lazos\n-----------------\n\nRequerimientos:\n------------------------\n(MACINTOSH compatible)  Procesador 68030/40 0 Power Pc, 8 Mb de RAM, lector de \nCD-ROM, tarjetas de sonido, parlantes, mouse, pantalla SVGA de 256 colores, S.O. Apple \nFinder versión 7.0 o superior y Sistema de video: QuickTime\n(IBM compatible) Procesador 386/33 o superior, 8 Mb de memoria RAM, lector de CD-\nROM, tarjeta de sonido, parlantes, mouse, pantalla SVGA de 256 colores, MS-DOS versión \n3.1 o posterior, Microsoft Windows versión 3.1 o superior y Sistema de video: QuickTime.\n\nImportante:\n-----------------------\nEste software corre sólo en un monitor configurado a 256 colores. \n\n\nCategorización:\n-------------------\nCiencias Naturales\n\nNivel Escolar:\n-------------------\n5º a 8º Básico.\n\nDescripción:\n-----------------\n\n  En el entorno de un edificio de dos pisos, llamado \"Centro de Anatomía\", el usuario puede \nrecorrer   diferentes salas para encontrar en cada una de ellas un juego interactivo para la \nejercitación de los contenidos tratados en el programa y un libro electrónico con información \nde tipo texto, dibujo, fotografía y animación, relativa a cuatro sistemas del cuerpo humano, \npudiendo recorrerla en forma lineal o interrelacionada por medio de hipertexto. \nIncluye un diccionario de ochenta palabras y la posibilidad de escoger entre anatomía \nfemenina o masculina para ver los diferentes órganos e imprimir tanto los textos como los \ndibujos y fotografías. \n\n    Las acciones requeridas al usuario consisten  en clickear elementos sensibles en la pantalla, \ntales como puertas, botones y arrastrar objetos.\n\n    Los juegos son:\n    - Adivinar el nombre de un órgano cuya imagen está oculta. Para ello el usuario cuenta \ncon tres pistas y cinco oportunidades de errar una letra.\n    - Juego de inclusión o selección que consiste en  decidir a partir de un dibujo o foto de un \nórgano, el sistema al cual éste pertenece.\n    - Puzzle: Consiste en armar un rompecabezas de dieciseis piezas de un órgano que se \npresenta en forma de cuadros o piezas en desorden.\n    - Memoria: El usuario debe formar parejas de naipes de acuerdo a diferentes criterios \nrelacionados con órganos del cuerpo humano. Ofrece tres modalidades de juego y cinco \nniveles de dificultad.\n\n    El programa también ofrece un dibujador simple que permite crear dibujos originales o \nemplear un set de treinta dibujos de órganos. \n    Ocho actividades para realizar a partir del software.\n    Se proponen actividades estructuradas de manera lúdica para ser trabajadas fuera del \ncomputador.\n\nObjetivos\n-----------------\nOfrecer un material de apoyo  a la enseñanza de cuatro sistemas del cuerpo humano, con \nreferencia a sus principales órganos, sus funciones e interrelaciones, a través de información \ny juegos interactivos.\n\nObjetivos y Contenidos Curriculares\n------------------------------------------------------\n- Identificar los componentes del sistema digestivo y describir relaciones entre alimentación y \nnutrición y el papel que desempeñan ambas en el crecimiento, la salud humana y la calidad \nde vida.\n    - Analizar los procesos de la respiración y circulación y representar esquemáticamente los \nsistemas y aparatos correspondientes.\n\nSistema Circulatorio: Corazón, venas, arterias, sangre.\nSistema Urinario: Riñones, vejiga, uretra, nefrón, uréteres.\nSistema Digestivo: Boca, faringe, esófago, estómago, intestino delgado, intestino grueso, \ndientes, lengua, paladar, glándulas salivales, hígado, páncreas.\nSistema Respiratorio: Nariz, laringe, tráquea, bronquios, pulmones, alvéolos.\n\nError\n----------------\n- Cuando se utilizan durante largo tiempo las herramientas del módulo para repintar figuras, \nse selecciona toda la pantalla o se presenta un error de programa, el cual obliga a salir de la \naplicación.",
+  "actividades": [
+    "Actividad 1: Crea tus Tarjetas",
+    "En esta actividad se te entrega una breve descripción de órganos de los sistemas Circulatorio, Digestivo, Respiratorio y Urinario de tu cuerpo.",
+    "¡ Ahora puedes crear tus propias láminas explicativas de cada uno !",
+    "- Imprime las definiciones de los órganos (usa el botón para imprimir).",
+    "- Imprime los dibujos de estos órganos usando el dibujador del consultorio.",
+    "- Recorta la hoja con los dibujos impresos, de un tamaño aproximado de 14 cm. x 22 cm.",
+    "- Recorta las definiciones y pégalas bajo el dibujo impreso.",
+    "- Sobre una cartulina pega todo lo anterior.",
+    "- Pinta los dibujos según los colores que corresponda.",
+    "• Hojas para imprimir • Pegamento • Tijeras • Cartulina • Lápices de colores.",
+    "Actividad 2: Pintemos",
+    "Pinta las siluetas del cuerpo humano que contienen los dibujos de cada uno de los sistemas.",
+    "- Imprime las siluetas de los sistemas (usa el botón para imprimir).",
+    "- Pinta los dibujos impresos según el color que corresponda, en relación a los presentados en el libro electrónico.",
+    "• Hojas para imprimir • Lápices de colores.",
+    "Actividad 3: Relaciona las Figuras",
+    "¡Ahora tendrás qué saber a que sistema pertenece cada órgano! Haz una línea uniendo los nombres de los sistemas con los dibujos de los órganos.",
+    "- Lee los contenidos del libro electrónico (¡ sólo si no te lo sabes !).",
+    "- Imprime las hojas de la actividad (usa el botón para imprimir).",
+    "- Recorta y une en una cartulina las dos hojas impresas.",
+    "- Relaciona las columnas A y B según corresponda.",
+    "- En la linea que aparece junto cada órgano, escribe el nombre que le corresponda.",
+    "• Hojas para imprimir.",
+    "Actividad 4: Historietas y Cuentos",
+    "Junto a tus amigos y amigas inventa una historieta sobre el funcionamiento de uno de los cuatro sistemas del cuerpo humano. Acuérdate de que en cada momento están pasando muchas cosas dentro de tu cuerpo (Si no lo crees, escucha tu corazón que late y late, y no se cansa nunca).",
+    "Ejemplo: Historia: \"¡La sangre está en aprietos!\"",
+    "Glóbulos rojos: “Los transportistas rojos”",
+    "Glóbulos blancos: “Los luchadores”",
+    "Bacterias o virus: “ Los intrusos”",
+    "Plaquetas: “Las brigadas”.",
+    "- Lee los contenidos del programa.",
+    "- Revisa el ejemplo dado.",
+    "- Comenta con tus amigos.",
+    "- Piensa en una historieta.",
+    "- Inventa personajes.",
+    "- Escribe la historieta, dibujando y pintando sus personajes.",
+    "- Dibuja en una cartulina la tapa para tu historieta.",
+    "- Arma tu historieta.",
+    "• Papel para escribir • Lápices de colores • Cartulina • Tijeras • Pegamento.",
+    "Actividad 5: Jugando a ser Escritor",
+    "En el computador crea comparaciones en base a los contenidos del programa \"Centro de Anatomía\".",
+    "- Inventa comparaciones.",
+    "- Escríbelas en el computador.",
+    "- Ilustra las comparaciones inventadas.",
+    "Tus caninos son como dos cuchillos afilados.",
+    "• Papel para imprimir • Lápices de colores.",
+    "Actividad 6: Sopa de Letras",
+    "En esta actividad tienes la posibilidad de jugar a las sopas de letras, tu tarea es encontrar las palabras escondidas. Estas se ubican en sentido vertical, horizontal, diagonal, de abajo hacia arriba, etc.",
+    "- Imprime las sopas de letras (Usa el botón para imprimir)",
+    "- Ahora, encierra las palabras que descubras.",
+    "• Hojas para imprimir • Lápices.",
+    "Actividad 7: Crucigrama",
+    "Los crucigramas que se presentan a continuación, hacen alusión a palabras que tienen relación con contenidos del programa \"Centro de Anatomía\".",
+    "- Imprime los crucigramas y sus reglas (Usa el botón para imprimir).",
+    "- Lee atentamente las afirmaciones de cada crucigrama.",
+    "- Para completarlos, ubica las palabras en el número que corresponda.",
+    "Actividad 8: Ludoanatomía",
+    "En esta actividad podrán jugar con un ludo especial, orientado a conocimientos del Cuerpo Humano, la idea es que ustedes mismos construyan el ludo para luego jugar.",
+    "En el juego a medida que se avanza se van dando respuestas a un set de preguntas planteadas. Se puede jugar con un número no mayor a seis participantes.",
+    "Instrucciones Generales:",
+    "- Imprime las cuatro partes del tablero de juego y el total de fichas de preguntas y respuestas. (Usa el botón para imprimir)",
+    "- Pega en una cartulina gruesa o cartón las cuatro partes que componen el tablero.",
+    "- Recorta y pega las tarjetas de tal manera que te quede la pregunta a un lado y la respuesta al reverso.",
+    "- Pinta el tablero con los colores que más te gusten y ... ¡ A jugar !",
+    "Instrucciones del juego:",
+    "- Los participantes se ubican alrededor del tablero, al lado del cual se colocan los dos grupos de tarjetas de preguntas.",
+    "- Se rifa quién inicia el juego: cada participante tirará el dado y quien tenga más puntos comienza. Luego se sigue hacia la izquierda.",
+    "- Cada participante coloca en el punto de salida un objeto que lo identifique, como podría ser un botón, una moneda, etc.",
+    "- Al jugador que le corresponde el primer turno, inicia tirando el dado. Si por ejemplo, le sale avanza cinco casillas, al llegar a la casilla se sacará una tarjeta que contiene una pregunta. El jugador la debe leer en voz alta y luego responderla correctamente, en caso de no hacerlo, debe retroceder a la casilla de origen.",
+    "- Luego debe jugar el participante del lado y así sucesivamente.",
+    "- Un jugador puede caer en una casilla que diga pierde un tiro o en una casilla que dice retrocede tres casillas. Cada jugador debe acatar esa orden y debe leer y contestar la pregunta correspondiente.",
+    "- El ganador es quien llega primero al punto de meta.",
+    "- El juego se termina cuando todos los jugadores lleguen al punto de meta.",
+    "- Si un jugador se encuentra por ejemplo a tres casillas de la meta y en su turno saca la cantidad de cinco en el dado, deberá contar tres a esa casilla y devolverse dos, o sea quedará a dos casillas de finalizar el juego. Para llegar a la meta se debe sacar la cantidad justa que se necesita.",
+    "• Papel para imprimir las tarjetas • Tijeras • Pegamento • Lápices de colores • Dados.",
+    "Invitamos a nuestros usuarios (Padres e hijos) a compartir sus experiencias",
+    "con este software educativo escribiendo a : info@lazos.cl.",
+    "EDUCACION EN ACCION",
+    "http://www.lazos.cl • info@lazos.cl • Montevideo 0830",
+    "T/Fax: (56-45) 250759 • Temuco • IX Región • CHILE",
+    "Utilice Word 6.0c para adjuntar",
+    "'»œSj©÷'jfjjfî¬jîff<<≠Ùf",
+    "˘æí∆ˇ‚‚øh,S@Ull∂mˇñ∆∆{©›ñ≠j˙f",
+    "Fuente de p·rrafo predeter.",
+    "Enlaces7C:\\Soft-Dirr4\\Anat(HD)\\Centro de AnatomÌa\\Actividad.docˇ@Epson Stylus 800 ESC/P 2"
+  ],
+  "diccionario": {
+    "letrasDisponibles": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V"
+    ],
+    "indiceOriginal": [
+      "@a,dic_tabA.txt",
+      "@b,dic_tabB.txt",
+      "@c,dic_tabC.txt",
+      "@d,dic_tabD.txt",
+      "@e,dic_tabE.txt",
+      "@f,dic_tabF.txt",
+      "@g,dic_tabG.txt",
+      "@h,dic_tabH.txt",
+      "@i,dic_tabI.txt",
+      "@j,dic_tabJ.txt",
+      "@k,dic_tabK.txt",
+      "@l,dic_tabL.txt",
+      "@m,dic_tabM.txt",
+      "@n,dic_tabN.txt",
+      "@Ò,dic_tab—.txt",
+      "@o,dic_tabO.txt",
+      "@p,dic_tabP.txt",
+      "@q,dic_tabQ.txt",
+      "@r,dic_tabR.txt",
+      "@s,dic_tabS.txt",
+      "@t,dic_tabT.txt",
+      "@u,dic_tabU.txt",
+      "@v,dic_tabV.txt",
+      "@x,dic_tabX.txt",
+      "@y,dic_tabY.txt",
+      "@z,dic_tabZ.txt"
+    ],
+    "entradas": [
+      {
+        "id": "a_abdomen",
+        "letra": "A",
+        "termino": "Abdomen",
+        "terminoOriginal": "Abdomen",
+        "definicion": "es la mitad inferior del tronco del cuerpo humano, donde se encuentran la mayor parte de las vísceras de los aparatos digestivo y urinario.",
+        "archivoOrigen": "DIC_TABA.TXT"
+      },
+      {
+        "id": "a_abdominal",
+        "letra": "A",
+        "termino": "Abdominal",
+        "terminoOriginal": "Abdominal",
+        "definicion": "se refiere al abdomen.",
+        "archivoOrigen": "DIC_TABA.TXT"
+      },
+      {
+        "id": "a_acidourico",
+        "letra": "A",
+        "termino": "Acido Urico",
+        "terminoOriginal": "AcidoUrico",
+        "definicion": "es un desecho orgánico que se libera después de la utilización de substancias nutritivas como las proteínas.",
+        "archivoOrigen": "DIC_TABA.TXT"
+      },
+      {
+        "id": "a_anhidridocarbonico",
+        "letra": "A",
+        "termino": "Anhídrido Carbónico",
+        "terminoOriginal": "AnhídridoCarbónico",
+        "definicion": "es lo mismo que el dióxido de carbono.",
+        "archivoOrigen": "DIC_TABA.TXT"
+      },
+      {
+        "id": "a_ano",
+        "letra": "A",
+        "termino": "Ano",
+        "terminoOriginal": "Ano",
+        "definicion": "corresponde a la parte terminal del recto por donde se eliminan las heces fecales.",
+        "archivoOrigen": "DIC_TABA.TXT"
+      },
+      {
+        "id": "a_apendicevermiforme",
+        "letra": "A",
+        "termino": "Apéndice Vermiforme",
+        "terminoOriginal": "ApéndiceVermiforme",
+        "definicion": "es una especie de tripita de unos 9 cm. que está unida al ciego del intestino grueso y que no cumple ninguna función definida en el adulto.",
+        "archivoOrigen": "DIC_TABA.TXT"
+      },
+      {
+        "id": "a_arcosalveolares",
+        "letra": "A",
+        "termino": "Arcos Alveolares",
+        "terminoOriginal": "ArcosAlveolares",
+        "definicion": "están constituidos por el hueso donde se ubican los alvéolos de la maxila y de la mandíbula para la ubicación de los dientes.",
+        "archivoOrigen": "DIC_TABA.TXT"
+      },
+      {
+        "id": "a_arteriaaorta",
+        "letra": "A",
+        "termino": "Arteria Aorta",
+        "terminoOriginal": "ArteriaAorta",
+        "definicion": "es la gran arteria que saca la sangre del corazón, desde el ventrículo izquierdo, para distribuirla por todo el organismo.",
+        "archivoOrigen": "DIC_TABA.TXT"
+      },
+      {
+        "id": "a_arteriapulmonar",
+        "letra": "A",
+        "termino": "Arteria Pulmonar",
+        "terminoOriginal": "ArteriaPulmonar",
+        "definicion": "es la arteria que saca la sangre desde el ventrículo derecho del corazón en dirección a los pulmones , para ser enriquecida con oxígeno.",
+        "archivoOrigen": "DIC_TABA.TXT"
+      },
+      {
+        "id": "b_bacterias",
+        "letra": "B",
+        "termino": "Bacterias",
+        "terminoOriginal": "Bacterias",
+        "definicion": "organismos o seres muy pequeños , compuestos de una sola célula, y que son sólo visibles bajo un microscopio, que conviven con el ser humano , ya sea dentro o fuera del organismo. Existen bacterias buenas y malas para el hombre.",
+        "archivoOrigen": "DIC_TABB.TXT"
+      },
+      {
+        "id": "b_bilis",
+        "letra": "B",
+        "termino": "Bilis",
+        "terminoOriginal": "Bilis",
+        "definicion": "es una secreción del hígado de color oscuro (la hiel) destinada a ayudar a la digestión de las grasas en el intestino delgado.",
+        "archivoOrigen": "DIC_TABB.TXT"
+      },
+      {
+        "id": "b_boloalimenticio",
+        "letra": "B",
+        "termino": "Bolo Alimenticio",
+        "terminoOriginal": "BoloAlimenticio",
+        "definicion": "son los alimentos transformados en una masa blanda que baja por el esófago después de haber sido masticados en la cavidad oral.",
+        "archivoOrigen": "DIC_TABB.TXT"
+      },
+      {
+        "id": "c_canalanal",
+        "letra": "C",
+        "termino": "Canal Anal",
+        "terminoOriginal": "CanalAnal",
+        "definicion": "porción terminal del recto.",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_cartilago",
+        "letra": "C",
+        "termino": "Cartílago",
+        "terminoOriginal": "Cartílago",
+        "definicion": "es el tejido orgánico semirígido que se ubica en relación con las estructuras del esqueleto, es decir, junto a los huesos y articulaciones.",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_cavidadabdominal",
+        "letra": "C",
+        "termino": "Cavidad Abdominal",
+        "terminoOriginal": "CavidadAbdominal",
+        "definicion": "es la región del cuerpo que contiene los órganos del aparato digestivo y de otros sistemas orgánicos y que vulgarmente se conoce con el nombre de \"guata\".",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_cavidadpelvica",
+        "letra": "C",
+        "termino": "Cavidad Pélvica",
+        "terminoOriginal": "CavidadPélvica",
+        "definicion": "es una cavidad que se encuentra dentro de los huesos que constituyen la pelvis , estructura ósea que se ubica en la parte inferior del tronco del cuerpo humano .",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_celulas",
+        "letra": "C",
+        "termino": "Células",
+        "terminoOriginal": "Células",
+        "definicion": "son unidades microscópicas que constituyen los tejidos en un ser vivo.",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_coagulacion",
+        "letra": "C",
+        "termino": "Coagulación",
+        "terminoOriginal": "Coagulación",
+        "definicion": "es un proceso que compromete a las paredes de los vasos sanguíneos y a la sangre , y que tiene como producto final la formación de un tapón o coágulo de sangre .",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_coagulos",
+        "letra": "C",
+        "termino": "Coágulos",
+        "terminoOriginal": "Coágulos",
+        "definicion": "agrupación de los elementos de la sangre ,principalmente plaquetas, destinados impedir la salida de sangre desde un vaso sanguíneo roto.",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_columnavertebral",
+        "letra": "C",
+        "termino": "Columna Vertebral",
+        "terminoOriginal": "ColumnaVertebral",
+        "definicion": "corresponde al eje central del esqueleto humano y que está constituida por los huesos llamados vértebras.",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_columnadeaire",
+        "letra": "C",
+        "termino": "Columnade Aire",
+        "terminoOriginal": "ColumnadeAire",
+        "definicion": "es el aire que entra y sale de los pulmones y que viaja por las vías respiratorias.",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_conductos",
+        "letra": "C",
+        "termino": "Conductos",
+        "terminoOriginal": "Conductos",
+        "definicion": "son elementos semejantes a una delgada cañería, pero de paredes blandas, destinados a llevar líquidos u otras substancias dentro del cuerpo humano o de un animal.",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_craneo",
+        "letra": "C",
+        "termino": "Cráneo",
+        "terminoOriginal": "Cráneo",
+        "definicion": "es lo mismo que huesos de la cabeza.",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "c_cuerdasvocales",
+        "letra": "C",
+        "termino": "Cuerdas Vocales",
+        "terminoOriginal": "CuerdasVocales",
+        "definicion": "son 4 pliegues músculos-membranosos (dos superiores y dos inferiores) ubicados al interior de la laringe a través del cual pasa el aire que respiramos haciendo vibrar a las cuerdas vocales inferiores o verdaderas, para producir el ruido laríngeo que se transformará en las palabras o lenguaje articulado.",
+        "archivoOrigen": "DIC_TABC.TXT"
+      },
+      {
+        "id": "d_deglucion",
+        "letra": "D",
+        "termino": "Deglución",
+        "terminoOriginal": "Deglución",
+        "definicion": "corresponde a \"tragar\" y es la actividad muscular que se ejecuta entre el velo del paladar y la faringe a fin de que el bolo alimenticio baje hacia la faringe y el esófago.",
+        "archivoOrigen": "DIC_TABD.TXT"
+      },
+      {
+        "id": "d_desechosorganicos",
+        "letra": "D",
+        "termino": "Desechos Orgánicos",
+        "terminoOriginal": "DesechosOrgánicos",
+        "definicion": "son los restos no utilizables de los nutrientes y que el cuerpo elimina a través de diferentes órganos, por Ej: los riñones.",
+        "archivoOrigen": "DIC_TABD.TXT"
+      },
+      {
+        "id": "d_diafragma",
+        "letra": "D",
+        "termino": "Diafragma",
+        "terminoOriginal": "Diafragma",
+        "definicion": "es el principal músculo de la respiración y tiene el aspecto de una lámina aplanada que se ubica en la base del tórax y que también sirve de separación con el abdomen .",
+        "archivoOrigen": "DIC_TABD.TXT"
+      },
+      {
+        "id": "d_dioxidodecarbono",
+        "letra": "D",
+        "termino": "Dióxidode Carbono",
+        "terminoOriginal": "DióxidodeCarbono",
+        "definicion": "gas que eliminamos como un desecho del trabajo celular y que viaja en la sangre para ser eliminado en los pulmones durante la respiración.",
+        "archivoOrigen": "DIC_TABD.TXT"
+      },
+      {
+        "id": "e_electrolitos",
+        "letra": "E",
+        "termino": "Electrolitos",
+        "terminoOriginal": "Electrolitos",
+        "definicion": "elementos químicos con carga eléctrica que se encuentran en una solución.",
+        "archivoOrigen": "DIC_TABE.TXT"
+      },
+      {
+        "id": "e_elementosfigurados",
+        "letra": "E",
+        "termino": "Elementos Figurados",
+        "terminoOriginal": "ElementosFigurados",
+        "definicion": "corresponden a los glóbulos rojos, glóbulos blancos y plaquetas de la sangre.",
+        "archivoOrigen": "DIC_TABE.TXT"
+      },
+      {
+        "id": "e_enzimaspancreaticas",
+        "letra": "E",
+        "termino": "Enzimas Pancreáticas",
+        "terminoOriginal": "EnzimasPancreáticas",
+        "definicion": "son substancias que se encuentran en las secreciones del páncreas y que ayudan a la digestión de los alimentos en el intestino delgado.",
+        "archivoOrigen": "DIC_TABE.TXT"
+      },
+      {
+        "id": "f_fonacion",
+        "letra": "F",
+        "termino": "Fonación",
+        "terminoOriginal": "Fonación",
+        "definicion": "es el proceso de emitir sonidos y palabras en el cual participan la laringe; las estructuras de la cavidad oral y las cajas de resonancia que representan los hueso de la cara.",
+        "archivoOrigen": "DIC_TABF.TXT"
+      },
+      {
+        "id": "g_genitalesexternos",
+        "letra": "G",
+        "termino": "Genitales Externos",
+        "terminoOriginal": "GenitalesExternos",
+        "definicion": "son los órganos sexuales de la mujer y del hombre que se ven en una persona desnuda.",
+        "archivoOrigen": "DIC_TABG.TXT"
+      },
+      {
+        "id": "g_glandula",
+        "letra": "G",
+        "termino": "Glándula",
+        "terminoOriginal": "Glándula",
+        "definicion": "es una estructura orgánica especializada en producir secreciones.",
+        "archivoOrigen": "DIC_TABG.TXT"
+      },
+      {
+        "id": "g_globulosblancos",
+        "letra": "G",
+        "termino": "Glóbulos Blancos",
+        "terminoOriginal": "GlóbulosBlancos",
+        "definicion": "corresponden a los elementos figurados de la sangre encargados de defender al organismo contra elementos extraños de todo tipo.",
+        "archivoOrigen": "DIC_TABG.TXT"
+      },
+      {
+        "id": "h_hecesfecales",
+        "letra": "H",
+        "termino": "Heces Fecales",
+        "terminoOriginal": "HecesFecales",
+        "definicion": "desechos de alimentos que son eliminados al exterior a través del ano.",
+        "archivoOrigen": "DIC_TABH.TXT"
+      },
+      {
+        "id": "h_hemorragias",
+        "letra": "H",
+        "termino": "Hemorragias",
+        "terminoOriginal": "Hemorragias",
+        "definicion": "es la salida anormal y en gran cantidad , de sangre desde el interior de los vasos sanguíneos.",
+        "archivoOrigen": "DIC_TABH.TXT"
+      },
+      {
+        "id": "i_infecciones",
+        "letra": "I",
+        "termino": "Infecciones",
+        "terminoOriginal": "Infecciones",
+        "definicion": "son un tipo de enfermedad producidas por bacterias o virus patógenos ( malos).",
+        "archivoOrigen": "DIC_TABI.TXT"
+      },
+      {
+        "id": "j_jugopancreatico",
+        "letra": "J",
+        "termino": "Jugo Pancreático",
+        "terminoOriginal": "JugoPancreático",
+        "definicion": "es la secreción del páncreas destinada a digerir o transformar en pequeñas partículas, los alimentos semidigeridos que llegan al intestino delgado desde el estómago.",
+        "archivoOrigen": "DIC_TABJ.TXT"
+      },
+      {
+        "id": "j_jugosgastricos",
+        "letra": "J",
+        "termino": "Jugos Gástricos",
+        "terminoOriginal": "JugosGástricos",
+        "definicion": "son las secreciones de las glándulas de las paredes del estómago cuyo papel es digerir o a dividir el bolo alimenticio que llega a este órgano a través del esófago.",
+        "archivoOrigen": "DIC_TABJ.TXT"
+      },
+      {
+        "id": "l_locucion",
+        "letra": "L",
+        "termino": "Locución",
+        "terminoOriginal": "Locución",
+        "definicion": "Modo de expresarse a través de las palabras.",
+        "archivoOrigen": "DIC_TABL.TXT"
+      },
+      {
+        "id": "l_longitudinal",
+        "letra": "L",
+        "termino": "Longitudinal",
+        "terminoOriginal": "Longitudinal",
+        "definicion": "A lo largo.",
+        "archivoOrigen": "DIC_TABL.TXT"
+      },
+      {
+        "id": "m_mandibula",
+        "letra": "M",
+        "termino": "Mandíbula",
+        "terminoOriginal": "Mandíbula",
+        "definicion": "llamada también \"quijada\" es el hueso movible donde se ubican las piezas dentarias inferiores.",
+        "archivoOrigen": "DIC_TABM.TXT"
+      },
+      {
+        "id": "m_masticacion",
+        "letra": "M",
+        "termino": "Masticación",
+        "terminoOriginal": "Masticación",
+        "definicion": "es el proceso donde participan las piezas dentarias , a través del cual los alimentos son triturados en la cavidad oral y mojados por la saliva para formar el bolo alimenticio.",
+        "archivoOrigen": "DIC_TABM.TXT"
+      },
+      {
+        "id": "m_maxila",
+        "letra": "M",
+        "termino": "Maxila",
+        "terminoOriginal": "Maxila",
+        "definicion": "es uno de los huesos que forma la pared superior o techo de la boca, donde se ubican las piezas dentarias superiores.",
+        "archivoOrigen": "DIC_TABM.TXT"
+      },
+      {
+        "id": "m_meatourinario",
+        "letra": "M",
+        "termino": "Meato Urinario",
+        "terminoOriginal": "MeatoUrinario",
+        "definicion": "es la apertura que tiene la uretra en su terminación, para eliminar la orina hacia el exterior del cuerpo.",
+        "archivoOrigen": "DIC_TABM.TXT"
+      },
+      {
+        "id": "m_membrana",
+        "letra": "M",
+        "termino": "Membrana",
+        "terminoOriginal": "Membrana",
+        "definicion": "es una especie de tela delgada y generalmente transparente, que envuelve los órganos de varios sistemas del cuerpo.",
+        "archivoOrigen": "DIC_TABM.TXT"
+      },
+      {
+        "id": "m_metabolismo",
+        "letra": "M",
+        "termino": "Metabolismo",
+        "terminoOriginal": "Metabolismo",
+        "definicion": "es la actividad de las células vivas que permite la utilización y liberación de energía.",
+        "archivoOrigen": "DIC_TABM.TXT"
+      },
+      {
+        "id": "m_moleculas",
+        "letra": "M",
+        "termino": "Moléculas",
+        "terminoOriginal": "Moléculas",
+        "definicion": "pequeñísimas unidades que se ubican dentro y fuera de las células y que están constituidas por átomos que son las partes mas pequeña de una materia.",
+        "archivoOrigen": "DIC_TABM.TXT"
+      },
+      {
+        "id": "m_mucosa",
+        "letra": "M",
+        "termino": "Mucosa",
+        "terminoOriginal": "Mucosa",
+        "definicion": "es una especie de tela húmeda que cubre o tapiza las cavidades de órganos huecos del cuerpo y que en su interior tiene glándulas que humedecen su superficie, por Ej: mucosa gástrica, mucosa vaginal, mucosa nasal, etc.",
+        "archivoOrigen": "DIC_TABM.TXT"
+      },
+      {
+        "id": "m_muscular",
+        "letra": "M",
+        "termino": "Muscular",
+        "terminoOriginal": "Muscular",
+        "definicion": "se refiere a los músculos.",
+        "archivoOrigen": "DIC_TABM.TXT"
+      },
+      {
+        "id": "n_nutrientes",
+        "letra": "N",
+        "termino": "Nutrientes",
+        "terminoOriginal": "Nutrientes",
+        "definicion": "son elementos útiles para la mantención de los organismos vivos.",
+        "archivoOrigen": "DIC_TABN.TXT"
+      },
+      {
+        "id": "o_organismo",
+        "letra": "O",
+        "termino": "Organismo",
+        "terminoOriginal": "Organismo",
+        "definicion": "corresponde al cuerpo del hombre o de un animal.",
+        "archivoOrigen": "DIC_TABO.TXT"
+      },
+      {
+        "id": "o_oxigeno",
+        "letra": "O",
+        "termino": "Oxígeno",
+        "terminoOriginal": "Oxígeno",
+        "definicion": "elemento que forma parte del aire que respiramos y que permite la realización del metabolismo aeróbico ( trabajo celular con oxígeno), para la utilización de la energía que moverá todo el organismo.",
+        "archivoOrigen": "DIC_TABO.TXT"
+      },
+      {
+        "id": "p_paredesintestinales",
+        "letra": "P",
+        "termino": "Paredes Intestinales",
+        "terminoOriginal": "ParedesIntestinales",
+        "definicion": "se refiere a las paredes del intestino grueso y del intestino delgado.",
+        "archivoOrigen": "DIC_TABP.TXT"
+      },
+      {
+        "id": "p_paredesmusculares",
+        "letra": "P",
+        "termino": "Paredes Musculares",
+        "terminoOriginal": "ParedesMusculares",
+        "definicion": "corresponde a las paredes constituidas por músculos de alguna región del cuerpo. Ej : paredes del abdomen.",
+        "archivoOrigen": "DIC_TABP.TXT"
+      },
+      {
+        "id": "p_pelvis",
+        "letra": "P",
+        "termino": "Pelvis",
+        "terminoOriginal": "Pelvis",
+        "definicion": "es la región más inferior del tronco donde se ubica una cavidad limitada por los huesos que constituyen la pelvis ósea y que contienen órganos, como por ejemplo: la vejiga, el recto y además el útero, en la mujer.",
+        "archivoOrigen": "DIC_TABP.TXT"
+      },
+      {
+        "id": "p_pene",
+        "letra": "P",
+        "termino": "Pene",
+        "terminoOriginal": "Pene",
+        "definicion": "es el órgano sexual masculino, de naturaleza eréctil, encargado de eliminar la orina que se acumula en la vejiga, como también, llevar el semen al interior de la vagina durante el acto sexual.",
+        "archivoOrigen": "DIC_TABP.TXT"
+      },
+      {
+        "id": "p_peritoneo",
+        "letra": "P",
+        "termino": "Peritoneo",
+        "terminoOriginal": "Peritoneo",
+        "definicion": "es la membrana que envuelve y protege los órganos ubicados dentro de la cavidad abdominal.",
+        "archivoOrigen": "DIC_TABP.TXT"
+      },
+      {
+        "id": "p_proteinas",
+        "letra": "P",
+        "termino": "Proteínas",
+        "terminoOriginal": "Proteínas",
+        "definicion": "son principios nutritivos fundamentales que se encuentran en los animales y vegetales cuya función está destinada a formar las paredes y el armazón de las células y tejidos.",
+        "archivoOrigen": "DIC_TABP.TXT"
+      },
+      {
+        "id": "q_quimica",
+        "letra": "Q",
+        "termino": "Química",
+        "terminoOriginal": "Química",
+        "definicion": "Proceso en el cual la materia se transforma.",
+        "archivoOrigen": "DIC_TABQ.TXT"
+      },
+      {
+        "id": "q_quimo",
+        "letra": "Q",
+        "termino": "Quimo",
+        "terminoOriginal": "Quimo",
+        "definicion": "Sustancia semilíquida, ácida, resultado de la digestión que se produce en el estómago.",
+        "archivoOrigen": "DIC_TABQ.TXT"
+      },
+      {
+        "id": "r_recto",
+        "letra": "R",
+        "termino": "Recto",
+        "terminoOriginal": "Recto",
+        "definicion": "última parte del intestino grueso.",
+        "archivoOrigen": "DIC_TABR.TXT"
+      },
+      {
+        "id": "s_salesminerales",
+        "letra": "S",
+        "termino": "Sales Minerales",
+        "terminoOriginal": "SalesMinerales",
+        "definicion": "son sustancias que se encuentran en los alimentos, como por ejemplo la sal común ( nitrato de sodio).",
+        "archivoOrigen": "DIC_TABS.TXT"
+      },
+      {
+        "id": "s_secretar",
+        "letra": "S",
+        "termino": "Secretar",
+        "terminoOriginal": "Secretar",
+        "definicion": "es la liberación de un líquido o sustancia por parte de una glándula. Ej: la saliva.",
+        "archivoOrigen": "DIC_TABS.TXT"
+      },
+      {
+        "id": "s_sustanciasnutritivas",
+        "letra": "S",
+        "termino": "Sustancias Nutritivas",
+        "terminoOriginal": "SustanciasNutritivas",
+        "definicion": "es sinónimo de nutrientes.",
+        "archivoOrigen": "DIC_TABS.TXT"
+      },
+      {
+        "id": "s_sustanciastoxicas",
+        "letra": "S",
+        "termino": "Sustancias Tóxicas",
+        "terminoOriginal": "SustanciasTóxicas",
+        "definicion": "son elementos de desecho que se producen como producto del trabajo celular.",
+        "archivoOrigen": "DIC_TABS.TXT"
+      },
+      {
+        "id": "t_tabique",
+        "letra": "T",
+        "termino": "Tabique",
+        "terminoOriginal": "Tabique",
+        "definicion": "son paredes que separan compartimentos en el interior de órganos huecos. Ej: corazón.",
+        "archivoOrigen": "DIC_TABT.TXT"
+      },
+      {
+        "id": "t_tapones",
+        "letra": "T",
+        "termino": "Tapones",
+        "terminoOriginal": "Tapones",
+        "definicion": "elementos que impiden la salida de líquido desde un conducto o compartimento cerrado, por ejemplo de la sangre desde el interior de los vasos sanguíneos cuando se han roto por un golpe o una herida.",
+        "archivoOrigen": "DIC_TABT.TXT"
+      },
+      {
+        "id": "t_tejidofibroso",
+        "letra": "T",
+        "termino": "Tejido Fibroso",
+        "terminoOriginal": "TejidoFibroso",
+        "definicion": "es un tejido que tiene una consistencia firme, pues en su interior se encuentran muchas fibras de tamaño pequeño. Puede compararse con la tela que envuelve la carne.",
+        "archivoOrigen": "DIC_TABT.TXT"
+      },
+      {
+        "id": "t_torax",
+        "letra": "T",
+        "termino": "Tórax",
+        "terminoOriginal": "Tórax",
+        "definicion": "es la mitad superior del tronco del cuerpo humano, donde se ubican , por ejemplo; los pulmones y el corazón.",
+        "archivoOrigen": "DIC_TABT.TXT"
+      },
+      {
+        "id": "t_trombos",
+        "letra": "T",
+        "termino": "Trombos",
+        "terminoOriginal": "Trombos",
+        "definicion": "son coágulos que se desprenden de las paredes de un vaso sanguíneo y que viajan a través del torrente sanguíneo.",
+        "archivoOrigen": "DIC_TABT.TXT"
+      },
+      {
+        "id": "u_urea",
+        "letra": "U",
+        "termino": "Urea",
+        "terminoOriginal": "Urea",
+        "definicion": "es un desecho orgánico que se elimina por los riñones.",
+        "archivoOrigen": "DIC_TABU.TXT"
+      },
+      {
+        "id": "u_uvula",
+        "letra": "U",
+        "termino": "Uvula",
+        "terminoOriginal": "Uvula",
+        "definicion": "llamada también \"campanilla\" es aquella pequeña lengüeta que se ve al hacer abrir la boca a una persona y que se observa colgando del paladar blando en el techo y al fondo de la boca .",
+        "archivoOrigen": "DIC_TABU.TXT"
+      },
+      {
+        "id": "v_valvaileocecal",
+        "letra": "V",
+        "termino": "Valva Ileocecal",
+        "terminoOriginal": "ValvaIleocecal",
+        "definicion": "es un repliegue que se forma cuando el intestino delgado desemboca en el intestino grueso.",
+        "archivoOrigen": "DIC_TABV.TXT"
+      },
+      {
+        "id": "v_valvulas",
+        "letra": "V",
+        "termino": "Válvulas",
+        "terminoOriginal": "Válvulas",
+        "definicion": "son compuertas ubicadas en el sistema circulatorio destinadas a impedir el retroceso de la sangre.",
+        "archivoOrigen": "DIC_TABV.TXT"
+      },
+      {
+        "id": "v_vasos",
+        "letra": "V",
+        "termino": "Vasos",
+        "terminoOriginal": "Vasos",
+        "definicion": "se refiere a los conductos que conducen sangre y linfa en los organismos de los animales.",
+        "archivoOrigen": "DIC_TABV.TXT"
+      },
+      {
+        "id": "v_vellosintestinales",
+        "letra": "V",
+        "termino": "Vellos Intestinales",
+        "terminoOriginal": "VellosIntestinales",
+        "definicion": "son repliegues internos de la pared del intestino delgado destinados a la absorción de alimentos digeridos.",
+        "archivoOrigen": "DIC_TABV.TXT"
+      },
+      {
+        "id": "v_venascavas",
+        "letra": "V",
+        "termino": "Venas Cavas",
+        "terminoOriginal": "VenasCavas",
+        "definicion": "son las grandes venas que llevan la sangre hacia el corazón y que llegan al atrio (aurícula) derecho.",
+        "archivoOrigen": "DIC_TABV.TXT"
+      },
+      {
+        "id": "v_vesiculabiliar",
+        "letra": "V",
+        "termino": "Vesícula Biliar",
+        "terminoOriginal": "VesículaBiliar",
+        "definicion": "es una bolsita con forma de pera ubicada en la cara inferior del hígado destinada a almacenar y concentrar la bilis .",
+        "archivoOrigen": "DIC_TABV.TXT"
+      },
+      {
+        "id": "v_viasrespiratorias",
+        "letra": "V",
+        "termino": "Vías Respiratorias",
+        "terminoOriginal": "VíasRespiratorias",
+        "definicion": "es el conjunto de conductos y cavidades que tiene que atravesar el aire que respiramos en su recorrido hacia los pulmones.",
+        "archivoOrigen": "DIC_TABV.TXT"
+      },
+      {
+        "id": "v_virus",
+        "letra": "V",
+        "termino": "Virus",
+        "terminoOriginal": "Virus",
+        "definicion": "son estructuras vivas de constitución muy simple y mas pequeñas que las bacterias, que se desarrollan dentro de las células de los organismos vivos y que producen enfermedades, al igual que las bacterias patógenas o malas. Ej: el virus del SIDA.",
+        "archivoOrigen": "DIC_TABV.TXT"
+      },
+      {
+        "id": "v_vitaminas",
+        "letra": "V",
+        "termino": "Vitaminas",
+        "terminoOriginal": "Vitaminas",
+        "definicion": "son elementos nutritivos que se ingieren en alimentos como la leche, carne, etc. y cuya función es formar parte de las enzimas , sustancias que ayudan al funcionamiento de las células, haciendo que éstas se desarrollen en forma sana y funcionen normalmente.",
+        "archivoOrigen": "DIC_TABV.TXT"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "id": "alveolo",
+      "archivo": "alveolo.mp4",
+      "archivoOriginal": "ALVEOLO.MOV",
+      "titulo": "Alveolo",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/alveolo.mp4"
+    },
+    {
+      "id": "alveolo1",
+      "archivo": "alveolo1.mp4",
+      "archivoOriginal": "ALVEOLO1.MOV",
+      "titulo": "Alveolo (var. 2)",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/alveolo1.mp4"
+    },
+    {
+      "id": "boca",
+      "archivo": "boca.mp4",
+      "archivoOriginal": "BOCA.MOV",
+      "titulo": "Boca",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/boca.mp4"
+    },
+    {
+      "id": "boca1",
+      "archivo": "boca1.mp4",
+      "archivoOriginal": "BOCA1.MOV",
+      "titulo": "Boca (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/boca1.mp4"
+    },
+    {
+      "id": "bronqui1",
+      "archivo": "bronqui1.mp4",
+      "archivoOriginal": "BRONQUI1.MOV",
+      "titulo": "Bronqui (var. 2)",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/bronqui1.mp4"
+    },
+    {
+      "id": "bronquio",
+      "archivo": "bronquio.mp4",
+      "archivoOriginal": "BRONQUIO.MOV",
+      "titulo": "Bronquio",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/bronquio.mp4"
+    },
+    {
+      "id": "circula",
+      "archivo": "circula.mp4",
+      "archivoOriginal": "CIRCULA.MOV",
+      "titulo": "Circula",
+      "sistema": "Circulatorio",
+      "ruta": "assets/centro_anatomia/video/circula.mp4"
+    },
+    {
+      "id": "circula1",
+      "archivo": "circula1.mp4",
+      "archivoOriginal": "CIRCULA1.MOV",
+      "titulo": "Circula (var. 2)",
+      "sistema": "Circulatorio",
+      "ruta": "assets/centro_anatomia/video/circula1.mp4"
+    },
+    {
+      "id": "corazon",
+      "archivo": "corazon.mp4",
+      "archivoOriginal": "CORAZON.MOV",
+      "titulo": "Corazon",
+      "sistema": "Circulatorio",
+      "ruta": "assets/centro_anatomia/video/corazon.mp4"
+    },
+    {
+      "id": "corazon1",
+      "archivo": "corazon1.mp4",
+      "archivoOriginal": "CORAZON1.MOV",
+      "titulo": "Corazon (var. 2)",
+      "sistema": "Circulatorio",
+      "ruta": "assets/centro_anatomia/video/corazon1.mp4"
+    },
+    {
+      "id": "delgado",
+      "archivo": "delgado.mp4",
+      "archivoOriginal": "DELGADO.MOV",
+      "titulo": "Delgado",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/delgado.mp4"
+    },
+    {
+      "id": "delgado1",
+      "archivo": "delgado1.mp4",
+      "archivoOriginal": "DELGADO1.MOV",
+      "titulo": "Delgado (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/delgado1.mp4"
+    },
+    {
+      "id": "dientes",
+      "archivo": "dientes.mp4",
+      "archivoOriginal": "DIENTES.MOV",
+      "titulo": "Dientes",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/dientes.mp4"
+    },
+    {
+      "id": "dientes1",
+      "archivo": "dientes1.mp4",
+      "archivoOriginal": "DIENTES1.MOV",
+      "titulo": "Dientes (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/dientes1.mp4"
+    },
+    {
+      "id": "digesti1",
+      "archivo": "digesti1.mp4",
+      "archivoOriginal": "DIGESTI1.MOV",
+      "titulo": "Digesti (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/digesti1.mp4"
+    },
+    {
+      "id": "digestiv",
+      "archivo": "digestiv.mp4",
+      "archivoOriginal": "DIGESTIV.MOV",
+      "titulo": "Digestiv",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/digestiv.mp4"
+    },
+    {
+      "id": "esofago",
+      "archivo": "esofago.mp4",
+      "archivoOriginal": "ESOFAGO.MOV",
+      "titulo": "Esofago",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/esofago.mp4"
+    },
+    {
+      "id": "esofago1",
+      "archivo": "esofago1.mp4",
+      "archivoOriginal": "ESOFAGO1.MOV",
+      "titulo": "Esofago (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/esofago1.mp4"
+    },
+    {
+      "id": "estomag1",
+      "archivo": "estomag1.mp4",
+      "archivoOriginal": "ESTOMAG1.MOV",
+      "titulo": "Estomag (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/estomag1.mp4"
+    },
+    {
+      "id": "estomago",
+      "archivo": "estomago.mp4",
+      "archivoOriginal": "ESTOMAGO.MOV",
+      "titulo": "Estomago",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/estomago.mp4"
+    },
+    {
+      "id": "faringe",
+      "archivo": "faringe.mp4",
+      "archivoOriginal": "FARINGE.MOV",
+      "titulo": "Faringe",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/faringe.mp4"
+    },
+    {
+      "id": "faringe1",
+      "archivo": "faringe1.mp4",
+      "archivoOriginal": "FARINGE1.MOV",
+      "titulo": "Faringe (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/faringe1.mp4"
+    },
+    {
+      "id": "grueso",
+      "archivo": "grueso.mp4",
+      "archivoOriginal": "GRUESO.MOV",
+      "titulo": "Grueso",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/grueso.mp4"
+    },
+    {
+      "id": "grueso1",
+      "archivo": "grueso1.mp4",
+      "archivoOriginal": "GRUESO1.MOV",
+      "titulo": "Grueso (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/grueso1.mp4"
+    },
+    {
+      "id": "higado",
+      "archivo": "higado.mp4",
+      "archivoOriginal": "HIGADO.MOV",
+      "titulo": "Higado",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/higado.mp4"
+    },
+    {
+      "id": "higado1",
+      "archivo": "higado1.mp4",
+      "archivoOriginal": "HIGADO1.MOV",
+      "titulo": "Higado (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/higado1.mp4"
+    },
+    {
+      "id": "laringe",
+      "archivo": "laringe.mp4",
+      "archivoOriginal": "LARINGE.MOV",
+      "titulo": "Laringe",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/laringe.mp4"
+    },
+    {
+      "id": "laringe1",
+      "archivo": "laringe1.mp4",
+      "archivoOriginal": "LARINGE1.MOV",
+      "titulo": "Laringe (var. 2)",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/laringe1.mp4"
+    },
+    {
+      "id": "lengua",
+      "archivo": "lengua.mp4",
+      "archivoOriginal": "LENGUA.MOV",
+      "titulo": "Lengua",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/lengua.mp4"
+    },
+    {
+      "id": "lengua1",
+      "archivo": "lengua1.mp4",
+      "archivoOriginal": "LENGUA1.MOV",
+      "titulo": "Lengua (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/lengua1.mp4"
+    },
+    {
+      "id": "nariz",
+      "archivo": "nariz.mp4",
+      "archivoOriginal": "NARIZ.MOV",
+      "titulo": "Nariz",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/nariz.mp4"
+    },
+    {
+      "id": "nariz1",
+      "archivo": "nariz1.mp4",
+      "archivoOriginal": "NARIZ1.MOV",
+      "titulo": "Nariz (var. 2)",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/nariz1.mp4"
+    },
+    {
+      "id": "nefron",
+      "archivo": "nefron.mp4",
+      "archivoOriginal": "NEFRON.MOV",
+      "titulo": "Nefron",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/nefron.mp4"
+    },
+    {
+      "id": "nefron1",
+      "archivo": "nefron1.mp4",
+      "archivoOriginal": "NEFRON1.MOV",
+      "titulo": "Nefron (var. 2)",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/nefron1.mp4"
+    },
+    {
+      "id": "paladar",
+      "archivo": "paladar.mp4",
+      "archivoOriginal": "PALADAR.MOV",
+      "titulo": "Paladar",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/paladar.mp4"
+    },
+    {
+      "id": "paladar1",
+      "archivo": "paladar1.mp4",
+      "archivoOriginal": "PALADAR1.MOV",
+      "titulo": "Paladar (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/paladar1.mp4"
+    },
+    {
+      "id": "pancrea1",
+      "archivo": "pancrea1.mp4",
+      "archivoOriginal": "PANCREA1.MOV",
+      "titulo": "Pancrea (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/pancrea1.mp4"
+    },
+    {
+      "id": "pancreas",
+      "archivo": "pancreas.mp4",
+      "archivoOriginal": "PANCREAS.MOV",
+      "titulo": "Pancreas",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/pancreas.mp4"
+    },
+    {
+      "id": "pulmon",
+      "archivo": "pulmon.mp4",
+      "archivoOriginal": "PULMON.MOV",
+      "titulo": "Pulmon",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/pulmon.mp4"
+    },
+    {
+      "id": "pulmon1",
+      "archivo": "pulmon1.mp4",
+      "archivoOriginal": "PULMON1.MOV",
+      "titulo": "Pulmon (var. 2)",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/pulmon1.mp4"
+    },
+    {
+      "id": "reloj",
+      "archivo": "reloj.mp4",
+      "archivoOriginal": "RELOJ.MOV",
+      "titulo": "Reloj",
+      "sistema": "General",
+      "ruta": "assets/centro_anatomia/video/reloj.mp4"
+    },
+    {
+      "id": "respira",
+      "archivo": "respira.mp4",
+      "archivoOriginal": "RESPIRA.MOV",
+      "titulo": "Respira",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/respira.mp4"
+    },
+    {
+      "id": "respira1",
+      "archivo": "respira1.mp4",
+      "archivoOriginal": "RESPIRA1.MOV",
+      "titulo": "Respira (var. 2)",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/respira1.mp4"
+    },
+    {
+      "id": "rinon",
+      "archivo": "rinon.mp4",
+      "archivoOriginal": "RINON.MOV",
+      "titulo": "Rinon",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/rinon.mp4"
+    },
+    {
+      "id": "rinon1",
+      "archivo": "rinon1.mp4",
+      "archivoOriginal": "RINON1.MOV",
+      "titulo": "Rinon (var. 2)",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/rinon1.mp4"
+    },
+    {
+      "id": "salival",
+      "archivo": "salival.mp4",
+      "archivoOriginal": "SALIVAL.MOV",
+      "titulo": "Salival",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/salival.mp4"
+    },
+    {
+      "id": "salival1",
+      "archivo": "salival1.mp4",
+      "archivoOriginal": "SALIVAL1.MOV",
+      "titulo": "Salival (var. 2)",
+      "sistema": "Digestivo",
+      "ruta": "assets/centro_anatomia/video/salival1.mp4"
+    },
+    {
+      "id": "sangre",
+      "archivo": "sangre.mp4",
+      "archivoOriginal": "SANGRE.MOV",
+      "titulo": "Sangre",
+      "sistema": "Circulatorio",
+      "ruta": "assets/centro_anatomia/video/sangre.mp4"
+    },
+    {
+      "id": "sangre1",
+      "archivo": "sangre1.mp4",
+      "archivoOriginal": "SANGRE1.MOV",
+      "titulo": "Sangre (var. 2)",
+      "sistema": "Circulatorio",
+      "ruta": "assets/centro_anatomia/video/sangre1.mp4"
+    },
+    {
+      "id": "traquea",
+      "archivo": "traquea.mp4",
+      "archivoOriginal": "TRAQUEA.MOV",
+      "titulo": "Traquea",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/traquea.mp4"
+    },
+    {
+      "id": "traquea1",
+      "archivo": "traquea1.mp4",
+      "archivoOriginal": "TRAQUEA1.MOV",
+      "titulo": "Traquea (var. 2)",
+      "sistema": "Respiratorio",
+      "ruta": "assets/centro_anatomia/video/traquea1.mp4"
+    },
+    {
+      "id": "uretere1",
+      "archivo": "uretere1.mp4",
+      "archivoOriginal": "URETERE1.MOV",
+      "titulo": "Uretere (var. 2)",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/uretere1.mp4"
+    },
+    {
+      "id": "ureteres",
+      "archivo": "ureteres.mp4",
+      "archivoOriginal": "URETERES.MOV",
+      "titulo": "Ureteres",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/ureteres.mp4"
+    },
+    {
+      "id": "uretfe1",
+      "archivo": "uretfe1.mp4",
+      "archivoOriginal": "URETFE1.MOV",
+      "titulo": "Uretfe (var. 2)",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/uretfe1.mp4"
+    },
+    {
+      "id": "uretfem",
+      "archivo": "uretfem.mp4",
+      "archivoOriginal": "URETFEM.MOV",
+      "titulo": "Uretfem",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/uretfem.mp4"
+    },
+    {
+      "id": "uretma1",
+      "archivo": "uretma1.mp4",
+      "archivoOriginal": "URETMA1.MOV",
+      "titulo": "Uretma (var. 2)",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/uretma1.mp4"
+    },
+    {
+      "id": "uretmas",
+      "archivo": "uretmas.mp4",
+      "archivoOriginal": "URETMAS.MOV",
+      "titulo": "Uretmas",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/uretmas.mp4"
+    },
+    {
+      "id": "urinari1",
+      "archivo": "urinari1.mp4",
+      "archivoOriginal": "URINARI1.MOV",
+      "titulo": "Urinari (var. 2)",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/urinari1.mp4"
+    },
+    {
+      "id": "urinario",
+      "archivo": "urinario.mp4",
+      "archivoOriginal": "URINARIO.MOV",
+      "titulo": "Urinario",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/urinario.mp4"
+    },
+    {
+      "id": "vejiga",
+      "archivo": "vejiga.mp4",
+      "archivoOriginal": "VEJIGA.MOV",
+      "titulo": "Vejiga",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/vejiga.mp4"
+    },
+    {
+      "id": "vejiga1",
+      "archivo": "vejiga1.mp4",
+      "archivoOriginal": "VEJIGA1.MOV",
+      "titulo": "Vejiga (var. 2)",
+      "sistema": "Urinario",
+      "ruta": "assets/centro_anatomia/video/vejiga1.mp4"
+    },
+    {
+      "id": "venas",
+      "archivo": "venas.mp4",
+      "archivoOriginal": "VENAS.MOV",
+      "titulo": "Venas",
+      "sistema": "Circulatorio",
+      "ruta": "assets/centro_anatomia/video/venas.mp4"
+    },
+    {
+      "id": "venas1",
+      "archivo": "venas1.mp4",
+      "archivoOriginal": "VENAS1.MOV",
+      "titulo": "Venas (var. 2)",
+      "sistema": "Circulatorio",
+      "ruta": "assets/centro_anatomia/video/venas1.mp4"
+    }
+  ],
+  "videosFallidos": []
+}

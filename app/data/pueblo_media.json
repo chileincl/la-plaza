@@ -1,0 +1,1761 @@
+{
+  "generado": "2026-12-22T01:32:51.028Z",
+  "resumen": {
+    "imagenesDisponibles": 126,
+    "imagenesPendientes": 0,
+    "imagenesTotalOriginal": 126,
+    "audiosDisponibles": 78,
+    "videosDisponibles": 2,
+    "historiasDisponibles": 11
+  },
+  "ui": {
+    "pueblo": "assets/pueblo_prevencion/imagenes/pimc1.png",
+    "puebloBn": "assets/pueblo_prevencion/imagenes/pimc1bn.png",
+    "escuela": "assets/pueblo_prevencion/imagenes/pimc2.png",
+    "escuelaBn": "assets/pueblo_prevencion/imagenes/pimc2bn.png",
+    "hogar": "assets/pueblo_prevencion/imagenes/pimc3.png",
+    "hogarBn": "assets/pueblo_prevencion/imagenes/pimc3bn.png",
+    "arbolUbicacion": "assets/pueblo_prevencion/ui/proto_c0153_595x408.png",
+    "panoramica": "assets/pueblo_prevencion/ui/proto_c0754_640x480.png",
+    "marco": "assets/pueblo_prevencion/ui/proto_c0802_613x412.png"
+  },
+  "historias": [
+    {
+      "id": "PH1",
+      "ambiente": "escuela",
+      "titulo": "Broma de la silla en la sala",
+      "descripcion": "Cuidado al hacer bromas con las sillas en la sala de clases.",
+      "escenas": [
+        {
+          "paso": 0,
+          "color": "assets/pueblo_prevencion/imagenes/ph1e0.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph1e0bn.png",
+          "audio": null
+        },
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph1e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph1e1bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h1e1.mp3"
+        },
+        {
+          "paso": 2,
+          "color": "assets/pueblo_prevencion/imagenes/ph1e2.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph1e2bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h1e2.mp3"
+        },
+        {
+          "paso": 3,
+          "color": "assets/pueblo_prevencion/imagenes/ph1e3.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph1e3bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h1e3.mp3"
+        },
+        {
+          "paso": 4,
+          "color": "assets/pueblo_prevencion/imagenes/ph1e4.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph1e4bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h1e4.mp3"
+        },
+        {
+          "paso": 5,
+          "color": "assets/pueblo_prevencion/imagenes/ph1e5.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph1e5bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h1e5.mp3"
+        },
+        {
+          "paso": 6,
+          "color": "assets/pueblo_prevencion/imagenes/ph1e6.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph1e6bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h1e6.mp3"
+        },
+        {
+          "paso": 7,
+          "color": "assets/pueblo_prevencion/imagenes/ph1e7.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph1e7bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h1e7.mp3"
+        },
+        {
+          "paso": 8,
+          "color": "assets/pueblo_prevencion/imagenes/ph1e8.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph1e8bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h1e8.mp3"
+        }
+      ]
+    },
+    {
+      "id": "PH2",
+      "ambiente": "escuela",
+      "titulo": "Escaleras peligrosas",
+      "descripcion": "Bajar corriendo por las escaleras de la escuela provoca caídas graves.",
+      "escenas": [
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph2e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph2e1bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h2e1.mp3"
+        },
+        {
+          "paso": 2,
+          "color": "assets/pueblo_prevencion/imagenes/ph2e2.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph2e2bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h2e2.mp3"
+        },
+        {
+          "paso": 3,
+          "color": "assets/pueblo_prevencion/imagenes/ph2e3.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph2e3bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h2e3.mp3"
+        },
+        {
+          "paso": 4,
+          "color": "assets/pueblo_prevencion/imagenes/ph2e4.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph2e4bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h2e4.mp3"
+        },
+        {
+          "paso": 5,
+          "color": "assets/pueblo_prevencion/imagenes/ph2e5.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph2e5bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h2e5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "PH3",
+      "ambiente": "escuela",
+      "titulo": "Juegos riesgosos en el patio",
+      "descripcion": "Lanzar piedras u objetos en el recreo puede herir a un compañero.",
+      "escenas": [
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph3e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph3e1bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h3e1.mp3"
+        },
+        {
+          "paso": 2,
+          "color": "assets/pueblo_prevencion/imagenes/ph3e2.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph3e2bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h3e2.mp3"
+        },
+        {
+          "paso": 3,
+          "color": "assets/pueblo_prevencion/imagenes/ph3e3.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph3e3bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h3e3.mp3"
+        },
+        {
+          "paso": 4,
+          "color": "assets/pueblo_prevencion/imagenes/ph3e4.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph3e4bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h3e4.mp3"
+        },
+        {
+          "paso": 5,
+          "color": "assets/pueblo_prevencion/imagenes/ph3e5.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph3e5bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h3e5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "PH4",
+      "ambiente": "hogar",
+      "titulo": "Brasero y silla en el hogar",
+      "descripcion": "Columpiarse en la silla cerca del brasero y ollas calientes.",
+      "escenas": [
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph4e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph4e1bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h4e1.mp3"
+        },
+        {
+          "paso": 2,
+          "color": "assets/pueblo_prevencion/imagenes/ph4e2.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph4e2bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h4e2.mp3"
+        },
+        {
+          "paso": 3,
+          "color": "assets/pueblo_prevencion/imagenes/ph4e3.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph4e3bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h4e3.mp3"
+        },
+        {
+          "paso": 4,
+          "color": "assets/pueblo_prevencion/imagenes/ph4e4.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph4e4bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h4e4.mp3"
+        },
+        {
+          "paso": 5,
+          "color": "assets/pueblo_prevencion/imagenes/ph4e5.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph4e5bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h4e5.mp3"
+        },
+        {
+          "paso": 6,
+          "color": "assets/pueblo_prevencion/imagenes/ph4e6.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph4e6bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h4e6.mp3"
+        }
+      ]
+    },
+    {
+      "id": "PH5",
+      "ambiente": "hogar",
+      "titulo": "Electricidad y agua en el baño",
+      "descripcion": "Nunca usar artefactos eléctricos con las manos mojadas.",
+      "escenas": [
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph5e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph5e1bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h5e1.mp3"
+        },
+        {
+          "paso": 2,
+          "color": "assets/pueblo_prevencion/imagenes/ph5e2.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph5e2bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h5e2.mp3"
+        },
+        {
+          "paso": 3,
+          "color": "assets/pueblo_prevencion/imagenes/ph5e3.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph5e3bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h5e3.mp3"
+        },
+        {
+          "paso": 4,
+          "color": "assets/pueblo_prevencion/imagenes/ph5e4.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph5e4bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h5e4.mp3"
+        },
+        {
+          "paso": 5,
+          "color": "assets/pueblo_prevencion/imagenes/ph5e5.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph5e5bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h5e5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "PH6",
+      "ambiente": "hogar",
+      "titulo": "Cuidados al salir de casa",
+      "descripcion": "Prevención de accidentes en la puerta y patio del hogar.",
+      "escenas": [
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph6e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph6e1bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h6e1.mp3"
+        },
+        {
+          "paso": 2,
+          "color": "assets/pueblo_prevencion/imagenes/ph6e2.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph6e2bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h6e2.mp3"
+        },
+        {
+          "paso": 3,
+          "color": "assets/pueblo_prevencion/imagenes/ph6e3.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph6e3bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h6e3.mp3"
+        },
+        {
+          "paso": 4,
+          "color": "assets/pueblo_prevencion/imagenes/ph6e4.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph6e4bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h6e4.mp3"
+        },
+        {
+          "paso": 5,
+          "color": "assets/pueblo_prevencion/imagenes/ph6e5.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph6e5bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h6e5.mp3"
+        },
+        {
+          "paso": 6,
+          "color": "assets/pueblo_prevencion/imagenes/ph6e6.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph6e6bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h6e6.mp3"
+        },
+        {
+          "paso": 7,
+          "color": "assets/pueblo_prevencion/imagenes/ph6e7.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph6e7bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h6e7.mp3"
+        }
+      ]
+    },
+    {
+      "id": "PH7",
+      "ambiente": "calle",
+      "titulo": "Peligros en la vereda",
+      "descripcion": "Jugar cerca de postes, cables y tránsito en la calle.",
+      "escenas": [
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph7e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph7e1bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h7e1.mp3"
+        },
+        {
+          "paso": 2,
+          "color": "assets/pueblo_prevencion/imagenes/ph7e2.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph7e2bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h7e2.mp3"
+        },
+        {
+          "paso": 3,
+          "color": "assets/pueblo_prevencion/imagenes/ph7e3.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph7e3bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h7e3.mp3"
+        },
+        {
+          "paso": 4,
+          "color": "assets/pueblo_prevencion/imagenes/ph7e4.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph7e4bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h7e4.mp3"
+        },
+        {
+          "paso": 5,
+          "color": "assets/pueblo_prevencion/imagenes/ph7e5.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph7e5bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h7e5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "PH8",
+      "ambiente": "calle",
+      "titulo": "Bicicleta y alcantarilla",
+      "descripcion": "No llevar pasajeros en el manubrio y cuidar las alcantarillas sin tapa.",
+      "escenas": [
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph8e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph8e1bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h8e1.mp3"
+        },
+        {
+          "paso": 2,
+          "color": "assets/pueblo_prevencion/imagenes/ph8e2.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph8e2bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h8e2.mp3"
+        },
+        {
+          "paso": 3,
+          "color": "assets/pueblo_prevencion/imagenes/ph8e3.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph8e3bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h8e3.mp3"
+        },
+        {
+          "paso": 4,
+          "color": "assets/pueblo_prevencion/imagenes/ph8e4.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph8e4bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h8e4.mp3"
+        },
+        {
+          "paso": 5,
+          "color": "assets/pueblo_prevencion/imagenes/ph8e5.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph8e5bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h8e5.mp3"
+        },
+        {
+          "paso": 6,
+          "color": "assets/pueblo_prevencion/imagenes/ph8e6.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph8e6bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h8e6.mp3"
+        }
+      ]
+    },
+    {
+      "id": "PH9",
+      "ambiente": "calle",
+      "titulo": "Bajando del bus escolar",
+      "descripcion": "Cruzar la calle con precaución al bajar del transporte escolar.",
+      "escenas": [
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph9e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph9e1bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h9e1.mp3"
+        },
+        {
+          "paso": 2,
+          "color": "assets/pueblo_prevencion/imagenes/ph9e2.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph9e2bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h9e2.mp3"
+        },
+        {
+          "paso": 3,
+          "color": "assets/pueblo_prevencion/imagenes/ph9e3.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph9e3bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h9e3.mp3"
+        },
+        {
+          "paso": 4,
+          "color": "assets/pueblo_prevencion/imagenes/ph9e4.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph9e4bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h9e4.mp3"
+        },
+        {
+          "paso": 5,
+          "color": "assets/pueblo_prevencion/imagenes/ph9e5.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph9e5bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h9e5.mp3"
+        },
+        {
+          "paso": 6,
+          "color": "assets/pueblo_prevencion/imagenes/ph9e6.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph9e6bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h9e6.mp3"
+        }
+      ]
+    },
+    {
+      "id": "PH10",
+      "ambiente": "calle",
+      "titulo": "Volantín en los cables",
+      "descripcion": "Nunca rescatar un volantín enredado en cables eléctricos.",
+      "escenas": [
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph10e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph10e1bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h10e1.mp3"
+        },
+        {
+          "paso": 2,
+          "color": "assets/pueblo_prevencion/imagenes/ph10e2.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph10e2bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h10e2.mp3"
+        },
+        {
+          "paso": 3,
+          "color": "assets/pueblo_prevencion/imagenes/ph10e3.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph10e3bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h10e3.mp3"
+        },
+        {
+          "paso": 4,
+          "color": "assets/pueblo_prevencion/imagenes/ph10e4.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph10e4bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h10e4.mp3"
+        },
+        {
+          "paso": 5,
+          "color": "assets/pueblo_prevencion/imagenes/ph10e5.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph10e5bn.png",
+          "audio": "assets/pueblo_prevencion/audio/h10e5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "PH11",
+      "ambiente": "escuela",
+      "titulo": "Baño escolar con piso mojado",
+      "descripcion": "Cuidado con lavamanos rotos y pisos resbalosos.",
+      "escenas": [
+        {
+          "paso": 1,
+          "color": "assets/pueblo_prevencion/imagenes/ph11e1.png",
+          "bn": "assets/pueblo_prevencion/imagenes/ph11e1bn.png",
+          "audio": null
+        }
+      ]
+    }
+  ],
+  "imagenes": [
+    {
+      "archivo": "ph1e0.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e0.png",
+      "nombre": "PH1E0",
+      "grupo": "PH1",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph1e0bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e0bn.png",
+      "nombre": "PH1E0BN",
+      "grupo": "PH1",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph1e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e1.png",
+      "nombre": "PH1E1",
+      "grupo": "PH1",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph1e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e1bn.png",
+      "nombre": "PH1E1BN",
+      "grupo": "PH1",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph1e2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e2.png",
+      "nombre": "PH1E2",
+      "grupo": "PH1",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph1e2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e2bn.png",
+      "nombre": "PH1E2BN",
+      "grupo": "PH1",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph1e3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e3.png",
+      "nombre": "PH1E3",
+      "grupo": "PH1",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph1e3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e3bn.png",
+      "nombre": "PH1E3BN",
+      "grupo": "PH1",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph1e4.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e4.png",
+      "nombre": "PH1E4",
+      "grupo": "PH1",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph1e4bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e4bn.png",
+      "nombre": "PH1E4BN",
+      "grupo": "PH1",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph1e5.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e5.png",
+      "nombre": "PH1E5",
+      "grupo": "PH1",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph1e5bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e5bn.png",
+      "nombre": "PH1E5BN",
+      "grupo": "PH1",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph1e6.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e6.png",
+      "nombre": "PH1E6",
+      "grupo": "PH1",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph1e6bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e6bn.png",
+      "nombre": "PH1E6BN",
+      "grupo": "PH1",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph1e7.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e7.png",
+      "nombre": "PH1E7",
+      "grupo": "PH1",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph1e7bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e7bn.png",
+      "nombre": "PH1E7BN",
+      "grupo": "PH1",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph1e8.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e8.png",
+      "nombre": "PH1E8",
+      "grupo": "PH1",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph1e8bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph1e8bn.png",
+      "nombre": "PH1E8BN",
+      "grupo": "PH1",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph2e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph2e1.png",
+      "nombre": "PH2E1",
+      "grupo": "PH2",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph2e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph2e1bn.png",
+      "nombre": "PH2E1BN",
+      "grupo": "PH2",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph2e2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph2e2.png",
+      "nombre": "PH2E2",
+      "grupo": "PH2",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph2e2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph2e2bn.png",
+      "nombre": "PH2E2BN",
+      "grupo": "PH2",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph2e3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph2e3.png",
+      "nombre": "PH2E3",
+      "grupo": "PH2",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph2e3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph2e3bn.png",
+      "nombre": "PH2E3BN",
+      "grupo": "PH2",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph2e4.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph2e4.png",
+      "nombre": "PH2E4",
+      "grupo": "PH2",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph2e4bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph2e4bn.png",
+      "nombre": "PH2E4BN",
+      "grupo": "PH2",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph2e5.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph2e5.png",
+      "nombre": "PH2E5",
+      "grupo": "PH2",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph2e5bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph2e5bn.png",
+      "nombre": "PH2E5BN",
+      "grupo": "PH2",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph3e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph3e1.png",
+      "nombre": "PH3E1",
+      "grupo": "PH3",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph3e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph3e1bn.png",
+      "nombre": "PH3E1BN",
+      "grupo": "PH3",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph3e2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph3e2.png",
+      "nombre": "PH3E2",
+      "grupo": "PH3",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph3e2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph3e2bn.png",
+      "nombre": "PH3E2BN",
+      "grupo": "PH3",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph3e3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph3e3.png",
+      "nombre": "PH3E3",
+      "grupo": "PH3",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph3e3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph3e3bn.png",
+      "nombre": "PH3E3BN",
+      "grupo": "PH3",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph3e4.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph3e4.png",
+      "nombre": "PH3E4",
+      "grupo": "PH3",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph3e4bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph3e4bn.png",
+      "nombre": "PH3E4BN",
+      "grupo": "PH3",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph3e5.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph3e5.png",
+      "nombre": "PH3E5",
+      "grupo": "PH3",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph3e5bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph3e5bn.png",
+      "nombre": "PH3E5BN",
+      "grupo": "PH3",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph4e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e1.png",
+      "nombre": "PH4E1",
+      "grupo": "PH4",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph4e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e1bn.png",
+      "nombre": "PH4E1BN",
+      "grupo": "PH4",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph4e2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e2.png",
+      "nombre": "PH4E2",
+      "grupo": "PH4",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph4e2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e2bn.png",
+      "nombre": "PH4E2BN",
+      "grupo": "PH4",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph4e3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e3.png",
+      "nombre": "PH4E3",
+      "grupo": "PH4",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph4e3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e3bn.png",
+      "nombre": "PH4E3BN",
+      "grupo": "PH4",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph4e4.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e4.png",
+      "nombre": "PH4E4",
+      "grupo": "PH4",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph4e4bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e4bn.png",
+      "nombre": "PH4E4BN",
+      "grupo": "PH4",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph4e5.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e5.png",
+      "nombre": "PH4E5",
+      "grupo": "PH4",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph4e5bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e5bn.png",
+      "nombre": "PH4E5BN",
+      "grupo": "PH4",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph4e6.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e6.png",
+      "nombre": "PH4E6",
+      "grupo": "PH4",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph4e6bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph4e6bn.png",
+      "nombre": "PH4E6BN",
+      "grupo": "PH4",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph5e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph5e1.png",
+      "nombre": "PH5E1",
+      "grupo": "PH5",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph5e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph5e1bn.png",
+      "nombre": "PH5E1BN",
+      "grupo": "PH5",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph5e2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph5e2.png",
+      "nombre": "PH5E2",
+      "grupo": "PH5",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph5e2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph5e2bn.png",
+      "nombre": "PH5E2BN",
+      "grupo": "PH5",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph5e3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph5e3.png",
+      "nombre": "PH5E3",
+      "grupo": "PH5",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph5e3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph5e3bn.png",
+      "nombre": "PH5E3BN",
+      "grupo": "PH5",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph5e4.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph5e4.png",
+      "nombre": "PH5E4",
+      "grupo": "PH5",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph5e4bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph5e4bn.png",
+      "nombre": "PH5E4BN",
+      "grupo": "PH5",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph5e5.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph5e5.png",
+      "nombre": "PH5E5",
+      "grupo": "PH5",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph5e5bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph5e5bn.png",
+      "nombre": "PH5E5BN",
+      "grupo": "PH5",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph6e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e1.png",
+      "nombre": "PH6E1",
+      "grupo": "PH6",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph6e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e1bn.png",
+      "nombre": "PH6E1BN",
+      "grupo": "PH6",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph6e2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e2.png",
+      "nombre": "PH6E2",
+      "grupo": "PH6",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph6e2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e2bn.png",
+      "nombre": "PH6E2BN",
+      "grupo": "PH6",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph6e3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e3.png",
+      "nombre": "PH6E3",
+      "grupo": "PH6",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph6e3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e3bn.png",
+      "nombre": "PH6E3BN",
+      "grupo": "PH6",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph6e4.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e4.png",
+      "nombre": "PH6E4",
+      "grupo": "PH6",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph6e4bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e4bn.png",
+      "nombre": "PH6E4BN",
+      "grupo": "PH6",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph6e5.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e5.png",
+      "nombre": "PH6E5",
+      "grupo": "PH6",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph6e5bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e5bn.png",
+      "nombre": "PH6E5BN",
+      "grupo": "PH6",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph6e6.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e6.png",
+      "nombre": "PH6E6",
+      "grupo": "PH6",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph6e6bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e6bn.png",
+      "nombre": "PH6E6BN",
+      "grupo": "PH6",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph6e7.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e7.png",
+      "nombre": "PH6E7",
+      "grupo": "PH6",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph6e7bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph6e7bn.png",
+      "nombre": "PH6E7BN",
+      "grupo": "PH6",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph7e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph7e1.png",
+      "nombre": "PH7E1",
+      "grupo": "PH7",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph7e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph7e1bn.png",
+      "nombre": "PH7E1BN",
+      "grupo": "PH7",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph7e2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph7e2.png",
+      "nombre": "PH7E2",
+      "grupo": "PH7",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph7e2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph7e2bn.png",
+      "nombre": "PH7E2BN",
+      "grupo": "PH7",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph7e3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph7e3.png",
+      "nombre": "PH7E3",
+      "grupo": "PH7",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph7e3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph7e3bn.png",
+      "nombre": "PH7E3BN",
+      "grupo": "PH7",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph7e4.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph7e4.png",
+      "nombre": "PH7E4",
+      "grupo": "PH7",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph7e4bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph7e4bn.png",
+      "nombre": "PH7E4BN",
+      "grupo": "PH7",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph7e5.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph7e5.png",
+      "nombre": "PH7E5",
+      "grupo": "PH7",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph7e5bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph7e5bn.png",
+      "nombre": "PH7E5BN",
+      "grupo": "PH7",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph8e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e1.png",
+      "nombre": "PH8E1",
+      "grupo": "PH8",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph8e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e1bn.png",
+      "nombre": "PH8E1BN",
+      "grupo": "PH8",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph8e2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e2.png",
+      "nombre": "PH8E2",
+      "grupo": "PH8",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph8e2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e2bn.png",
+      "nombre": "PH8E2BN",
+      "grupo": "PH8",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph8e3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e3.png",
+      "nombre": "PH8E3",
+      "grupo": "PH8",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph8e3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e3bn.png",
+      "nombre": "PH8E3BN",
+      "grupo": "PH8",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph8e4.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e4.png",
+      "nombre": "PH8E4",
+      "grupo": "PH8",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph8e4bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e4bn.png",
+      "nombre": "PH8E4BN",
+      "grupo": "PH8",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph8e5.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e5.png",
+      "nombre": "PH8E5",
+      "grupo": "PH8",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph8e5bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e5bn.png",
+      "nombre": "PH8E5BN",
+      "grupo": "PH8",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph8e6.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e6.png",
+      "nombre": "PH8E6",
+      "grupo": "PH8",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph8e6bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph8e6bn.png",
+      "nombre": "PH8E6BN",
+      "grupo": "PH8",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph9e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e1.png",
+      "nombre": "PH9E1",
+      "grupo": "PH9",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph9e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e1bn.png",
+      "nombre": "PH9E1BN",
+      "grupo": "PH9",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph9e2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e2.png",
+      "nombre": "PH9E2",
+      "grupo": "PH9",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph9e2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e2bn.png",
+      "nombre": "PH9E2BN",
+      "grupo": "PH9",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph9e3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e3.png",
+      "nombre": "PH9E3",
+      "grupo": "PH9",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph9e3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e3bn.png",
+      "nombre": "PH9E3BN",
+      "grupo": "PH9",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph9e4.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e4.png",
+      "nombre": "PH9E4",
+      "grupo": "PH9",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph9e4bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e4bn.png",
+      "nombre": "PH9E4BN",
+      "grupo": "PH9",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph9e5.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e5.png",
+      "nombre": "PH9E5",
+      "grupo": "PH9",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph9e5bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e5bn.png",
+      "nombre": "PH9E5BN",
+      "grupo": "PH9",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph9e6.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e6.png",
+      "nombre": "PH9E6",
+      "grupo": "PH9",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph9e6bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph9e6bn.png",
+      "nombre": "PH9E6BN",
+      "grupo": "PH9",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph10e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph10e1.png",
+      "nombre": "PH10E1",
+      "grupo": "PH10",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph10e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph10e1bn.png",
+      "nombre": "PH10E1BN",
+      "grupo": "PH10",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph10e2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph10e2.png",
+      "nombre": "PH10E2",
+      "grupo": "PH10",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph10e2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph10e2bn.png",
+      "nombre": "PH10E2BN",
+      "grupo": "PH10",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph10e3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph10e3.png",
+      "nombre": "PH10E3",
+      "grupo": "PH10",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph10e3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph10e3bn.png",
+      "nombre": "PH10E3BN",
+      "grupo": "PH10",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph10e4.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph10e4.png",
+      "nombre": "PH10E4",
+      "grupo": "PH10",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph10e4bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph10e4bn.png",
+      "nombre": "PH10E4BN",
+      "grupo": "PH10",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph10e5.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph10e5.png",
+      "nombre": "PH10E5",
+      "grupo": "PH10",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph10e5bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph10e5bn.png",
+      "nombre": "PH10E5BN",
+      "grupo": "PH10",
+      "variante": "bn"
+    },
+    {
+      "archivo": "ph11e1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph11e1.png",
+      "nombre": "PH11E1",
+      "grupo": "PH11",
+      "variante": "color"
+    },
+    {
+      "archivo": "ph11e1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/ph11e1bn.png",
+      "nombre": "PH11E1BN",
+      "grupo": "PH11",
+      "variante": "bn"
+    },
+    {
+      "archivo": "pimc1.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/pimc1.png",
+      "nombre": "PIMC1",
+      "grupo": "PIMC1",
+      "variante": "color"
+    },
+    {
+      "archivo": "pimc1bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/pimc1bn.png",
+      "nombre": "PIMC1BN",
+      "grupo": "PIMC1",
+      "variante": "bn"
+    },
+    {
+      "archivo": "pimc2.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/pimc2.png",
+      "nombre": "PIMC2",
+      "grupo": "PIMC2",
+      "variante": "color"
+    },
+    {
+      "archivo": "pimc2bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/pimc2bn.png",
+      "nombre": "PIMC2BN",
+      "grupo": "PIMC2",
+      "variante": "bn"
+    },
+    {
+      "archivo": "pimc3.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/pimc3.png",
+      "nombre": "PIMC3",
+      "grupo": "PIMC3",
+      "variante": "color"
+    },
+    {
+      "archivo": "pimc3bn.png",
+      "ruta": "assets/pueblo_prevencion/imagenes/pimc3bn.png",
+      "nombre": "PIMC3BN",
+      "grupo": "PIMC3",
+      "variante": "bn"
+    }
+  ],
+  "audios": [
+    {
+      "archivo": "efe1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe1.mp3",
+      "nombre": "EFE1"
+    },
+    {
+      "archivo": "efe2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe2.mp3",
+      "nombre": "EFE2"
+    },
+    {
+      "archivo": "efe3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe3.mp3",
+      "nombre": "EFE3"
+    },
+    {
+      "archivo": "efe4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe4.mp3",
+      "nombre": "EFE4"
+    },
+    {
+      "archivo": "efe5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe5.mp3",
+      "nombre": "EFE5"
+    },
+    {
+      "archivo": "efe6.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe6.mp3",
+      "nombre": "EFE6"
+    },
+    {
+      "archivo": "efe7.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe7.mp3",
+      "nombre": "EFE7"
+    },
+    {
+      "archivo": "efe8.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe8.mp3",
+      "nombre": "EFE8"
+    },
+    {
+      "archivo": "efe9.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe9.mp3",
+      "nombre": "EFE9"
+    },
+    {
+      "archivo": "efe10.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe10.mp3",
+      "nombre": "EFE10"
+    },
+    {
+      "archivo": "efe11.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe11.mp3",
+      "nombre": "EFE11"
+    },
+    {
+      "archivo": "efe12.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe12.mp3",
+      "nombre": "EFE12"
+    },
+    {
+      "archivo": "efe13.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe13.mp3",
+      "nombre": "EFE13"
+    },
+    {
+      "archivo": "efe14.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe14.mp3",
+      "nombre": "EFE14"
+    },
+    {
+      "archivo": "efe15.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/efe15.mp3",
+      "nombre": "EFE15"
+    },
+    {
+      "archivo": "fon1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/fon1.mp3",
+      "nombre": "FON1"
+    },
+    {
+      "archivo": "fon2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/fon2.mp3",
+      "nombre": "FON2"
+    },
+    {
+      "archivo": "fon3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/fon3.mp3",
+      "nombre": "FON3"
+    },
+    {
+      "archivo": "fon4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/fon4.mp3",
+      "nombre": "FON4"
+    },
+    {
+      "archivo": "fon5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/fon5.mp3",
+      "nombre": "FON5"
+    },
+    {
+      "archivo": "h1e1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h1e1.mp3",
+      "nombre": "H1E1"
+    },
+    {
+      "archivo": "h1e2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h1e2.mp3",
+      "nombre": "H1E2"
+    },
+    {
+      "archivo": "h1e3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h1e3.mp3",
+      "nombre": "H1E3"
+    },
+    {
+      "archivo": "h1e4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h1e4.mp3",
+      "nombre": "H1E4"
+    },
+    {
+      "archivo": "h1e5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h1e5.mp3",
+      "nombre": "H1E5"
+    },
+    {
+      "archivo": "h1e6.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h1e6.mp3",
+      "nombre": "H1E6"
+    },
+    {
+      "archivo": "h1e7.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h1e7.mp3",
+      "nombre": "H1E7"
+    },
+    {
+      "archivo": "h1e8.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h1e8.mp3",
+      "nombre": "H1E8"
+    },
+    {
+      "archivo": "h2e1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h2e1.mp3",
+      "nombre": "H2E1"
+    },
+    {
+      "archivo": "h2e2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h2e2.mp3",
+      "nombre": "H2E2"
+    },
+    {
+      "archivo": "h2e3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h2e3.mp3",
+      "nombre": "H2E3"
+    },
+    {
+      "archivo": "h2e4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h2e4.mp3",
+      "nombre": "H2E4"
+    },
+    {
+      "archivo": "h2e5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h2e5.mp3",
+      "nombre": "H2E5"
+    },
+    {
+      "archivo": "h3e1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h3e1.mp3",
+      "nombre": "H3E1"
+    },
+    {
+      "archivo": "h3e2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h3e2.mp3",
+      "nombre": "H3E2"
+    },
+    {
+      "archivo": "h3e3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h3e3.mp3",
+      "nombre": "H3E3"
+    },
+    {
+      "archivo": "h3e4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h3e4.mp3",
+      "nombre": "H3E4"
+    },
+    {
+      "archivo": "h3e5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h3e5.mp3",
+      "nombre": "H3E5"
+    },
+    {
+      "archivo": "h4e1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h4e1.mp3",
+      "nombre": "H4E1"
+    },
+    {
+      "archivo": "h4e2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h4e2.mp3",
+      "nombre": "H4E2"
+    },
+    {
+      "archivo": "h4e3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h4e3.mp3",
+      "nombre": "H4E3"
+    },
+    {
+      "archivo": "h4e4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h4e4.mp3",
+      "nombre": "H4E4"
+    },
+    {
+      "archivo": "h4e5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h4e5.mp3",
+      "nombre": "H4E5"
+    },
+    {
+      "archivo": "h4e6.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h4e6.mp3",
+      "nombre": "H4E6"
+    },
+    {
+      "archivo": "h5e1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h5e1.mp3",
+      "nombre": "H5E1"
+    },
+    {
+      "archivo": "h5e2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h5e2.mp3",
+      "nombre": "H5E2"
+    },
+    {
+      "archivo": "h5e3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h5e3.mp3",
+      "nombre": "H5E3"
+    },
+    {
+      "archivo": "h5e4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h5e4.mp3",
+      "nombre": "H5E4"
+    },
+    {
+      "archivo": "h5e5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h5e5.mp3",
+      "nombre": "H5E5"
+    },
+    {
+      "archivo": "h6e1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h6e1.mp3",
+      "nombre": "H6E1"
+    },
+    {
+      "archivo": "h6e2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h6e2.mp3",
+      "nombre": "H6E2"
+    },
+    {
+      "archivo": "h6e3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h6e3.mp3",
+      "nombre": "H6E3"
+    },
+    {
+      "archivo": "h6e4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h6e4.mp3",
+      "nombre": "H6E4"
+    },
+    {
+      "archivo": "h6e5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h6e5.mp3",
+      "nombre": "H6E5"
+    },
+    {
+      "archivo": "h6e6.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h6e6.mp3",
+      "nombre": "H6E6"
+    },
+    {
+      "archivo": "h6e7.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h6e7.mp3",
+      "nombre": "H6E7"
+    },
+    {
+      "archivo": "h7e1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h7e1.mp3",
+      "nombre": "H7E1"
+    },
+    {
+      "archivo": "h7e2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h7e2.mp3",
+      "nombre": "H7E2"
+    },
+    {
+      "archivo": "h7e3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h7e3.mp3",
+      "nombre": "H7E3"
+    },
+    {
+      "archivo": "h7e4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h7e4.mp3",
+      "nombre": "H7E4"
+    },
+    {
+      "archivo": "h7e5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h7e5.mp3",
+      "nombre": "H7E5"
+    },
+    {
+      "archivo": "h8e1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h8e1.mp3",
+      "nombre": "H8E1"
+    },
+    {
+      "archivo": "h8e2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h8e2.mp3",
+      "nombre": "H8E2"
+    },
+    {
+      "archivo": "h8e3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h8e3.mp3",
+      "nombre": "H8E3"
+    },
+    {
+      "archivo": "h8e4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h8e4.mp3",
+      "nombre": "H8E4"
+    },
+    {
+      "archivo": "h8e5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h8e5.mp3",
+      "nombre": "H8E5"
+    },
+    {
+      "archivo": "h8e6.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h8e6.mp3",
+      "nombre": "H8E6"
+    },
+    {
+      "archivo": "h9e1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h9e1.mp3",
+      "nombre": "H9E1"
+    },
+    {
+      "archivo": "h9e2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h9e2.mp3",
+      "nombre": "H9E2"
+    },
+    {
+      "archivo": "h9e3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h9e3.mp3",
+      "nombre": "H9E3"
+    },
+    {
+      "archivo": "h9e4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h9e4.mp3",
+      "nombre": "H9E4"
+    },
+    {
+      "archivo": "h9e5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h9e5.mp3",
+      "nombre": "H9E5"
+    },
+    {
+      "archivo": "h9e6.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h9e6.mp3",
+      "nombre": "H9E6"
+    },
+    {
+      "archivo": "h10e1.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h10e1.mp3",
+      "nombre": "H10E1"
+    },
+    {
+      "archivo": "h10e2.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h10e2.mp3",
+      "nombre": "H10E2"
+    },
+    {
+      "archivo": "h10e3.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h10e3.mp3",
+      "nombre": "H10E3"
+    },
+    {
+      "archivo": "h10e4.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h10e4.mp3",
+      "nombre": "H10E4"
+    },
+    {
+      "archivo": "h10e5.mp3",
+      "ruta": "assets/pueblo_prevencion/audio/h10e5.mp3",
+      "nombre": "H10E5"
+    }
+  ],
+  "videos": [
+    {
+      "archivo": "abrir1.mp4",
+      "ruta": "assets/pueblo_prevencion/video/abrir1.mp4",
+      "nombre": "ABRIR1"
+    },
+    {
+      "archivo": "abrir2.mp4",
+      "ruta": "assets/pueblo_prevencion/video/abrir2.mp4",
+      "nombre": "ABRIR2"
+    }
+  ],
+  "imagenesPendientes": []
+}
